@@ -21,7 +21,7 @@ window.researchPaperData = {
       "context-grounding": "Recursive replay turns long-context grounding into an iterative evidence-seeking process.",
     },
     links: [
-      { label: "PDF", url: "https://arxiv.org/pdf/2607.02509" },
+      { label: "PDF", url: "https://aclanthology.org/2026.findings-emnlp.1255.pdf" },
       { label: "GitHub", url: "https://github.com/Yanjun-Zhao/ReContext" },
     ],
   },
@@ -37,6 +37,28 @@ window.researchPaperData = {
       { label: "PDF", url: "https://arxiv.org/pdf/2601.12538" },
       { label: "GitHub", url: "https://github.com/weitianxin/Awesome-Agentic-Reasoning" },
       { label: "Hugging Face", url: "https://huggingface.co/papers/2601.12538" },
+    ],
+  },
+  "pro-memory": {
+    title: "Prospective Memory for Proactive LLM Agents",
+    venue: "arXiv 2026",
+    topics: ["Proactive Agents", "Prospective Memory", "Intention Tracking"],
+    insights: {
+      "agentic-reasoning": "Remembering the right intention is not enough; agents must also judge when a new cue makes it actionable.",
+    },
+    links: [
+      { label: "PDF", url: "https://arxiv.org/pdf/2611.05731" },
+    ],
+  },
+  splice: {
+    title: "Agentic Knowledge-Model Co-Evolution via Consistency Regularization",
+    venue: "arXiv 2026",
+    topics: ["Self-Improving Agents", "Knowledge Evolution", "Consistency Regularization"],
+    insights: {
+      "self-improving-agents": "Utility gains and their consistency across different analyses of the same experience guide both knowledge updates and model training.",
+    },
+    links: [
+      { label: "PDF", url: "https://arxiv.org/pdf/2610.30790" },
     ],
   },
   "mem-gallery": {
