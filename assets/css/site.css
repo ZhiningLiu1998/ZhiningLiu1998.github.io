@@ -548,8 +548,7 @@ h1 {
 
 .interest-card:hover,
 .timeline-item:hover,
-.pub-item:hover,
-.fun-fact:hover {
+.pub-item:hover {
   box-shadow: var(--shadow);
   transform: translateY(-2px);
 }
@@ -1204,22 +1203,23 @@ html:not(.js-ready) .pub-show-all { display: block; }
 
 .fun-facts-grid {
   display: grid;
-  gap: 10px;
+  gap: 14px;
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .fun-fact {
   background: var(--panel);
-  border-left: 3px solid var(--green);
+  border: 1px solid var(--line);
   border-radius: 8px;
   font-size: 15px;
   line-height: 1.65;
-  padding: 14px 16px;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  padding: 16px 18px;
 }
 
 .fun-fact strong {
   color: var(--ink);
+  display: inline-block;
+  margin-bottom: 6px;
 }
 
 .awards-list {
