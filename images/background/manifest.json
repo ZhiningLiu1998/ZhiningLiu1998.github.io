@@ -1,0 +1,764 @@
+{
+  "source_sha256": "45da781d8726b64109c81546f9a75a4e36ac620fff7171bb33fc243f9ef9aed9",
+  "photo_count": 142,
+  "cell_px": 128,
+  "pillow_version": "12.2.0",
+  "inputs": [
+    {
+      "src": "images/gallery/processed/202605 Grand Teton (3).JPG",
+      "thumbnail": "images/gallery/thumbs/202605 Grand Teton (3).jpg",
+      "sha256": "e81b69aac6d275ef5a402204b809fc50151b5155ac91c71109185b7285dc32d8"
+    },
+    {
+      "src": "images/gallery/processed/202605 Grand Teton (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202605 Grand Teton (2).jpg",
+      "sha256": "a0d01e5941071453c1a052668fb395a919173380dae99ab132cafe8de076a7d2"
+    },
+    {
+      "src": "images/gallery/processed/202605 Grand Teton.JPG",
+      "thumbnail": "images/gallery/thumbs/202605 Grand Teton.jpg",
+      "sha256": "20ac7d6cf5f169de0f5e40c1e58484694fa4092bcce1f8bc3b832ab3a18ed6b7"
+    },
+    {
+      "src": "images/gallery/processed/202605 Grand Teton (4).JPG",
+      "thumbnail": "images/gallery/thumbs/202605 Grand Teton (4).jpg",
+      "sha256": "655df92b9376ee61ba07ffc2bc4348486fdae05f790671b16b3672164d3c3f50"
+    },
+    {
+      "src": "images/gallery/processed/202605 Yellowstone (3).JPG",
+      "thumbnail": "images/gallery/thumbs/202605 Yellowstone (3).jpg",
+      "sha256": "0f6988ff44707e3d439a2220e0833350b4413ad1ad8d8db33c06af67982cd9ab"
+    },
+    {
+      "src": "images/gallery/processed/202605 Yellowstone (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202605 Yellowstone (2).jpg",
+      "sha256": "928ac404465fd487572fd83fc254cdcad802f1b713e708081a7ae3ee8cf7d516"
+    },
+    {
+      "src": "images/gallery/processed/202605 Yellowstone.JPG",
+      "thumbnail": "images/gallery/thumbs/202605 Yellowstone.jpg",
+      "sha256": "36a34226e90c2bae69b36b507b3c6326adf84867c32fc53ea4343a529e3ecb04"
+    },
+    {
+      "src": "images/gallery/processed/202605 Badlands NP (3).JPG",
+      "thumbnail": "images/gallery/thumbs/202605 Badlands NP (3).jpg",
+      "sha256": "26af62b84cfc004a589c04865d0bd6753485f0eadf20df27c36437df7df07b41"
+    },
+    {
+      "src": "images/gallery/processed/202605 Badlands NP (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202605 Badlands NP (2).jpg",
+      "sha256": "cdde1b9fc5fd115f97e2141728c5112f50f6593a8281bdddc4b0210dc9502d0b"
+    },
+    {
+      "src": "images/gallery/processed/202605 Champaign.JPG",
+      "thumbnail": "images/gallery/thumbs/202605 Champaign.jpg",
+      "sha256": "1f14c4d1765b22bacf3e119454bbd37b440eb9a22129f8c7221ac0c00113dafc"
+    },
+    {
+      "src": "images/gallery/processed/202605 BadLands NP.jpg",
+      "thumbnail": "images/gallery/thumbs/202605 BadLands NP.jpg",
+      "sha256": "642d0d208bde0d9a346bbf03167783e5a28b602e01168736f1cacfd3feee3b4a"
+    },
+    {
+      "src": "images/gallery/processed/202604 Rio de Janeiro (3).jpg",
+      "thumbnail": "images/gallery/thumbs/202604 Rio de Janeiro (3).jpg",
+      "sha256": "e8b716fd4a6661091bddee2b74c4a080f03438af7f9b3453b5711463264cb153"
+    },
+    {
+      "src": "images/gallery/processed/202604 Rio de Janeiro.jpg",
+      "thumbnail": "images/gallery/thumbs/202604 Rio de Janeiro.jpg",
+      "sha256": "5efefff3faba4d1e6642745fb3868693b901f856edd91a97d35eed0765d152e8"
+    },
+    {
+      "src": "images/gallery/processed/202604 Rio de Janeiro (2).jpg",
+      "thumbnail": "images/gallery/thumbs/202604 Rio de Janeiro (2).jpg",
+      "sha256": "3bd53041a12128f79de70fa783f3ef7f031e205265a0fc2ba044effeeff052f2"
+    },
+    {
+      "src": "images/gallery/processed/202604 Rio de Janeiro (4).jpg",
+      "thumbnail": "images/gallery/thumbs/202604 Rio de Janeiro (4).jpg",
+      "sha256": "894f7b796275f2efbbdbf228d6a783b91a63fd5fcc10d9961cf3f81a8b56c399"
+    },
+    {
+      "src": "images/gallery/processed/202602 Handan.jpg",
+      "thumbnail": "images/gallery/thumbs/202602 Handan.jpg",
+      "sha256": "3937ce8fb4cb8cda0de38f40935a20ff9d64512c5d82e0bf7717b6f9ed565d81"
+    },
+    {
+      "src": "images/gallery/processed/202601 Sendai.JPG",
+      "thumbnail": "images/gallery/thumbs/202601 Sendai.jpg",
+      "sha256": "1fde2666c12d0b7506645eccadd81b971f0f4cb460a9b1683f9b80406edfae47"
+    },
+    {
+      "src": "images/gallery/processed/202601 Aomori.JPG",
+      "thumbnail": "images/gallery/thumbs/202601 Aomori.jpg",
+      "sha256": "2f31dbaa288668eac8c3f68e200d1db0b2b50dae4f30f7d1eac92069249bde27"
+    },
+    {
+      "src": "images/gallery/processed/202601 Aomori (4).JPG",
+      "thumbnail": "images/gallery/thumbs/202601 Aomori (4).jpg",
+      "sha256": "ad2bd0169d478b6175d84b4d930a83a2c2f27d7af8df9b3c1f26eaab6f19a63d"
+    },
+    {
+      "src": "images/gallery/processed/202601 Aomori (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202601 Aomori (2).jpg",
+      "sha256": "59975d121f491d3d4f508d9cfbd3c332d416bf9d8033a9b2995c52aafefbc782"
+    },
+    {
+      "src": "images/gallery/processed/202601 Hachinohe.jpg",
+      "thumbnail": "images/gallery/thumbs/202601 Hachinohe.jpg",
+      "sha256": "75f424c1ade284d10da4627b165d524bca1e46ecf64c80402002af602aae6ac5"
+    },
+    {
+      "src": "images/gallery/processed/202601 Hachinohe (2).jpg",
+      "thumbnail": "images/gallery/thumbs/202601 Hachinohe (2).jpg",
+      "sha256": "6dc5414b0ded344d52fdbc430b7dd0658252e4af6b13d2ddc26913185e61c741"
+    },
+    {
+      "src": "images/gallery/processed/202601 Yokohama (3).jpg",
+      "thumbnail": "images/gallery/thumbs/202601 Yokohama (3).jpg",
+      "sha256": "15482c2965ee9367136ef2952bfd71521292d3574174e499d558308aa5042b17"
+    },
+    {
+      "src": "images/gallery/processed/202601 Yokohama.jpg",
+      "thumbnail": "images/gallery/thumbs/202601 Yokohama.jpg",
+      "sha256": "541aa0ffe5824c00b98b294a19c0919852a54df688df8f4fdd1b81e8e4cc336f"
+    },
+    {
+      "src": "images/gallery/processed/202601 Yokohama (2).jpg",
+      "thumbnail": "images/gallery/thumbs/202601 Yokohama (2).jpg",
+      "sha256": "0cf684f7ed1f54acb3a33fc0c148d5b875df5d970efb25e066e8750790868c58"
+    },
+    {
+      "src": "images/gallery/processed/202512 San Diego (3).JPG",
+      "thumbnail": "images/gallery/thumbs/202512 San Diego (3).jpg",
+      "sha256": "d07d181f2b3a10f38e1b825aa23b20759484d1e31d0a2fe7a9393e7191ed56d4"
+    },
+    {
+      "src": "images/gallery/processed/202512 San Diego (4).jpg",
+      "thumbnail": "images/gallery/thumbs/202512 San Diego (4).jpg",
+      "sha256": "56f4fbc7a588c7a0398effa5467f2d3289f340f60013934890a9e5ae950659ac"
+    },
+    {
+      "src": "images/gallery/processed/202512 San Diego (5).jpg",
+      "thumbnail": "images/gallery/thumbs/202512 San Diego (5).jpg",
+      "sha256": "70df463bac409a28aaef957548a15f3eca6c570d3e789baf6fc87af85037d445"
+    },
+    {
+      "src": "images/gallery/processed/202512 San Diego (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202512 San Diego (2).jpg",
+      "sha256": "a64f74806438d3f41d50e2ac8ef7437137ed97e64d1cf0170afc6fb2a455569b"
+    },
+    {
+      "src": "images/gallery/processed/202512 San Diego.JPG",
+      "thumbnail": "images/gallery/thumbs/202512 San Diego.jpg",
+      "sha256": "bb3aab75e93bef0dc7b7004eea9022a4cfaad3e5e5c22b454538899c8148a717"
+    },
+    {
+      "src": "images/gallery/processed/202508 Budapest (4).JPG",
+      "thumbnail": "images/gallery/thumbs/202508 Budapest (4).jpg",
+      "sha256": "4cd1756f3a6ecebcd6280a9ae218b77dfb148fa75f8a21f50e15a548cea34a71"
+    },
+    {
+      "src": "images/gallery/processed/202508 Budapest (3).JPG",
+      "thumbnail": "images/gallery/thumbs/202508 Budapest (3).jpg",
+      "sha256": "25b7c75f7cad09f65ec94fb10f680f1b7fc235fe053a7a5065b7968ba7e87512"
+    },
+    {
+      "src": "images/gallery/processed/202508 Budapest.JPG",
+      "thumbnail": "images/gallery/thumbs/202508 Budapest.jpg",
+      "sha256": "483088bd6dc636fc75c8909f1cae7538904e6fd121be2959fefc1d63a5249e1e"
+    },
+    {
+      "src": "images/gallery/processed/202507 Vienna.JPG",
+      "thumbnail": "images/gallery/thumbs/202507 Vienna.jpg",
+      "sha256": "fb32775dd3ea8d73679a7f018d9060f8b2a4cc40dd2f4c33d09bb92d56d6c946"
+    },
+    {
+      "src": "images/gallery/processed/202507 Budapest.JPG",
+      "thumbnail": "images/gallery/thumbs/202507 Budapest.jpg",
+      "sha256": "58e87837e6802fd6e5132146bd2d394bf953bca3fbc99be2e7e5a93b77bb24ed"
+    },
+    {
+      "src": "images/gallery/processed/202507 Vancouver (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202507 Vancouver (2).jpg",
+      "sha256": "bc8c2980c6d8f6c592274fe41d94d774692644e83491d06d6a67881952d3e3c4"
+    },
+    {
+      "src": "images/gallery/processed/202507 Vancouver.JPG",
+      "thumbnail": "images/gallery/thumbs/202507 Vancouver.jpg",
+      "sha256": "1a93a1e0b78f62cb5ea2b76f546ed2ad7576affae16b47bf510736dc52446e7f"
+    },
+    {
+      "src": "images/gallery/processed/202507 San Francisco (4).JPG",
+      "thumbnail": "images/gallery/thumbs/202507 San Francisco (4).jpg",
+      "sha256": "6eb71c68fbc456c597fd8e6a03075ce30ccc6f147c64269942fed8c7b7db2dfa"
+    },
+    {
+      "src": "images/gallery/processed/202507 San Francisco (3).JPG",
+      "thumbnail": "images/gallery/thumbs/202507 San Francisco (3).jpg",
+      "sha256": "adc9bba86cdac75d251cc2ce281deeb15de6e109db56448f0745efd036d793ac"
+    },
+    {
+      "src": "images/gallery/processed/202507 San Francisco (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202507 San Francisco (2).jpg",
+      "sha256": "1e130834fca446bca9b63d3f24e3c5abcfae8fb4d318617e49d9825bf1f055c2"
+    },
+    {
+      "src": "images/gallery/processed/202507 San Fransisco.JPG",
+      "thumbnail": "images/gallery/thumbs/202507 San Fransisco.jpg",
+      "sha256": "a313dc6c9760711e3cba126d61ea84cf3de209a2d75f0aec5dda2081aee3dd4c"
+    },
+    {
+      "src": "images/gallery/processed/202506 San Francisco (2).jpg",
+      "thumbnail": "images/gallery/thumbs/202506 San Francisco (2).jpg",
+      "sha256": "1c6872e11cc4152e99924acd40f75733e8705d72b93d30a24fe9069757cf0a19"
+    },
+    {
+      "src": "images/gallery/processed/202506 Russian Ridge.JPG",
+      "thumbnail": "images/gallery/thumbs/202506 Russian Ridge.jpg",
+      "sha256": "9c1ac019adedc6bb72233692ca20ff00b7f36ed459c8f742345abcf96ff153cc"
+    },
+    {
+      "src": "images/gallery/processed/202506 Mission Peak.jpg",
+      "thumbnail": "images/gallery/thumbs/202506 Mission Peak.jpg",
+      "sha256": "d7a82a28a8a84c4b095c0f0e952779db95c7ca83008c12ddb53f9c2b4e28a4dd"
+    },
+    {
+      "src": "images/gallery/processed/202506 San Francisco.jpg",
+      "thumbnail": "images/gallery/thumbs/202506 San Francisco.jpg",
+      "sha256": "103e41de5a36428c859f6e0ee19e64f5b2a092afd148518e17a503e45e106ac1"
+    },
+    {
+      "src": "images/gallery/processed/202506 San Jose.JPG",
+      "thumbnail": "images/gallery/thumbs/202506 San Jose.jpg",
+      "sha256": "091cf3cf36435ede25ae72925321db8976c741a98cc4e6f84ca8eddd315f3ae2"
+    },
+    {
+      "src": "images/gallery/processed/202503 Champaign.jpg",
+      "thumbnail": "images/gallery/thumbs/202503 Champaign.jpg",
+      "sha256": "699f54833c0fb1f1eb5779c6fa68fc122af9efc26eb32e649717c41230f3c31a"
+    },
+    {
+      "src": "images/gallery/processed/202412 Nara (2).jpg",
+      "thumbnail": "images/gallery/thumbs/202412 Nara (2).jpg",
+      "sha256": "33be2c6f5c8f22aa171568e9c4081ddcbd4e694c6a3d87dab6f479e7c022b421"
+    },
+    {
+      "src": "images/gallery/processed/202412 Kyoto (2).jpg",
+      "thumbnail": "images/gallery/thumbs/202412 Kyoto (2).jpg",
+      "sha256": "6f880cbb0854eb21364ba6b17d84d28271b9d06fad42450e9732078a235f838d"
+    },
+    {
+      "src": "images/gallery/processed/202412 Kyoto (3).jpg",
+      "thumbnail": "images/gallery/thumbs/202412 Kyoto (3).jpg",
+      "sha256": "9b509291b6b8ed8df371af0f961262aa5646b3ddce5b59d7f3aa8e5075d49656"
+    },
+    {
+      "src": "images/gallery/processed/202412 Osaka (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202412 Osaka (2).jpg",
+      "sha256": "0585d5cda8f3389367ae7e78a377732eef7398ff9aea9560bf819c3f0235a8fc"
+    },
+    {
+      "src": "images/gallery/processed/202412 Osaka (3).JPG",
+      "thumbnail": "images/gallery/thumbs/202412 Osaka (3).jpg",
+      "sha256": "9dcef3ebdf9bf8b4773d6b8129c93c593e7cd02679714d37b1c748ed723c1f1a"
+    },
+    {
+      "src": "images/gallery/processed/202412 Osaka.JPG",
+      "thumbnail": "images/gallery/thumbs/202412 Osaka.jpg",
+      "sha256": "76e65ab4e39ee80c2220e29a9e8d1944e5f00d11b3f2c85606ec815a8d60de9e"
+    },
+    {
+      "src": "images/gallery/processed/202412 Osaka (4).JPG",
+      "thumbnail": "images/gallery/thumbs/202412 Osaka (4).jpg",
+      "sha256": "572c62ce6d8e85429af75fcbb9d52c9281aacdfacc80304f3b3274d0f2189ec2"
+    },
+    {
+      "src": "images/gallery/processed/202412 Nara.JPG",
+      "thumbnail": "images/gallery/thumbs/202412 Nara.jpg",
+      "sha256": "fbc1840036c744c078412a4630f8af7271045e33feda455a481ae5d980335392"
+    },
+    {
+      "src": "images/gallery/processed/202412 Kyoto.JPG",
+      "thumbnail": "images/gallery/thumbs/202412 Kyoto.jpg",
+      "sha256": "c194ea460aa4460099d627201278f9ede2d91b4e127b6edb373a09aa08ddd508"
+    },
+    {
+      "src": "images/gallery/processed/202412 Kyoto (5).JPG",
+      "thumbnail": "images/gallery/thumbs/202412 Kyoto (5).jpg",
+      "sha256": "a94e469f33b436ed96addf04fd06c6624d7c94bb07d95c935358879cff60d21d"
+    },
+    {
+      "src": "images/gallery/processed/202412 Kyoto (4).JPG",
+      "thumbnail": "images/gallery/thumbs/202412 Kyoto (4).jpg",
+      "sha256": "c009bfd12049fadd7880b990f5c6f0b4b19cbf60fe0a28738480064d8dbd08ff"
+    },
+    {
+      "src": "images/gallery/processed/202502 Roppongi.jpg",
+      "thumbnail": "images/gallery/thumbs/202502 Roppongi.jpg",
+      "sha256": "c27ec33df6c978bec0822ec23e939c49178acb0cf7738f99c30765979b430e2a"
+    },
+    {
+      "src": "images/gallery/processed/202412 Tokyo (3).jpg",
+      "thumbnail": "images/gallery/thumbs/202412 Tokyo (3).jpg",
+      "sha256": "bc47c3a8eb3526eed88bb57c634fc2c926635fde90599ff6834a32c2fae432b9"
+    },
+    {
+      "src": "images/gallery/processed/202412 Shinjuku.JPG",
+      "thumbnail": "images/gallery/thumbs/202412 Shinjuku.jpg",
+      "sha256": "66c26df85fc83559c483f1658df32e035f748b15cba6bdaf4c6c5b0f7c99e17c"
+    },
+    {
+      "src": "images/gallery/processed/202502 Shibuya.jpg",
+      "thumbnail": "images/gallery/thumbs/202502 Shibuya.jpg",
+      "sha256": "dfc4bce7af7b3b431855097c362a1bb4de6e962a33ed40706006cc70e75b4f38"
+    },
+    {
+      "src": "images/gallery/processed/202412 Tokyo.JPG",
+      "thumbnail": "images/gallery/thumbs/202412 Tokyo.jpg",
+      "sha256": "4d3e12e4a9e1f12e6e7406de63e1f6b332a03f09a10a0930c2ddfb69442827e6"
+    },
+    {
+      "src": "images/gallery/processed/202412 Tokyo Asakusa.JPG",
+      "thumbnail": "images/gallery/thumbs/202412 Tokyo Asakusa.jpg",
+      "sha256": "7b50b8fc09fa86733740412ccd63e1623b8b0f97dea9337de07ee46d9b397491"
+    },
+    {
+      "src": "images/gallery/processed/202412 Champaign.JPG",
+      "thumbnail": "images/gallery/thumbs/202412 Champaign.jpg",
+      "sha256": "bd2d4781159447cd2c4edc41358a3cdce3d806d7cfac56373d6e207445a4d2ce"
+    },
+    {
+      "src": "images/gallery/processed/202412 Champaign (2).jpg",
+      "thumbnail": "images/gallery/thumbs/202412 Champaign (2).jpg",
+      "sha256": "e9d79fb37a0d1117af433daae6f4feae3ecac2ad50b9d6fe789313bca4c3d1d2"
+    },
+    {
+      "src": "images/gallery/processed/202407 Prague (3).JPG",
+      "thumbnail": "images/gallery/thumbs/202407 Prague (3).jpg",
+      "sha256": "1ced356388a14dcf485a8b3d1130881380c8d523ab30a98536fd2d95192fe984"
+    },
+    {
+      "src": "images/gallery/processed/202407 Prague (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202407 Prague (2).jpg",
+      "sha256": "0c7d6c5e2a6943495a1febe5a25e139e5b1d66d71f017b923ec1143616571e55"
+    },
+    {
+      "src": "images/gallery/processed/202407 Prague.JPG",
+      "thumbnail": "images/gallery/thumbs/202407 Prague.jpg",
+      "sha256": "e798faf7030b69ecd817ad8843a3e410424b1536df5ecddb706c9638255c5f2d"
+    },
+    {
+      "src": "images/gallery/processed/202407 Prague (4).jpg",
+      "thumbnail": "images/gallery/thumbs/202407 Prague (4).jpg",
+      "sha256": "861362912c52bf045a2cf75abff3cd168353f58ccf2b26a1b39630e87f4d0cfb"
+    },
+    {
+      "src": "images/gallery/processed/202407 Vienna.JPG",
+      "thumbnail": "images/gallery/thumbs/202407 Vienna.jpg",
+      "sha256": "aa33cc7a92a2941a4d39dac0282b1c5badd098500a5c42a939aa0573144df661"
+    },
+    {
+      "src": "images/gallery/processed/202407 Lake Tahoe (3).jpg",
+      "thumbnail": "images/gallery/thumbs/202407 Lake Tahoe (3).jpg",
+      "sha256": "0a0c4d11713ae35fa0974f188873893ff62f2590a7650e6772c4d882a43bb800"
+    },
+    {
+      "src": "images/gallery/processed/202407 Lake Tahoe.jpg",
+      "thumbnail": "images/gallery/thumbs/202407 Lake Tahoe.jpg",
+      "sha256": "f8e4994c27ab1972ebedf444638d1f0c30908dbd17fb2fb4b8c1256b0cceafc7"
+    },
+    {
+      "src": "images/gallery/processed/202407 Lake Tahoe (2).jpg",
+      "thumbnail": "images/gallery/thumbs/202407 Lake Tahoe (2).jpg",
+      "sha256": "f658412b069f611d29a44bf434c90b94b1d38a43d32a534bb324f81fb6655b03"
+    },
+    {
+      "src": "images/gallery/processed/202406 Half Moon Bay.jpg",
+      "thumbnail": "images/gallery/thumbs/202406 Half Moon Bay.jpg",
+      "sha256": "302661c66ec1f296190be0b5256c6b8fe6471e51021886a3ea00a3194ab7ca2c"
+    },
+    {
+      "src": "images/gallery/processed/202406 Half Moon Bay (2).jpg",
+      "thumbnail": "images/gallery/thumbs/202406 Half Moon Bay (2).jpg",
+      "sha256": "31e8ab55bfe601dfb7357c2964953949701d37cdd207a4f3c6437bc975581ccb"
+    },
+    {
+      "src": "images/gallery/processed/202406 Monterey (2).jpg",
+      "thumbnail": "images/gallery/thumbs/202406 Monterey (2).jpg",
+      "sha256": "6a0a405766c4ba8f09ed5e5e8a92339c4dfb23162f8380c6ec040eb626f18140"
+    },
+    {
+      "src": "images/gallery/processed/202406 Monterey.jpg",
+      "thumbnail": "images/gallery/thumbs/202406 Monterey.jpg",
+      "sha256": "13c2d39da3b1d1893a5839408b13a63fddf02fa87a380de7cf6714cab8741591"
+    },
+    {
+      "src": "images/gallery/processed/202406 Santa Clara.jpg",
+      "thumbnail": "images/gallery/thumbs/202406 Santa Clara.jpg",
+      "sha256": "ca3d607f70c36e1367f620921b838cfbec086ce242a3878ed21d1b56eecbd20b"
+    },
+    {
+      "src": "images/gallery/processed/202406 Monterey (3).jpg",
+      "thumbnail": "images/gallery/thumbs/202406 Monterey (3).jpg",
+      "sha256": "e45ec80f7ecc009e189772daa0e71e9886da8ae9cb4a76f3c31d50b4d43fd187"
+    },
+    {
+      "src": "images/gallery/processed/202405 Half Moon Bay.JPG",
+      "thumbnail": "images/gallery/thumbs/202405 Half Moon Bay.jpg",
+      "sha256": "d7235c000aee220ed5b8a6f48f58047026a2f3c15ce194d0b5ba06e6a44571e8"
+    },
+    {
+      "src": "images/gallery/processed/202312 Istanbul (3).jpg",
+      "thumbnail": "images/gallery/thumbs/202312 Istanbul (3).jpg",
+      "sha256": "e04f022d4d72a9a650e42c8d4e9bacd0ba9a93a8329675532fadf82f5f9adbbd"
+    },
+    {
+      "src": "images/gallery/processed/202312 Istanbul (2).jpg",
+      "thumbnail": "images/gallery/thumbs/202312 Istanbul (2).jpg",
+      "sha256": "4588230526303501bd554eb83186cf46fa04dd1982a64a1af8743ae0b023490c"
+    },
+    {
+      "src": "images/gallery/processed/202312 Istanbul.jpg",
+      "thumbnail": "images/gallery/thumbs/202312 Istanbul.jpg",
+      "sha256": "90646d230e92c81dbb1bc37b25b1903973c7b97f2310616b434677ba6f91deca"
+    },
+    {
+      "src": "images/gallery/processed/202308 Seattle.jpg",
+      "thumbnail": "images/gallery/thumbs/202308 Seattle.jpg",
+      "sha256": "a4b418207465f009b1786aabe03db145063fcdb7f347a0ccc11a45dd0d56ea6e"
+    },
+    {
+      "src": "images/gallery/processed/202308 Los Angeles.jpg",
+      "thumbnail": "images/gallery/thumbs/202308 Los Angeles.jpg",
+      "sha256": "f26b145d2d7f30b913a4dc5e5311ac755ca4868d320c977fb496e7025fda6869"
+    },
+    {
+      "src": "images/gallery/processed/202308 Los Angeles (2).jpg",
+      "thumbnail": "images/gallery/thumbs/202308 Los Angeles (2).jpg",
+      "sha256": "7ac91e388c0f411aaf6d0aba16bc5dc152e2e0b96d7cd4d00bd14244f9ce1f16"
+    },
+    {
+      "src": "images/gallery/processed/202307 Seattle.jpg",
+      "thumbnail": "images/gallery/thumbs/202307 Seattle.jpg",
+      "sha256": "2acfd9adeac2a913d15e03629df0e372e611eb39ef7924db1d8121ea46d4ce29"
+    },
+    {
+      "src": "images/gallery/processed/202306 Seattle.jpg",
+      "thumbnail": "images/gallery/thumbs/202306 Seattle.jpg",
+      "sha256": "2df94c4f107aeaa1582fb883a894f74fd9700dd66f70bb000a28847c759bdebf"
+    },
+    {
+      "src": "images/gallery/processed/202306 Seattle (2).jpg",
+      "thumbnail": "images/gallery/thumbs/202306 Seattle (2).jpg",
+      "sha256": "45dabf5b4b9f8e3b76fc68db2fa93b61570e78a0eddd28fddd04f7feb5daf9ce"
+    },
+    {
+      "src": "images/gallery/processed/202305 Seattle.jpg",
+      "thumbnail": "images/gallery/thumbs/202305 Seattle.jpg",
+      "sha256": "a0ed11db75a2086a7e9bbbc09566cdf52f9c071bfe4c5f2c75b762c0870ef7ce"
+    },
+    {
+      "src": "images/gallery/processed/202300 Seattle (2).jpg",
+      "thumbnail": "images/gallery/thumbs/202300 Seattle (2).jpg",
+      "sha256": "14cd903dfd99abdab43ba4c574c0eca43acd2073cf0d41491f99b6b3fa1678a4"
+    },
+    {
+      "src": "images/gallery/processed/202210 Champaign.JPG",
+      "thumbnail": "images/gallery/thumbs/202210 Champaign.jpg",
+      "sha256": "cd57f55ddc611b493b332cd2b25b118939c5194fbfc1ec9d98cad1a66f96824c"
+    },
+    {
+      "src": "images/gallery/processed/202207 Chengdu (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202207 Chengdu (2).jpg",
+      "sha256": "19bac89886974dcfd3370306512cd7ef3fffbaa7e2bcbf0bb2b4e9e4cdc95a9b"
+    },
+    {
+      "src": "images/gallery/processed/202207 Chongqing (3).JPG",
+      "thumbnail": "images/gallery/thumbs/202207 Chongqing (3).jpg",
+      "sha256": "db4d2cea9722a92296cd7db149e4b9ef2c00ca493442b385d60e3a45bed51262"
+    },
+    {
+      "src": "images/gallery/processed/202207 Shangri-La.JPG",
+      "thumbnail": "images/gallery/thumbs/202207 Shangri-La.jpg",
+      "sha256": "3a4a897aea053fa5b7d98122ad26868f583e2c0892f72eed61750839342593a7"
+    },
+    {
+      "src": "images/gallery/processed/202207 Shangri-La (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202207 Shangri-La (2).jpg",
+      "sha256": "6a9812b06abe6749c6a5bc123b862e54ca5938191fcc7c2ba2ff81af4dd3b370"
+    },
+    {
+      "src": "images/gallery/processed/202207 Shangri-La (3).JPG",
+      "thumbnail": "images/gallery/thumbs/202207 Shangri-La (3).jpg",
+      "sha256": "b2fe2304dba76d00876b4dfbe6bb49fef084ccb1a69ae5d26e206345f7ccbe76"
+    },
+    {
+      "src": "images/gallery/processed/202207 Shangri-La (4).JPG",
+      "thumbnail": "images/gallery/thumbs/202207 Shangri-La (4).jpg",
+      "sha256": "b2a5f172300090646f026c63cc5ec2b598f7ab48a74492216d5b7d9ccefd4ad5"
+    },
+    {
+      "src": "images/gallery/processed/202207 Chengdu.JPG",
+      "thumbnail": "images/gallery/thumbs/202207 Chengdu.jpg",
+      "sha256": "e5aa6fe18f25d166d1b557d0252ee9fa2b344fa86d28de8e9bd2ca862736c66f"
+    },
+    {
+      "src": "images/gallery/processed/202207 Chongqing (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202207 Chongqing (2).jpg",
+      "sha256": "bfc8dbcddcf2177fc952bcbb393bcd1ff857a352b3bf5a5b14317785f43b0d66"
+    },
+    {
+      "src": "images/gallery/processed/202206 Dali (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202206 Dali (2).jpg",
+      "sha256": "f143b0d62af30e6ae9775e710f01c4630cd7bfb74fef09cb881e2fef7644b9c8"
+    },
+    {
+      "src": "images/gallery/processed/202206 Dali.jpg",
+      "thumbnail": "images/gallery/thumbs/202206 Dali.jpg",
+      "sha256": "1b613802ee9db1ebc415367e74f88de8c2410fb68cdbdddae72b22d8f53785c0"
+    },
+    {
+      "src": "images/gallery/processed/202206 Handan.jpg",
+      "thumbnail": "images/gallery/thumbs/202206 Handan.jpg",
+      "sha256": "1803e4e357ccc6bb255b2277ce6b6be6da3127e6c447ea9ef34d1f1543c10ee5"
+    },
+    {
+      "src": "images/gallery/processed/202205 Wuhan.JPG",
+      "thumbnail": "images/gallery/thumbs/202205 Wuhan.jpg",
+      "sha256": "00f5f89babe8cd79a45f86c60b9033746451cb7346571bc2b8adac0eba98d972"
+    },
+    {
+      "src": "images/gallery/processed/202205 Wuhan (2).jpg",
+      "thumbnail": "images/gallery/thumbs/202205 Wuhan (2).jpg",
+      "sha256": "01e72a4bd0d7344de0cd544dcce3b7e4640e45919324e9a693f3df8d95fdbabc"
+    },
+    {
+      "src": "images/gallery/processed/202205 Shenzhen (5).JPG",
+      "thumbnail": "images/gallery/thumbs/202205 Shenzhen (5).jpg",
+      "sha256": "adfc18cf8f58c732e5ab5db87ce6c71e9f0c5e99b2c4fe63d16007276180631b"
+    },
+    {
+      "src": "images/gallery/processed/202205 Shenzhen.jpg",
+      "thumbnail": "images/gallery/thumbs/202205 Shenzhen.jpg",
+      "sha256": "498ff524ad8e903112322eae58c68182ac379c31335e0483f79c7896b60947c9"
+    },
+    {
+      "src": "images/gallery/processed/202205 Shenzhen (3).JPG",
+      "thumbnail": "images/gallery/thumbs/202205 Shenzhen (3).jpg",
+      "sha256": "ac19f8d72d16e23c6cb8c6dcbe6689aaadc7584a51e5d4bed2ff784de5abfd63"
+    },
+    {
+      "src": "images/gallery/processed/202205 Shenzhen (2).jpg",
+      "thumbnail": "images/gallery/thumbs/202205 Shenzhen (2).jpg",
+      "sha256": "1f9bd8f2f9b681e2581202b488fba6e2a66a8123a9f977296187ff4ea9bbd09d"
+    },
+    {
+      "src": "images/gallery/processed/202200 Chicago.jpeg",
+      "thumbnail": "images/gallery/thumbs/202200 Chicago.jpg",
+      "sha256": "a9c4812b0ca50a8d584e13f5515541839295ca142d41311788c9ba0b7ccf5690"
+    },
+    {
+      "src": "images/gallery/processed/202112 Changchun.jpg",
+      "thumbnail": "images/gallery/thumbs/202112 Changchun.jpg",
+      "sha256": "e26771cfad528534d9631f2de6eca1692137c6cb73c4d27e05932cb86bcd96c3"
+    },
+    {
+      "src": "images/gallery/processed/202106 Chongqing (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202106 Chongqing (2).jpg",
+      "sha256": "d232367783e2c9d0fdc12bd0e85f180ca49a1ff20c8927d4641d8bee6be031bf"
+    },
+    {
+      "src": "images/gallery/processed/202106 Chongqing (3).JPG",
+      "thumbnail": "images/gallery/thumbs/202106 Chongqing (3).jpg",
+      "sha256": "467aa5091060b9ea3c882b8dc95905fd0bab6f8b257153e6ce5a2f9ba9d320b7"
+    },
+    {
+      "src": "images/gallery/processed/202106 Chongqing (4).JPG",
+      "thumbnail": "images/gallery/thumbs/202106 Chongqing (4).jpg",
+      "sha256": "accb9e21c50eda93cc58ec17079b9b814ef54dcd77eb72f886597b74ce4bbbe3"
+    },
+    {
+      "src": "images/gallery/processed/202106 Chongqing.JPG",
+      "thumbnail": "images/gallery/thumbs/202106 Chongqing.jpg",
+      "sha256": "9333403d316c0cf618b496b7ea329095331c2b9a4494d0cc1bf7cd2b8fe64f38"
+    },
+    {
+      "src": "images/gallery/processed/202106 Chengdu.JPG",
+      "thumbnail": "images/gallery/thumbs/202106 Chengdu.jpg",
+      "sha256": "3e1b8113c54ba6b4e2091cf2f75fa3cb8db4812eaaaeb87b591b0d2dd82d1582"
+    },
+    {
+      "src": "images/gallery/processed/202106 Chengdu (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202106 Chengdu (2).jpg",
+      "sha256": "c5cb2c9520bd5dfd634a6fe8a97dc65a1d994754dc5e17f907b6d0e67d16fe64"
+    },
+    {
+      "src": "images/gallery/processed/202103 Shanghai.JPG",
+      "thumbnail": "images/gallery/thumbs/202103 Shanghai.jpg",
+      "sha256": "8bfdce716a8befa27b1f3a90fd60943fcf5d8771c727284ca221162d16b11737"
+    },
+    {
+      "src": "images/gallery/processed/202103 Shanghai (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202103 Shanghai (2).jpg",
+      "sha256": "f92292371db3467e61561ce2fcd4a16b8c5a36a424fbea4fe7c89fbf54bd83fa"
+    },
+    {
+      "src": "images/gallery/processed/202103 Shanghai (3).JPG",
+      "thumbnail": "images/gallery/thumbs/202103 Shanghai (3).jpg",
+      "sha256": "13374461cbd5a4f26994e38ded888b5c90a3986b60010f64b1a46d4b025c329f"
+    },
+    {
+      "src": "images/gallery/processed/202103 Suzhou.JPG",
+      "thumbnail": "images/gallery/thumbs/202103 Suzhou.jpg",
+      "sha256": "e0c810d8c2e18c11e07763031fad0a0a8e196b375ab5a1d3a47f5062af7019da"
+    },
+    {
+      "src": "images/gallery/processed/202103 Suzhou (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202103 Suzhou (2).jpg",
+      "sha256": "efdc9ad1078feae14fc92c566c067a9df22a1791aa6aca7c4bf2da37f3040cfc"
+    },
+    {
+      "src": "images/gallery/processed/202103 Suzhou (3).JPG",
+      "thumbnail": "images/gallery/thumbs/202103 Suzhou (3).jpg",
+      "sha256": "c8fe971c0f6347e46754ac6c8f89d17835bba2e0e2896d5a588e3e57662c7a98"
+    },
+    {
+      "src": "images/gallery/processed/202103 Nanjing.JPG",
+      "thumbnail": "images/gallery/thumbs/202103 Nanjing.jpg",
+      "sha256": "5d6ce9a98e3da867e558a0d89fa37ec6283efbb68d8a5e016074d4fa0c6d71df"
+    },
+    {
+      "src": "images/gallery/processed/202103 Nanjing (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202103 Nanjing (2).jpg",
+      "sha256": "e41fed9bbeccc156cb1ba31be60dc0d29da019f2a086731e5913aa6ccda6af7d"
+    },
+    {
+      "src": "images/gallery/processed/202103 Nanjing (3).jpg",
+      "thumbnail": "images/gallery/thumbs/202103 Nanjing (3).jpg",
+      "sha256": "46eaddc5c2113410ad62dcbced8d806a630fcccaffcb525819acf81d8ec8e1fc"
+    },
+    {
+      "src": "images/gallery/processed/202101 Changchun.JPG",
+      "thumbnail": "images/gallery/thumbs/202101 Changchun.jpg",
+      "sha256": "dbaba47d8736c472991f9dacd18a46a8cfdabdf31f6f49b06e08cd08611587c8"
+    },
+    {
+      "src": "images/gallery/processed/202011 Changchun (2).JPG",
+      "thumbnail": "images/gallery/thumbs/202011 Changchun (2).jpg",
+      "sha256": "39746938db646a37f31db7737fae5f6145f446d2d947050fe18e129d3c4c4c87"
+    },
+    {
+      "src": "images/gallery/processed/202011 Changchun.JPG",
+      "thumbnail": "images/gallery/thumbs/202011 Changchun.jpg",
+      "sha256": "fa62824cbe090b414b7d82be06380cc0015d82c2555a9319c05505b1c1f403cf"
+    },
+    {
+      "src": "images/gallery/processed/202011 Changchun (3).JPG",
+      "thumbnail": "images/gallery/thumbs/202011 Changchun (3).jpg",
+      "sha256": "5f5eedd0d1b9546ebc2758d55585ffb1f0504170fa883024252fbff68a94cfba"
+    },
+    {
+      "src": "images/gallery/processed/202004 Handan.JPG",
+      "thumbnail": "images/gallery/thumbs/202004 Handan.jpg",
+      "sha256": "7f51b75f5954f79a4167bba0bcf85ca048e3fb4ba5374805914d978bddc3c237"
+    },
+    {
+      "src": "images/gallery/processed/201912 Changchun (2).JPG",
+      "thumbnail": "images/gallery/thumbs/201912 Changchun (2).jpg",
+      "sha256": "1885ee11d7d00d7d4e627f33852ae29cf70ce91df1b09215de9597131457cec0"
+    },
+    {
+      "src": "images/gallery/processed/201912 Changchun.JPG",
+      "thumbnail": "images/gallery/thumbs/201912 Changchun.jpg",
+      "sha256": "4e9eb245c0db887915fffda696b42e65ff69bcd085bed4b713f6b564b0b00d57"
+    },
+    {
+      "src": "images/gallery/processed/201907 Phuket Thailand.JPG",
+      "thumbnail": "images/gallery/thumbs/201907 Phuket Thailand.jpg",
+      "sha256": "07a3c873d75672733811414d86967f4ca94590b5e480e5b67ce11a4d90878d51"
+    },
+    {
+      "src": "images/gallery/processed/201907 Phuket Thailand (2).JPG",
+      "thumbnail": "images/gallery/thumbs/201907 Phuket Thailand (2).jpg",
+      "sha256": "f4ff58afc98ff7bf9d4459293b34f6d6fb8e96dfc08d699005ebbfc97b47ae27"
+    },
+    {
+      "src": "images/gallery/processed/201907 Phuket Thailand (3).JPG",
+      "thumbnail": "images/gallery/thumbs/201907 Phuket Thailand (3).jpg",
+      "sha256": "a844e5b6229bbabf5c3c3c8c502d634afef10b1f7dde761122eb08d2f5c8a06b"
+    },
+    {
+      "src": "images/gallery/processed/201907 Phuket Thailand (4).JPG",
+      "thumbnail": "images/gallery/thumbs/201907 Phuket Thailand (4).jpg",
+      "sha256": "d3fbb3d488df0cde41271fb190b21a46679f87ea7f410c091cfca35f6f53a869"
+    },
+    {
+      "src": "images/gallery/processed/201907 Phuket Thailand (5).JPG",
+      "thumbnail": "images/gallery/thumbs/201907 Phuket Thailand (5).jpg",
+      "sha256": "9b25afdb36b16b84acb61b30e98a08f011418cf374b48b042fcfeb07289d02aa"
+    },
+    {
+      "src": "images/gallery/processed/201906 Beijing.jpg",
+      "thumbnail": "images/gallery/thumbs/201906 Beijing.jpg",
+      "sha256": "b1fdcb96b0342b34a0a6b24548cf9080583c27e41854d3a26a33522c43a828eb"
+    },
+    {
+      "src": "images/gallery/processed/201905 Beijing.jpg",
+      "thumbnail": "images/gallery/thumbs/201905 Beijing.jpg",
+      "sha256": "8b958c502276428f32642bc79a0acef4ef59de0f8fe3ed3b31c1278240ae8024"
+    },
+    {
+      "src": "images/gallery/processed/201904 Beijing.JPG",
+      "thumbnail": "images/gallery/thumbs/201904 Beijing.jpg",
+      "sha256": "190d210e21b88e7579fdb094f6e944e589880e5a43591f29c088897c82313d23"
+    }
+  ],
+  "outputs": {
+    "collage-desktop-b0.webp": {
+      "bytes": 415948,
+      "sha256": "c51d32e8029909d70ac883711335b68deb7fc2d06baad346048f9110f0b2be5b"
+    },
+    "collage-desktop-b4.webp": {
+      "bytes": 147192,
+      "sha256": "ecaac1d01d17553ba7c65975cfb3cacb9918c0900ae44e069ed8c57abbca7708"
+    },
+    "collage-desktop-b7.webp": {
+      "bytes": 103692,
+      "sha256": "6be9a81a247d51f878f342087cf2da7a45d6f20d64576086a943289e2c559d1b"
+    },
+    "collage-desktop-b12.webp": {
+      "bytes": 77668,
+      "sha256": "3412d15dc3c5e6f8fc0414d55bb536887722519a9502ce95bc914635de15d043"
+    },
+    "collage-desktop-b20.webp": {
+      "bytes": 56714,
+      "sha256": "0e70e835aaa31066978ed748fa0b884a792aad4ed7bba6843f323c80186b83b3"
+    },
+    "collage-mobile-b0.webp": {
+      "bytes": 417210,
+      "sha256": "b4de509d0838e44d9bbec848880bdb8712f3a1aac590e32d6669015ee50515c3"
+    },
+    "collage-mobile-b4.webp": {
+      "bytes": 146638,
+      "sha256": "920d7f94a620a079e40faa8b98b57b859a16361319cf27dd0a82711c57f1cf6d"
+    },
+    "collage-mobile-b7.webp": {
+      "bytes": 104044,
+      "sha256": "0dee02081014034aff5d6423a600e9ecbc44db23cbac61cdec87bbf82be89c7d"
+    },
+    "collage-mobile-b12.webp": {
+      "bytes": 78750,
+      "sha256": "ff546bcbec6e5a4af731a87523b855cdba94f7fa635e6a9c80ecbe0d60c59818"
+    },
+    "collage-mobile-b20.webp": {
+      "bytes": 57328,
+      "sha256": "4e8d120890279e76a4fd1e5300af0ab6d81ff89c67de413abdf9976c4c54bf82"
+    },
+    "data.js": {
+      "bytes": 8829,
+      "sha256": "483da44186b68cfe4d0c6565f630926b678f875c515e0f2994170ffee52155b0"
+    }
+  }
+}

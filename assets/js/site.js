@@ -4,11 +4,15 @@ function initNavigation() {
   const backToTop = document.getElementById("backToTop");
 
   function setActiveNav() {
-    const scrollPosition = window.scrollY + 120;
+    // Same offset as the anchor jumps below the sticky navigation (collage.js).
+    const navOffset = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--p-scroll-pad")) || 118;
+    const scrollPosition = window.scrollY + navOffset + 2;
     let activeId = sections[0].id;
     sections.forEach(section => {
       if (section.offsetTop <= scrollPosition) activeId = section.id;
     });
+    // In a tall window the last section cannot reach that line, so the end of the page selects it.
+    if (Math.ceil(window.scrollY + window.innerHeight) >= document.documentElement.scrollHeight - 1) activeId = sections[sections.length - 1].id;
     navLinks.forEach(link => {
       link.classList.toggle("active", link.getAttribute("href") === "#" + activeId);
     });
@@ -744,40 +748,13 @@ function initGallery() {
     return `${sortedYears[0]} - ${sortedYears[sortedYears.length - 1]}`;
   }
 
-  function tuneLocationOverlay(item, image) {
-    const applyOverlay = () => {
-      try {
-        const canvas = document.createElement("canvas");
-        const context = canvas.getContext("2d", { willReadFrequently: true });
-        if (!context || !image.naturalWidth || !image.naturalHeight) return;
+  // Overlay strength under each cover's label, precomputed from the photo's
+  // brightness with the background texture (scripts/build-background.py).
+  const coverOverlays = (typeof collageBackground === "object" && collageBackground.overlays) || {};
 
-        const sampleSize = 64;
-        const sourceSize = Math.min(image.naturalWidth, image.naturalHeight) * 0.5;
-        const sourceX = (image.naturalWidth - sourceSize) / 2;
-        const sourceY = (image.naturalHeight - sourceSize) / 2;
-        canvas.width = sampleSize;
-        canvas.height = sampleSize;
-        context.drawImage(image, sourceX, sourceY, sourceSize, sourceSize, 0, 0, sampleSize, sampleSize);
-
-        const pixels = context.getImageData(0, 0, sampleSize, sampleSize).data;
-        let luminance = 0;
-        for (let index = 0; index < pixels.length; index += 4) {
-          luminance += 0.2126 * pixels[index] + 0.7152 * pixels[index + 1] + 0.0722 * pixels[index + 2];
-        }
-        luminance /= pixels.length / 4;
-        const overlayOpacity = Math.min(0.58, Math.max(0.16, 0.12 + (luminance / 255) * 0.54));
-        item.style.setProperty("--city-overlay-opacity", overlayOpacity.toFixed(2));
-      } catch (error) {
-        item.style.setProperty("--city-overlay-opacity", "0.34");
-      }
-    };
-
-    if (image.complete) {
-      applyOverlay();
-    } else {
-      image.addEventListener("load", applyOverlay, { once: true });
-      image.addEventListener("error", () => item.style.setProperty("--city-overlay-opacity", "0.34"), { once: true });
-    }
+  function tuneLocationOverlay(item, src) {
+    const opacity = coverOverlays[src];
+    item.style.setProperty("--city-overlay-opacity", String(typeof opacity === "number" ? opacity : 0.34));
   }
 
   function renderLocationGallery() {
@@ -795,7 +772,7 @@ function initGallery() {
       item.innerHTML = `<img src="${thumbnailSrc(coverPhoto.src)}" alt="${group.location}" width="260" height="260" loading="lazy" decoding="async"><span class="gallery-city-label"><span class="gallery-city-title">${group.location}</span>${regionText}</span><span class="gallery-city-meta"><span>${imageText} &middot; ${formatYearRange(group.years)}</span></span>`;
       item.addEventListener("click", () => openLightbox(lightboxIndexes.indexOf(group.indexes[0]), lightboxIndexes));
       galleryGrid.appendChild(item);
-      tuneLocationOverlay(item, item.querySelector("img"));
+      tuneLocationOverlay(item, coverPhoto.src);
     });
     updateLocationButton(locationGroups.length);
   }

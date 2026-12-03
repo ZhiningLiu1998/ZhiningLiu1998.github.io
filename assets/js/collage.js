@@ -1,0 +1,482 @@
+/*
+ * Collage design: light/dark appearance, the baked photo background and its
+ * settings, card pointer feedback, keyboard focus around the sticky
+ * navigation and visitor map scaling. Loaded in <head>, after
+ * images/background/data.js, so the appearance applies before the first paint.
+ */
+(() => {
+  const root = document.documentElement;
+  const background = typeof collageBackground === "object" ? collageBackground : null;
+  const colorScheme = matchMedia("(prefers-color-scheme: dark)");
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  const finePointer = matchMedia("(hover: hover) and (pointer: fine)");
+  const THEME_KEY = "homepage-appearance";
+  const BACKGROUND_KEY = "homepage-collage";
+  const BLUR_LEVELS = background?.blurLevels?.length ? background.blurLevels : [7];
+  const DEFAULTS = { blur: 7, tilt: -12, speed: 0.65 };
+  const RANGES = {
+    tilt: { min: -25, max: 25, step: 1 },
+    speed: { min: 0.25, max: 2, step: 0.05 },
+  };
+  // Drift in CSS px per second at 1x, the average of the earlier photo columns.
+  const DRIFT_SPEED = 15;
+
+  function read(key) {
+    try { return localStorage.getItem(key); } catch { return null; }
+  }
+
+  function store(key, value) {
+    try { localStorage.setItem(key, value); } catch {}
+  }
+
+  const isTheme = value => value === "light" || value === "dark";
+  const queryTheme = new URLSearchParams(location.search).get("theme");
+  let themeChoice = isTheme(queryTheme) ? queryTheme : isTheme(read(THEME_KEY)) ? read(THEME_KEY) : null;
+  root.dataset.theme = themeChoice || (colorScheme.matches ? "dark" : "light");
+
+  // Saved settings; blur snaps to the nearest baked level.
+  let saved;
+  try { saved = JSON.parse(read(BACKGROUND_KEY)); } catch {}
+  const nearestBlur = value => BLUR_LEVELS.reduce((best, level) => (Math.abs(level - value) < Math.abs(best - value) ? level : best));
+  const settings = { ...DEFAULTS, blur: nearestBlur(DEFAULTS.blur) };
+  if (typeof saved?.blur === "number" && Number.isFinite(saved.blur)) settings.blur = nearestBlur(saved.blur);
+  Object.entries(RANGES).forEach(([key, range]) => {
+    const value = saved?.[key];
+    if (typeof value === "number" && Number.isFinite(value)) settings[key] = Math.min(range.max, Math.max(range.min, value));
+  });
+  // null follows the system setting; true or false is the visitor's choice.
+  let motionChoice = typeof saved?.motion === "boolean" ? saved.motion : null;
+
+  function saveSettings() {
+    store(BACKGROUND_KEY, JSON.stringify(motionChoice === null ? settings : { ...settings, motion: motionChoice }));
+  }
+
+  // Background texture. Only the texture in use is loaded; it replaces the
+  // previous one once decoded, so a change of blur or layout never flashes.
+  let plane = null;
+  let texture = null;
+  let drift = null;
+  let period = 0;
+  let shown = null;
+  let pending = null;
+
+  function coverSize() {
+    const angle = Math.abs(settings.tilt) * Math.PI / 180;
+    const cos = Math.cos(angle);
+    const sin = Math.sin(angle);
+    return {
+      width: Math.ceil(innerWidth * cos + innerHeight * sin) + 2,
+      height: Math.ceil(innerHeight * cos + innerWidth * sin) + 2,
+    };
+  }
+
+  const displayScale = layout => (layout.displayCell || 210) / (layout.cell || 128);
+
+  function requestTexture() {
+    const layouts = background?.layouts;
+    if (!layouts?.desktop || !layouts.mobile) return;
+    const mobile = layouts.mobile;
+    const layout = coverSize().width <= mobile.width * displayScale(mobile) ? mobile : layouts.desktop;
+    const url = layout.files?.[String(settings.blur)];
+    if (!url || url === pending?.url || (!pending && url === shown?.url)) return;
+    const request = { url, layout };
+    pending = request;
+    const image = new Image();
+    image.decoding = "async";
+    image.fetchPriority = "low";
+    image.src = url;
+    image.decode().then(() => {
+      if (pending !== request) return;
+      pending = null;
+      shown = request;
+      applyTexture();
+    }, () => {
+      if (pending === request) pending = null;
+    });
+  }
+
+  function sizePlane() {
+    if (!plane) return;
+    const size = coverSize();
+    plane.style.width = `${size.width}px`;
+    plane.style.height = `${size.height}px`;
+    plane.style.transform = `translate(-50%, -50%) rotate(${settings.tilt}deg)`;
+    texture.style.height = `${size.height + period}px`;
+  }
+
+  function applyTexture() {
+    if (!shown || !texture) return;
+    const { layout, url } = shown;
+    const scale = displayScale(layout);
+    const height = layout.height * scale;
+    texture.style.backgroundImage = `url("${url}")`;
+    texture.style.backgroundSize = `${layout.width * scale}px ${height}px`;
+    if (height !== period) {
+      period = height;
+      drift?.cancel();
+      drift = texture.animate(
+        [{ transform: "translate3d(0, 0, 0)" }, { transform: `translate3d(0, ${-period}px, 0)` }],
+        { duration: (period / DRIFT_SPEED) * 1000, iterations: Infinity },
+      );
+      drift.playbackRate = settings.speed;
+      updateMotion();
+    }
+    sizePlane();
+    plane.classList.add("is-ready");
+  }
+
+  const motionAllowed = () => motionChoice ?? !reducedMotion.matches;
+  let motionToggle = null;
+  let overlayOpen = () => false;
+
+  function updateMotion() {
+    const running = motionAllowed() && !document.hidden && !overlayOpen();
+    if (drift) {
+      if (running) drift.play();
+      else drift.pause();
+    }
+    if (!motionToggle) return;
+    const label = motionAllowed() ? "Pause background" : "Play background";
+    motionToggle.setAttribute("aria-label", label);
+    motionToggle.title = label;
+    motionToggle.dataset.state = motionAllowed() ? "running" : "paused";
+  }
+
+  requestTexture();
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const backdrop = document.createElement("div");
+    backdrop.className = "backdrop";
+    backdrop.setAttribute("aria-hidden", "true");
+    backdrop.innerHTML = '<div class="backdrop-plane"><div class="backdrop-texture"></div></div>';
+    document.body.prepend(backdrop);
+    plane = backdrop.firstElementChild;
+    texture = plane.firstElementChild;
+    sizePlane();
+    applyTexture();
+
+    const lightbox = document.getElementById("lightbox");
+    const figViewer = document.getElementById("figViewer");
+    overlayOpen = () => Boolean(lightbox?.classList.contains("active") || (figViewer && !figViewer.hidden));
+
+    const nav = document.querySelector("nav");
+    const navInner = nav.querySelector(".nav-inner");
+    const controls = document.createElement("div");
+    controls.className = "site-appearance";
+    controls.innerHTML = `
+      <button class="site-control theme-toggle" type="button">
+        <svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.6"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 14.3A8.7 8.7 0 0 1 9.7 3.6a8.7 8.7 0 1 0 10.7 10.7Z"/></svg>
+      </button>
+      <button class="site-control motion-toggle" type="button">
+        <svg class="motion-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.5v11M15 6.5v11"/></svg>
+        <svg class="motion-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 6.2v11.6a.6.6 0 0 0 .9.5l9-5.8a.6.6 0 0 0 0-1l-9-5.8a.6.6 0 0 0-.9.5Z"/></svg>
+      </button>
+      <button class="site-control background-toggle" type="button" aria-label="Adjust background" title="Adjust background" aria-expanded="false" aria-controls="backgroundPanel">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h7m4 0h5M4 17h3m4 0h9"/><circle cx="13" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>
+      </button>`;
+    navInner.append(controls);
+    const themeToggle = controls.querySelector(".theme-toggle");
+    const backgroundToggle = controls.querySelector(".background-toggle");
+    motionToggle = controls.querySelector(".motion-toggle");
+
+    const SLIDERS = [
+      { key: "blur", label: "Blur", min: 0, max: BLUR_LEVELS.length - 1, step: 1 },
+      { key: "tilt", label: "Tilt", ...RANGES.tilt },
+      { key: "speed", label: "Speed", ...RANGES.speed },
+    ];
+    const panel = document.createElement("section");
+    panel.id = "backgroundPanel";
+    panel.className = "background-panel";
+    panel.hidden = true;
+    panel.setAttribute("role", "dialog");
+    panel.setAttribute("aria-labelledby", "backgroundTitle");
+    panel.innerHTML = `
+      <div class="background-panel-heading">
+        <strong id="backgroundTitle">Background</strong>
+        <button class="site-control background-close" type="button" aria-label="Close background settings">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      ${SLIDERS.map(slider => `
+        <div class="background-setting">
+          <label for="background-${slider.key}">${slider.label}</label>
+          <output for="background-${slider.key}" id="background-${slider.key}-value"></output>
+          <input id="background-${slider.key}" data-background="${slider.key}" type="range" min="${slider.min}" max="${slider.max}" step="${slider.step}">
+        </div>`).join("")}
+      <button class="background-reset" type="button">Reset</button>`;
+    document.body.append(panel);
+
+    function updateThemeButton() {
+      const dark = root.dataset.theme === "dark";
+      const label = dark ? "Switch to light appearance" : "Switch to dark appearance";
+      themeToggle.setAttribute("aria-label", label);
+      themeToggle.setAttribute("aria-pressed", String(dark));
+      themeToggle.title = label;
+    }
+
+    function applyTheme(value, remember = false) {
+      root.dataset.theme = value;
+      if (remember) {
+        themeChoice = value;
+        store(THEME_KEY, value);
+        // A link that names an appearance keeps naming the current one.
+        try {
+          const url = new URL(location.href);
+          if (url.searchParams.has("theme")) {
+            url.searchParams.set("theme", value);
+            history.replaceState(history.state, "", url);
+          }
+        } catch {}
+      }
+      updateThemeButton();
+    }
+
+    themeToggle.addEventListener("click", () => {
+      applyTheme(root.dataset.theme === "dark" ? "light" : "dark", true);
+    });
+    colorScheme.addEventListener("change", () => {
+      if (!themeChoice) applyTheme(colorScheme.matches ? "dark" : "light");
+    });
+    updateThemeButton();
+
+    motionToggle.addEventListener("click", () => {
+      motionChoice = !motionAllowed();
+      saveSettings();
+      updateMotion();
+    });
+    reducedMotion.addEventListener("change", updateMotion);
+    document.addEventListener("visibilitychange", updateMotion);
+    if (lightbox) new MutationObserver(updateMotion).observe(lightbox, { attributes: true, attributeFilter: ["class"] });
+    if (figViewer) new MutationObserver(updateMotion).observe(figViewer, { attributes: true, attributeFilter: ["hidden"] });
+    updateMotion();
+
+    function formatValue(key) {
+      if (key === "blur") return `${settings.blur} px`;
+      if (key === "tilt") return `${settings.tilt}\u00b0`;
+      return `${settings.speed.toFixed(2)}\u00d7`;
+    }
+
+    function updateBackground(remember = false) {
+      SLIDERS.forEach(({ key }) => {
+        const input = panel.querySelector(`[data-background="${key}"]`);
+        input.value = key === "blur" ? BLUR_LEVELS.indexOf(settings.blur) : settings[key];
+        input.setAttribute("aria-valuetext", formatValue(key));
+        panel.querySelector(`#background-${key}-value`).value = formatValue(key);
+      });
+      sizePlane();
+      requestTexture();
+      drift?.updatePlaybackRate(settings.speed);
+      if (remember) saveSettings();
+    }
+
+    panel.querySelectorAll("input").forEach(input => {
+      input.addEventListener("input", () => {
+        const key = input.dataset.background;
+        settings[key] = key === "blur" ? BLUR_LEVELS[input.valueAsNumber] : input.valueAsNumber;
+        updateBackground(true);
+      });
+    });
+    panel.querySelector(".background-reset").addEventListener("click", () => {
+      Object.assign(settings, DEFAULTS, { blur: nearestBlur(DEFAULTS.blur) });
+      updateBackground(true);
+    });
+    updateBackground();
+
+    function positionPanel() {
+      if (panel.hidden) return;
+      const button = backgroundToggle.getBoundingClientRect();
+      const width = Math.min(292, innerWidth - 24);
+      panel.style.width = `${width}px`;
+      panel.style.left = `${Math.max(12, Math.min(button.right - width, innerWidth - width - 12))}px`;
+      panel.style.top = `${button.bottom + 10}px`;
+      panel.style.maxHeight = `${Math.max(100, innerHeight - button.bottom - 24)}px`;
+    }
+
+    function closePanel(restoreFocus = false) {
+      if (panel.hidden) return;
+      panel.hidden = true;
+      backgroundToggle.setAttribute("aria-expanded", "false");
+      if (restoreFocus) backgroundToggle.focus({ preventScroll: true });
+    }
+
+    backgroundToggle.addEventListener("click", () => {
+      if (!panel.hidden) { closePanel(); return; }
+      panel.hidden = false;
+      backgroundToggle.setAttribute("aria-expanded", "true");
+      positionPanel();
+      panel.querySelector("input").focus({ preventScroll: true });
+    });
+    panel.querySelector(".background-close").addEventListener("click", () => closePanel(true));
+
+    // The panel sits at the end of the page but follows its button in the
+    // keyboard order: Tab moves from the button into the panel, and past its
+    // last control on to what follows the button. Focus leaving both closes it.
+    const panelControls = () => Array.from(panel.querySelectorAll("button, input"));
+    backgroundToggle.addEventListener("keydown", event => {
+      if (event.key !== "Tab" || event.shiftKey || panel.hidden) return;
+      event.preventDefault();
+      panelControls()[0].focus({ preventScroll: true });
+    });
+    panel.addEventListener("keydown", event => {
+      if (event.key !== "Tab") return;
+      const items = panelControls();
+      if (event.shiftKey && event.target === items[0]) {
+        event.preventDefault();
+        backgroundToggle.focus({ preventScroll: true });
+      } else if (!event.shiftKey && event.target === items[items.length - 1]) {
+        // The browser's Tab then continues from the button.
+        backgroundToggle.focus({ preventScroll: true });
+      }
+    });
+    function closeWhenFocusLeaves(event) {
+      const next = event.relatedTarget;
+      if (next && next !== backgroundToggle && !panel.contains(next)) closePanel();
+    }
+    panel.addEventListener("focusout", closeWhenFocusLeaves);
+    backgroundToggle.addEventListener("focusout", closeWhenFocusLeaves);
+    document.addEventListener("pointerdown", event => {
+      if (!panel.contains(event.target) && !backgroundToggle.contains(event.target)) closePanel();
+    });
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && !panel.hidden) {
+        event.preventDefault();
+        closePanel(true);
+      }
+    });
+
+    function updateNavOffset() {
+      const top = parseFloat(getComputedStyle(nav).top) || 0;
+      root.style.setProperty("--p-scroll-pad", `${Math.ceil(nav.getBoundingClientRect().height + top + 18)}px`);
+      positionPanel();
+    }
+    new ResizeObserver(updateNavOffset).observe(nav);
+    window.addEventListener("resize", () => {
+      sizePlane();
+      requestTexture();
+      positionPanel();
+    }, { passive: true });
+
+    // The visitor map sizes itself once when it loads. If the footer later
+    // becomes narrower, scale the whole widget so the map and its points stay
+    // aligned, and give the mount the scaled height.
+    const mapMount = document.getElementById("visitorMapMount");
+    let mapFrame = 0;
+    function fitVisitorMap() {
+      mapFrame = 0;
+      const widget = mapMount?.querySelector("#mapmyvisitors-widget");
+      if (!widget) return;
+      widget.style.transform = "";
+      mapMount.style.height = "";
+      const natural = widget.offsetWidth;
+      const available = mapMount.clientWidth;
+      if (!natural || natural <= available) return;
+      const scale = available / natural;
+      widget.style.transformOrigin = "0 0";
+      widget.style.transform = `scale(${scale})`;
+      mapMount.style.height = `${Math.ceil(widget.offsetHeight * scale)}px`;
+    }
+    function scheduleMapFit() {
+      if (!mapFrame) mapFrame = requestAnimationFrame(fitVisitorMap);
+    }
+    if (mapMount) {
+      new MutationObserver(scheduleMapFit).observe(mapMount, { childList: true, subtree: true });
+      window.addEventListener("resize", scheduleMapFit, { passive: true });
+    }
+
+    // Keyboard focus in the scrolling link row: the browser does not scroll a
+    // partly visible link, so keep the focused link and its ring clear of the
+    // faded edge. Only the row scrolls; pointer and touch focus are left alone.
+    const navLinks = nav.querySelector(".nav-links");
+    navLinks?.addEventListener("focusin", event => {
+      const link = event.target.closest("a");
+      if (!link) return;
+      requestAnimationFrame(() => {
+        if (!link.matches(":focus-visible") || navLinks.scrollWidth <= navLinks.clientWidth + 1) return;
+        const row = navLinks.getBoundingClientRect();
+        const box = link.getBoundingClientRect();
+        const linkStyle = getComputedStyle(link);
+        const ring = (parseFloat(linkStyle.outlineWidth) || 0) + (parseFloat(linkStyle.outlineOffset) || 0);
+        const end = row.right - parseFloat(getComputedStyle(navLinks).paddingRight);
+        let delta = 0;
+        if (box.left - ring < row.left) delta = box.left - ring - row.left;
+        else if (box.right + ring > end) delta = box.right + ring - end;
+        if (delta) navLinks.scrollBy({ left: delta, behavior: "auto" });
+      });
+    });
+
+    // Keyboard focus in the page: the sticky navigation can cover the focused
+    // element, and the browser does not account for it. Scroll just enough to
+    // show it below the navigation; focus inside the navigation never scrolls.
+    document.addEventListener("focusin", event => {
+      const target = event.target;
+      if (!(target instanceof Element) || nav.contains(target)) return;
+      if (target.closest(".background-panel, .research-paper-popover, .lightbox, .fig-viewer")) return;
+      requestAnimationFrame(() => {
+        if (!target.matches(":focus-visible")) return;
+        const navBottom = nav.getBoundingClientRect().bottom;
+        const top = target.getBoundingClientRect().top;
+        if (top < navBottom) window.scrollBy({ top: top - navBottom - 18, behavior: "instant" });
+      });
+    });
+
+    // Card feedback follows a mouse pointer. Only pointer movement schedules
+    // work: it updates the light's offset and the tilt; the gradients stay static.
+    let activeCard = null;
+    let activeLight = null;
+    let cardBounds = null;
+    let pointer = null;
+    let frame = 0;
+    const cards = document.querySelectorAll(".fun-fact, .interest-card");
+
+    function resetPointer() {
+      cancelAnimationFrame(frame);
+      frame = 0;
+      if (activeCard) {
+        activeCard.classList.remove("is-pointer-active");
+        activeCard.style.removeProperty("--tilt-x");
+        activeCard.style.removeProperty("--tilt-y");
+      }
+      activeCard = null;
+      activeLight = null;
+    }
+
+    function drawPointer() {
+      frame = 0;
+      if (!activeCard || !pointer) return;
+      const x = Math.max(0, Math.min(1, (pointer.x - cardBounds.left) / cardBounds.width));
+      const y = Math.max(0, Math.min(1, (pointer.y - cardBounds.top) / cardBounds.height));
+      activeCard.style.setProperty("--tilt-x", `${(0.5 - y) * 7}deg`);
+      activeCard.style.setProperty("--tilt-y", `${(x - 0.5) * 9}deg`);
+      activeLight.style.setProperty("--light-x", `${x * cardBounds.width}px`);
+      activeLight.style.setProperty("--light-y", `${y * cardBounds.height}px`);
+    }
+
+    cards.forEach(card => {
+      const light = document.createElement("span");
+      light.className = "card-light";
+      light.setAttribute("aria-hidden", "true");
+      card.append(light);
+      card.addEventListener("pointerenter", event => {
+        if (event.pointerType !== "mouse" || !finePointer.matches || reducedMotion.matches) return;
+        resetPointer();
+        activeCard = card;
+        activeLight = light;
+        cardBounds = card.getBoundingClientRect();
+        card.classList.add("is-pointer-active");
+        pointer = { x: event.clientX, y: event.clientY };
+        frame = requestAnimationFrame(drawPointer);
+      });
+      card.addEventListener("pointermove", event => {
+        if (activeCard !== card) return;
+        pointer = { x: event.clientX, y: event.clientY };
+        if (!frame) frame = requestAnimationFrame(drawPointer);
+      });
+      card.addEventListener("pointerleave", () => { if (activeCard === card) resetPointer(); });
+    });
+    reducedMotion.addEventListener("change", resetPointer);
+    finePointer.addEventListener("change", resetPointer);
+    window.addEventListener("blur", resetPointer);
+    window.addEventListener("scroll", resetPointer, { passive: true });
+  });
+})();
