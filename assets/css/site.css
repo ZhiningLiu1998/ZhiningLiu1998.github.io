@@ -1177,19 +1177,31 @@ html:not(.js-ready) .pub-show-all { display: block; }
 }
 
 .tag-llm, .filter-btn[data-filter="llm"] { --tag-bg: #fff7d6; --tag-color: #705400; }
-.tag-vlm, .filter-btn[data-filter="vlm"] { --tag-bg: #e8f1ff; --tag-color: #315d8a; }
 .tag-agent, .filter-btn[data-filter="agent"] { --tag-bg: #f0ecff; --tag-color: #5b3aa4; }
+.tag-memory, .filter-btn[data-filter="memory"] { --tag-bg: #e3f5f8; --tag-color: #0b6b7d; }
 .tag-harness, .filter-btn[data-filter="harness"] { --tag-bg: #eaf7ff; --tag-color: #21617f; }
-.tag-trustworthy-ai, .filter-btn[data-filter="trustworthy-ai"] { --tag-bg: #e9f8f7; --tag-color: #136c68; }
-.tag-xai, .filter-btn[data-filter="xai"] { --tag-bg: #f1f3f5; --tag-color: #46515a; }
-.tag-graph, .filter-btn[data-filter="graph"] { --tag-bg: #e6f4ff; --tag-color: #124f8f; }
-.tag-time-series, .filter-btn[data-filter="time-series"] { --tag-bg: #e8f6ef; --tag-color: #1f7a5b; }
+.tag-reasoning, .filter-btn[data-filter="reasoning"] { --tag-bg: #fdeee7; --tag-color: #a1401c; }
+.tag-long-context, .filter-btn[data-filter="long-context"] { --tag-bg: #ecefff; --tag-color: #3d4aa6; }
+.tag-rl, .filter-btn[data-filter="rl"] { --tag-bg: #e8f5e9; --tag-color: #2f6e34; }
 .tag-multimodal, .filter-btn[data-filter="multimodal"] { --tag-bg: #f6eafb; --tag-color: #6d347c; }
-.tag-ensemble, .filter-btn[data-filter="ensemble"] { --tag-bg: #f7ecff; --tag-color: #6b2da1; }
-.tag-benchmarking, .filter-btn[data-filter="benchmarking"] { --tag-bg: #eef7e8; --tag-color: #456b16; }
-.tag-class-imbalance, .filter-btn[data-filter="class-imbalance"] { --tag-bg: #fff3e0; --tag-color: #935214; }
+.tag-alignment, .filter-btn[data-filter="alignment"] { --tag-bg: #e9f8f7; --tag-color: #136c68; }
 .tag-fairness, .filter-btn[data-filter="fairness"] { --tag-bg: #fdeff7; --tag-color: #9a3569; }
-.tag-recommender-systems, .filter-btn[data-filter="recommender-systems"] { --tag-bg: #edf5ff; --tag-color: #2c5f99; }
+.tag-security, .filter-btn[data-filter="security"] { --tag-bg: #fdeced; --tag-color: #a1262b; }
+.tag-interpretability, .filter-btn[data-filter="interpretability"] { --tag-bg: #f1f3f5; --tag-color: #46515a; }
+.tag-graph, .filter-btn[data-filter="graph"] { --tag-bg: #e6f4ff; --tag-color: #124f8f; }
+.tag-optimal-transport, .filter-btn[data-filter="optimal-transport"] { --tag-bg: #f6eee6; --tag-color: #7b5230; }
+.tag-heterophily, .filter-btn[data-filter="heterophily"] { --tag-bg: #f4ecfa; --tag-color: #7a3e9d; }
+.tag-time-series, .filter-btn[data-filter="time-series"] { --tag-bg: #e8f6ef; --tag-color: #1f7a5b; }
+.tag-recommendation, .filter-btn[data-filter="recommendation"] { --tag-bg: #edf5ff; --tag-color: #2c5f99; }
+.tag-ensemble, .filter-btn[data-filter="ensemble"] { --tag-bg: #f7ecff; --tag-color: #6b2da1; }
+.tag-class-imbalance, .filter-btn[data-filter="class-imbalance"] { --tag-bg: #fff3e0; --tag-color: #935214; }
+.tag-anomaly-detection, .filter-btn[data-filter="anomaly-detection"] { --tag-bg: #fceef2; --tag-color: #9c2f4f; }
+.tag-knowledge-distillation, .filter-btn[data-filter="knowledge-distillation"] { --tag-bg: #e8f1ff; --tag-color: #315d8a; }
+.tag-adaptation, .filter-btn[data-filter="adaptation"] { --tag-bg: #e6f5f2; --tag-color: #0e6f61; }
+.tag-ai-for-science, .filter-btn[data-filter="ai-for-science"] { --tag-bg: #eef6e4; --tag-color: #3f6a12; }
+.tag-healthcare, .filter-btn[data-filter="healthcare"] { --tag-bg: #fdeef0; --tag-color: #b0394a; }
+.tag-benchmarking, .filter-btn[data-filter="benchmarking"] { --tag-bg: #eef7e8; --tag-color: #456b16; }
+.tag-survey, .filter-btn[data-filter="survey"] { --tag-bg: #f4f1ec; --tag-color: #6b5a45; }
 
 .tag,
 .filter-btn[data-filter]:not([data-filter="all"]) {
