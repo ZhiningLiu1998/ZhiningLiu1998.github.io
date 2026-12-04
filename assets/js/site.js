@@ -4,11 +4,15 @@ function initNavigation() {
   const backToTop = document.getElementById("backToTop");
 
   function setActiveNav() {
-    const scrollPosition = window.scrollY + 120;
+    // Same offset as the anchor jumps below the sticky navigation (collage.js).
+    const navOffset = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--p-scroll-pad")) || 118;
+    const scrollPosition = window.scrollY + navOffset + 2;
     let activeId = sections[0].id;
     sections.forEach(section => {
       if (section.offsetTop <= scrollPosition) activeId = section.id;
     });
+    // In a tall window the last section cannot reach that line, so the end of the page selects it.
+    if (Math.ceil(window.scrollY + window.innerHeight) >= document.documentElement.scrollHeight - 1) activeId = sections[sections.length - 1].id;
     navLinks.forEach(link => {
       link.classList.toggle("active", link.getAttribute("href") === "#" + activeId);
     });
@@ -16,6 +20,8 @@ function initNavigation() {
   }
 
   window.addEventListener("scroll", setActiveNav, { passive: true });
+  // Sections also move without scrolling, e.g. when the page's compactness changes.
+  new ResizeObserver(() => setActiveNav()).observe(document.querySelector("main"));
   setActiveNav();
 
   backToTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
@@ -385,6 +391,13 @@ function initPublicationFilter() {
     pubItems.forEach(item => item.classList.add("hidden"));
     filteredItems.forEach((item, index) => {
       item.classList.toggle("hidden", index >= visibleLimit);
+      if (index < visibleLimit) {
+        const figure = item.querySelector(".pub-thumb img");
+        if (figure) {
+          figure.fetchPriority = "low";
+          figure.loading = "eager";
+        }
+      }
     });
 
     const shouldCollapse = filteredItems.length > maxCollapsedPapers && !publicationsExpanded;
@@ -480,6 +493,61 @@ function initGallery() {
   let lightboxTouchStart = null;
   let suppressNextLightboxClick = false;
   let lightboxFeedbackTimer = null;
+  let lightboxRequest = 0;
+  let lightboxDimensions = null;
+  const displayPhotos = typeof galleryDisplay === "object" ? galleryDisplay : {};
+  const photoCache = new Map();
+
+  function preparePhoto(photo, priority = "low") {
+    let cached = photoCache.get(photo.src);
+    if (cached) {
+      photoCache.delete(photo.src);
+      photoCache.set(photo.src, cached);
+      cached.image.fetchPriority = priority;
+      return cached;
+    }
+    const image = new Image();
+    image.decoding = "async";
+    image.fetchPriority = priority;
+    image.src = displayPhotos[photo.src]?.large || photo.src;
+    cached = { image, ready: false };
+    const small = displayPhotos[photo.src]?.small;
+    if (small) {
+      cached.preview = new Image();
+      cached.preview.decoding = "async";
+      cached.preview.fetchPriority = "low";
+      cached.preview.src = small;
+      cached.previewPromise = cached.preview.decode().then(() => cached.preview).catch(() => null);
+    }
+    cached.promise = image.decode()
+      .catch(() => {
+        // Keep the viewer usable if generated assets have not been uploaded yet.
+        if (photoCache.get(photo.src) !== cached) return null;
+        image.src = photo.src;
+        return image.decode();
+      })
+      .then(() => {
+        cached.ready = image.complete && image.naturalWidth > 0;
+        return cached.ready ? image : null;
+      })
+      .catch(() => null);
+    photoCache.set(photo.src, cached);
+    // Keep at most the current image and its two neighbours decoded.
+    while (photoCache.size > 3) {
+      const oldest = photoCache.keys().next().value;
+      const discarded = photoCache.get(oldest);
+      photoCache.delete(oldest);
+      if (!discarded.ready) discarded.image.removeAttribute("src");
+      if (discarded.preview && !discarded.preview.complete) discarded.preview.removeAttribute("src");
+    }
+    return cached;
+  }
+
+  function warmPhotoOnFocus(item, photo) {
+    item.addEventListener("focus", () => {
+      if (item.matches(":focus-visible")) preparePhoto(photo);
+    });
+  }
 
   function clearLightboxNavHint() {
     lightbox.classList.remove("hint-prev", "hint-next", "hint-close");
@@ -518,20 +586,54 @@ function initGallery() {
   function openLightbox(position, indexes) {
     activeLightboxIndexes = indexes;
     currentPhotoPosition = position;
+    const request = ++lightboxRequest;
     const photo = galleryPhotos[activeLightboxIndexes[currentPhotoPosition]];
-    lightboxImg.classList.remove("portrait", "landscape");
-    lightboxImg.src = photo.src;
-    lightboxImg.alt = photo.caption;
-    lightboxCaption.textContent = `${currentPhotoPosition + 1} / ${activeLightboxIndexes.length} - ${photo.caption}`;
+    const display = displayPhotos[photo.src];
+    const full = preparePhoto(photo, "high");
+    let fullShown = false;
     lightbox.classList.add("active");
     document.body.style.overflow = "hidden";
+
+    function show(image, isFull) {
+      if (!image || request !== lightboxRequest || (fullShown && !isFull)) return;
+      fullShown = isFull;
+      lightboxDimensions = display || { width: image.naturalWidth, height: image.naturalHeight };
+      lightboxImg.classList.toggle("portrait", lightboxDimensions.height > lightboxDimensions.width);
+      lightboxImg.classList.toggle("landscape", lightboxDimensions.width >= lightboxDimensions.height);
+      lightboxImg.src = image.src;
+      lightboxImg.alt = photo.caption;
+      lightboxCaption.textContent = `${position + 1} / ${indexes.length} - ${photo.caption}`;
+      applyProportionalFrame();
+    }
+
+    if (full.ready) {
+      show(full.image, true);
+    } else if (full.previewPromise) {
+      // The clicked cover already holds this small, full-frame image in cache.
+      full.previewPromise.then(image => show(image, false));
+    }
+    full.promise.then(image => {
+      show(image, true);
+      if (request !== lightboxRequest || !image) return;
+      for (const offset of [1, -1]) {
+        const neighbour = (position + offset + indexes.length) % indexes.length;
+        preparePhoto(galleryPhotos[indexes[neighbour]]);
+      }
+    });
   }
 
   function closeLightbox() {
+    lightboxRequest++;
     lightbox.classList.remove("active");
     clearLightboxNavHint();
     lightbox.classList.remove("flash-prev", "flash-next");
-    lightboxImg.src = "";
+    lightboxImg.removeAttribute("src");
+    lightboxDimensions = null;
+    for (const cached of photoCache.values()) {
+      if (!cached.ready) cached.image.removeAttribute("src");
+      if (cached.preview && !cached.preview.complete) cached.preview.removeAttribute("src");
+    }
+    photoCache.clear();
     document.body.style.overflow = "";
   }
 
@@ -577,6 +679,21 @@ function initGallery() {
   }
 
   function applyProportionalFrame() {
+    if (lightboxDimensions) {
+      // Reserve one size for the cached preview and the decoded display image.
+      const { width, height } = lightboxDimensions;
+      const mobile = mobileGalleryQuery.matches;
+      const portrait = height > width;
+      const frame = mobile ? 0 : Math.min(width, height) * lightboxFrameRatio;
+      const maxWidth = window.innerWidth * (mobile ? 0.94 : portrait ? 0.82 : 0.86);
+      const maxHeight = mobile ? window.innerHeight - 110
+        : Math.min(window.innerHeight * (portrait ? 0.84 : 0.8), window.innerHeight - 120);
+      const scale = Math.min(1, maxWidth / (width + 2 * frame), maxHeight / (height + 2 * frame));
+      lightboxImg.style.width = `${Math.round((width + 2 * frame) * scale)}px`;
+      lightboxImg.style.height = `${Math.round((height + 2 * frame) * scale)}px`;
+      lightboxImg.style.setProperty("--frame-w", `${frame * scale}px`);
+      return;
+    }
     // Measure against the CSS fallback border, then set the frame as a fixed
     // ratio of the displayed photo's shorter side so it scales with the image.
     lightboxImg.style.removeProperty("--frame-w");
@@ -597,7 +714,8 @@ function initGallery() {
   });
 
   function thumbnailSrc(src) {
-    return src.replace("images/gallery/processed/", "images/gallery/thumbs/").replace(/\.[^.]+$/, ".jpg");
+    return displayPhotos[src]?.small
+      || src.replace("images/gallery/processed/", "images/gallery/thumbs/").replace(/\.[^.]+$/, ".jpg");
   }
 
   function setGalleryActions(locationView, hasMore) {
@@ -630,9 +748,10 @@ function initGallery() {
       const item = document.createElement("button");
       item.className = "gallery-item";
       item.type = "button";
-      const loading = index < 2 ? "eager" : "lazy";
-      item.innerHTML = `<img src="${thumbnailSrc(photo.src)}" alt="${photo.caption}" width="260" height="260" loading="${loading}" decoding="async" fetchpriority="${index === 0 ? "high" : "low"}"><span class="gallery-caption">${photo.caption}</span>`;
+      const loading = index < initialGalleryItemCount() ? "eager" : "lazy";
+      item.innerHTML = `<img src="${thumbnailSrc(photo.src)}" alt="${photo.caption}" width="260" height="260" loading="${loading}" decoding="async" fetchpriority="low"><span class="gallery-caption">${photo.caption}</span>`;
       item.addEventListener("click", () => openLightbox(index, visibleTimeIndexes()));
+      warmPhotoOnFocus(item, photo);
       galleryGrid.appendChild(item);
     });
     renderedGalleryCount = visibleGalleryCount;
@@ -744,40 +863,13 @@ function initGallery() {
     return `${sortedYears[0]} - ${sortedYears[sortedYears.length - 1]}`;
   }
 
-  function tuneLocationOverlay(item, image) {
-    const applyOverlay = () => {
-      try {
-        const canvas = document.createElement("canvas");
-        const context = canvas.getContext("2d", { willReadFrequently: true });
-        if (!context || !image.naturalWidth || !image.naturalHeight) return;
+  // Overlay strength under each cover's label, precomputed from the photo's
+  // brightness with the background texture (scripts/build-background.py).
+  const coverOverlays = (typeof collageBackground === "object" && collageBackground.overlays) || {};
 
-        const sampleSize = 64;
-        const sourceSize = Math.min(image.naturalWidth, image.naturalHeight) * 0.5;
-        const sourceX = (image.naturalWidth - sourceSize) / 2;
-        const sourceY = (image.naturalHeight - sourceSize) / 2;
-        canvas.width = sampleSize;
-        canvas.height = sampleSize;
-        context.drawImage(image, sourceX, sourceY, sourceSize, sourceSize, 0, 0, sampleSize, sampleSize);
-
-        const pixels = context.getImageData(0, 0, sampleSize, sampleSize).data;
-        let luminance = 0;
-        for (let index = 0; index < pixels.length; index += 4) {
-          luminance += 0.2126 * pixels[index] + 0.7152 * pixels[index + 1] + 0.0722 * pixels[index + 2];
-        }
-        luminance /= pixels.length / 4;
-        const overlayOpacity = Math.min(0.58, Math.max(0.16, 0.12 + (luminance / 255) * 0.54));
-        item.style.setProperty("--city-overlay-opacity", overlayOpacity.toFixed(2));
-      } catch (error) {
-        item.style.setProperty("--city-overlay-opacity", "0.34");
-      }
-    };
-
-    if (image.complete) {
-      applyOverlay();
-    } else {
-      image.addEventListener("load", applyOverlay, { once: true });
-      image.addEventListener("error", () => item.style.setProperty("--city-overlay-opacity", "0.34"), { once: true });
-    }
+  function tuneLocationOverlay(item, src) {
+    const opacity = coverOverlays[src];
+    item.style.setProperty("--city-overlay-opacity", String(typeof opacity === "number" ? opacity : 0.34));
   }
 
   function renderLocationGallery() {
@@ -792,10 +884,11 @@ function initGallery() {
       const coverPhoto = galleryPhotos[group.indexes[0]];
       const imageText = group.indexes.length === 1 ? "1 image" : `${group.indexes.length} images`;
       const regionText = group.regions.length > 0 ? `<span class="gallery-city-region">${group.regions.join(" / ")}</span>` : "";
-      item.innerHTML = `<img src="${thumbnailSrc(coverPhoto.src)}" alt="${group.location}" width="260" height="260" loading="lazy" decoding="async"><span class="gallery-city-label"><span class="gallery-city-title">${group.location}</span>${regionText}</span><span class="gallery-city-meta"><span>${imageText} &middot; ${formatYearRange(group.years)}</span></span>`;
+      item.innerHTML = `<img src="${thumbnailSrc(coverPhoto.src)}" alt="${group.location}" width="260" height="260" loading="eager" decoding="async" fetchpriority="low"><span class="gallery-city-label"><span class="gallery-city-title">${group.location}</span>${regionText}</span><span class="gallery-city-meta"><span>${imageText} &middot; ${formatYearRange(group.years)}</span></span>`;
       item.addEventListener("click", () => openLightbox(lightboxIndexes.indexOf(group.indexes[0]), lightboxIndexes));
+      warmPhotoOnFocus(item, coverPhoto);
       galleryGrid.appendChild(item);
-      tuneLocationOverlay(item, item.querySelector("img"));
+      tuneLocationOverlay(item, coverPhoto.src);
     });
     updateLocationButton(locationGroups.length);
   }

@@ -1,0 +1,142 @@
+#!/usr/bin/env python3
+"""Build bounded-size Gallery images for thumbnails and the photo viewer.
+
+Run after editing assets/js/gallery-data.js or its original photographs:
+    python3 scripts/build-gallery.py
+    python3 scripts/build-gallery.py --check
+
+Requires Node.js and Pillow with WebP support. Originals are never modified.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+from PIL import Image, ImageOps, features
+
+SIZES = {"small": (640, 78), "large": (2048, 86)}
+
+
+def digest(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def read_sources(root: Path) -> tuple[list[str], str]:
+    """Return validated original paths and a fingerprint of all build inputs."""
+    data_file = root / "assets/js/gallery-data.js"
+    script = """
+const fs = require("fs"), vm = require("vm"), c = vm.createContext({});
+vm.runInContext(fs.readFileSync(process.argv[1], "utf8"), c);
+process.stdout.write(vm.runInContext("JSON.stringify(galleryPhotos)", c));
+"""
+    try:
+        result = subprocess.run(
+            ["node", "-e", script, str(data_file)],
+            check=True, capture_output=True, text=True,
+        )
+        photos = json.loads(result.stdout)
+    except (OSError, subprocess.CalledProcessError, ValueError) as error:
+        raise ValueError(f"Cannot read Gallery data from {data_file}: {error}") from error
+    if not isinstance(photos, list) or not photos:
+        raise ValueError("Gallery must contain at least one photograph.")
+    fingerprint = hashlib.sha256(Path(__file__).read_bytes() + data_file.read_bytes())
+    sources = []
+    for photo in photos:
+        src = photo.get("src") if isinstance(photo, dict) else None
+        if not isinstance(src, str) or not src.startswith("images/gallery/processed/"):
+            raise ValueError(f"Unsupported Gallery photograph path: {src!r}")
+        path = (root / src).resolve()
+        if not path.is_relative_to((root / "images/gallery/processed").resolve()):
+            raise ValueError(f"Gallery photograph is outside images/gallery/processed: {src}")
+        if not path.is_file():
+            raise ValueError(f"Missing Gallery photograph: {src}")
+        fingerprint.update(src.encode())
+        fingerprint.update(bytes.fromhex(digest(path.read_bytes())))
+        sources.append(src)
+    return sources, fingerprint.hexdigest()
+
+
+def check(root: Path, source_hash: str) -> tuple[bool, str]:
+    """Check freshness and integrity without decoding the originals."""
+    output = root / "images/gallery/display"
+    try:
+        manifest = json.loads((output / "manifest.json").read_text())
+        if manifest["source_sha256"] != source_hash:
+            return False, "Gallery sources or the generator changed; rebuild the display images."
+        for name, expected in manifest["outputs"].items():
+            path = output / name
+            if path.parent != output or not path.is_file() or digest(path.read_bytes()) != expected["sha256"]:
+                return False, f"Generated file is missing or changed: images/gallery/display/{name}"
+    except (OSError, ValueError, KeyError, TypeError) as error:
+        return False, f"Gallery display manifest is missing or invalid: {error}"
+    return True, f"Display images match all {manifest['photo_count']} Gallery photographs."
+
+
+def build(root: Path, sources: list[str], source_hash: str) -> dict:
+    """Stage complete, oriented WebP copies before replacing existing outputs."""
+    if not features.check("webp"):
+        raise ValueError("This Pillow installation has no WebP encoder; install scripts/requirements.txt.")
+    output = root / "images/gallery/display"
+    output.mkdir(parents=True, exist_ok=True)
+    manifest = {"source_sha256": source_hash, "photo_count": len(sources), "outputs": {}}
+    data = {}
+    with tempfile.TemporaryDirectory(prefix=".build-", dir=output) as directory:
+        stage = Path(directory)
+        for src in sources:
+            with Image.open(root / src) as original:
+                profile = original.info.get("icc_profile", b"")
+                original.draft("RGB", (2048, 2048))
+                image = ImageOps.exif_transpose(original).convert("RGB")
+                image.thumbnail((2048, 2048), Image.Resampling.LANCZOS)
+            item = {"width": image.width, "height": image.height}
+            stem = digest(src.encode())[:16]
+            for label, (size, quality) in SIZES.items():
+                copy = image.copy()
+                copy.thumbnail((size, size), Image.Resampling.LANCZOS)
+                name = f"{stem}-{size}.webp"
+                copy.save(stage / name, "WEBP", quality=quality, method=5, icc_profile=profile)
+                copy.close()
+                item[label] = f"images/gallery/display/{name}?v={source_hash[:16]}"
+            image.close()
+            data[src] = item
+        (stage / "data.js").write_text(
+            "// Generated by scripts/build-gallery.py; do not edit.\n"
+            + "const galleryDisplay = " + json.dumps(data, separators=(",", ":")) + ";\n"
+        )
+        for path in sorted(stage.iterdir()):
+            contents = path.read_bytes()
+            manifest["outputs"][path.name] = {"sha256": digest(contents), "bytes": len(contents)}
+        (stage / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
+        for name in manifest["outputs"]:
+            (stage / name).replace(output / name)
+        (stage / "manifest.json").replace(output / "manifest.json")
+    return manifest
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
+    parser.add_argument("--check", action="store_true")
+    args = parser.parse_args()
+    try:
+        sources, source_hash = read_sources(args.root.resolve())
+        if args.check:
+            valid, message = check(args.root, source_hash)
+            print(message)
+            return 0 if valid else 1
+        manifest = build(args.root, sources, source_hash)
+        print(f"Built display images for {manifest['photo_count']} Gallery photographs "
+              f"({sum(item['bytes'] for item in manifest['outputs'].values()):,} bytes).")
+        return 0
+    except (OSError, ValueError) as error:
+        print(f"Gallery build failed: {error}", file=sys.stderr)
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
