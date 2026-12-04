@@ -543,14 +543,56 @@
 :root[data-style] .timeline-entry + .timeline-entry::before { background: var(--p-line); }
 :root[data-style] .timeline-detail strong { color: var(--p-ink); }
 
-/* News */
+/*
+ * News: the list scrolls on the section panel itself, without a card of its
+ * own. A thin rounded thumb without arrow buttons; the edge with more items
+ * past it fades (collage.js sets .has-before and .has-after). The scrollbar
+ * strip at the right stays unfaded.
+ */
 :root[data-style] .news-container {
-  background: var(--p-inset-bg);
-  border: 1px solid var(--p-inset-border);
-  box-shadow: var(--p-inset-shadow);
-  border-radius: var(--p-inset-radius);
+  --news-bar: 10px;
+  --news-fade-top: 0px;
+  --news-fade-bottom: 0px;
+  background: none;
+  border: 0;
+  border-radius: var(--p-row-radius);
+  box-shadow: none;
+  -webkit-mask:
+    linear-gradient(transparent, #000 var(--news-fade-top), #000 calc(100% - var(--news-fade-bottom)), transparent) left / calc(100% - var(--news-bar)) 100% no-repeat,
+    linear-gradient(#000, #000) right / var(--news-bar) 100% no-repeat;
+  mask:
+    linear-gradient(transparent, #000 var(--news-fade-top), #000 calc(100% - var(--news-fade-bottom)), transparent) left / calc(100% - var(--news-bar)) 100% no-repeat,
+    linear-gradient(#000, #000) right / var(--news-bar) 100% no-repeat;
+  padding: 0;
   scrollbar-color: var(--p-scroll-thumb) transparent;
   scrollbar-width: thin;
+}
+:root[data-style] .news-container.has-before { --news-fade-top: 28px; }
+:root[data-style] .news-container.has-after { --news-fade-bottom: 36px; }
+/* Chrome and Safari draw the bar from these; the standard properties would
+   take precedence in Chrome and bring back its arrow buttons. */
+@supports selector(::-webkit-scrollbar) {
+  :root[data-style] .news-container { scrollbar-color: auto; scrollbar-width: auto; }
+  :root[data-style] .news-container::-webkit-scrollbar { width: var(--news-bar); }
+  :root[data-style] .news-container::-webkit-scrollbar-button { display: none; height: 0; width: 0; }
+  :root[data-style] .news-container::-webkit-scrollbar-track { background: transparent; }
+  :root[data-style] .news-container::-webkit-scrollbar-thumb {
+    background: var(--p-scroll-thumb);
+    background-clip: padding-box;
+    border: 2px solid transparent;
+    border-radius: 999px;
+    min-height: 36px;
+  }
+  :root[data-style] .news-container::-webkit-scrollbar-thumb:hover { background-color: var(--p-muted); }
+  :root[data-style] .news-container::-webkit-scrollbar-corner { background: transparent; }
+}
+:root[data-style] .news-container:focus { outline: 0; }
+/* Keyboard focus shows the whole list with a ring, so the fades step aside. */
+:root[data-style] .news-container:focus-visible {
+  -webkit-mask: none;
+  mask: none;
+  outline: 2px solid var(--p-focus);
+  outline-offset: 2px;
 }
 
 
@@ -1012,6 +1054,33 @@
 .background-panel-heading { align-items: center; display: flex; justify-content: space-between; margin-bottom: 10px; }
 .background-panel-heading strong { color: var(--p-ink); font-size: 14px; font-weight: 650; }
 .background-close { background: transparent; border: 0; box-shadow: none; height: 28px; margin-right: -6px; width: 28px; }
+.background-layouts {
+  background: var(--p-seg-bg);
+  border: 1px solid var(--p-seg-border);
+  border-radius: 999px;
+  display: grid;
+  gap: 2px;
+  grid-auto-columns: 1fr;
+  grid-auto-flow: column;
+  margin-bottom: 16px;
+  padding: 2px;
+}
+.background-layouts button {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  border-radius: 999px;
+  color: var(--p-seg-text);
+  cursor: pointer;
+  font: 600 12px/1.4 var(--p-font);
+  padding: 5px 0;
+}
+.background-layouts button[aria-pressed="true"] {
+  background: var(--p-seg-active-bg);
+  box-shadow: var(--p-seg-shadow);
+  color: var(--p-seg-active-text);
+}
+.background-layouts button:focus-visible { outline: 2px solid var(--p-focus); outline-offset: 1px; }
 .background-setting { align-items: center; display: grid; gap: 9px 12px; grid-template-columns: 1fr auto; margin-bottom: 17px; }
 .background-setting label { color: var(--p-text); font-weight: 550; }
 .background-setting output { color: var(--p-muted); font-size: 12px; font-variant-numeric: tabular-nums; }
@@ -1127,11 +1196,30 @@
   position: absolute;
 }
 
+/*
+ * Fun facts tilt as one plane, text included: one mild perspective, at most
+ * about 2.3 by 2.9 degrees, applied only while the pointer moves. When it rests
+ * (collage.js drops .is-tilting) or leaves, the card settles flat on a plain
+ * translation, so the text is crisp again.
+ */
+:root[data-style] .fun-fact { --card-tilt: 0.65; }
+:root[data-style] .fun-fact::before,
+:root[data-style] .fun-fact::after,
+:root[data-style] .fun-fact > .card-light { transform: none; }
+
 @media (hover: hover) and (pointer: fine) {
   :root[data-style] :is(.fun-fact, .interest-card).is-pointer-active {
     transform: translateY(-3px);
     transition: transform 200ms cubic-bezier(0.2, 0.7, 0.2, 1);
   }
+  :root[data-style] .fun-fact.is-pointer-active.is-tilting {
+    transform: perspective(1200px) translateY(-3px) rotateX(calc(var(--tilt-x) * var(--card-tilt))) rotateY(calc(var(--tilt-y) * var(--card-tilt)));
+    transition: transform 100ms ease-out;
+    will-change: transform;
+  }
+  :root[data-style] .fun-fact.is-pointer-active::before,
+  :root[data-style] .fun-fact.is-pointer-active::after,
+  :root[data-style] .fun-fact.is-pointer-active > .card-light { will-change: auto; }
   :root[data-style] .is-pointer-active::before,
   :root[data-style] .is-pointer-active::after,
   :root[data-style] .is-pointer-active > .card-light {
@@ -1172,8 +1260,10 @@
     mask-image: linear-gradient(to right, #000 calc(100% - var(--nav-fade)), transparent);
     overflow-x: auto;
     padding: 4px 40px 9px 18px;
+    scrollbar-width: none;
     width: calc(100% + 18px);
   }
+  :root[data-style] .nav-links::-webkit-scrollbar { display: none; }
 }
 
 @media (min-width: 861px) and (max-width: 960px) {
@@ -1340,7 +1430,7 @@
   --p-row-radius: 12px;
 
   --p-chip-radius: 999px;
-  --p-tag-radius: 6px;
+  --p-tag-radius: 999px;
   --p-btn-radius: 999px;
   --p-thumb-radius: 10px;
   --p-tile-radius: 12px;
@@ -1362,6 +1452,18 @@
     --p-panel-pad: calc(22px * var(--p-space)) calc(16px * var(--p-space-x));
     --p-panel-radius: 18px;
   }
+}
+
+/*
+ * Wide layout: windows wider than 1440px get a wider column, up to 1280px at
+ * 1940px. Long text keeps its measure, the gallery keeps five columns so its
+ * rows stay full, and publication figures grow a little.
+ */
+:root[data-style][data-layout="wide"] { --p-container: clamp(1080px, 1080px + (100vw - 1440px) * 0.4, 1280px); }
+@media (min-width: 1500px) {
+  :root[data-style][data-layout="wide"] { --pub-thumb-size: 196px; }
+  :root[data-style][data-layout="wide"] .hero > .collaboration-note { max-width: 60rem; }
+  :root[data-style][data-layout="wide"] .gallery-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 
 /* Light appearance */
@@ -1477,7 +1579,7 @@
   --tag-edge: color-mix(in srgb, var(--tag-hue) 24%, rgba(255, 255, 255, 0.6));
   --tag-edge-hover: color-mix(in srgb, var(--tag-hue) 46%, transparent);
   --tag-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.85), 0 1px 2px rgba(20, 30, 45, 0.07);
-  border-radius: 9px;
+  border-radius: 999px;
 }
 :root[data-style][data-theme="dark"] :is(.tag, .filter-btn[data-filter]) {
   --tag-ink: color-mix(in oklab, var(--tag-hue) 48%, #fff);
@@ -1485,16 +1587,16 @@
   --tag-fill-hover: color-mix(in srgb, var(--tag-ink) 19%, rgba(8, 10, 15, 0.28));
   --tag-edge: color-mix(in srgb, var(--tag-ink) 27%, transparent);
   --tag-edge-hover: color-mix(in srgb, var(--tag-ink) 54%, transparent);
-  --tag-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 1px 2px rgba(0, 0, 0, 0.2);
+  --tag-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 1px 2px rgba(0, 0, 0, 0.2);
 }
 :root[data-style][data-theme] .tag {
   border-radius: var(--p-tag-radius);
-  padding: 1px 7px;
+  padding: 1px 9px;
 }
 
 /* The tag-list toggle sits in the filter row, so it takes the row's shape. */
 :root[data-style] .filter-btn:not([data-filter]) {
-  border-radius: 9px;
+  border-radius: 999px;
   border-width: 1px;
 }
 
@@ -1541,6 +1643,40 @@
 }
 :root[data-style][data-theme="dark"] .paper-highlight i { color: var(--p-hl-icon); }
 
+/*
+ * Profile links: glass card buttons of the same material as the round controls
+ * in the navigation. The label stays ink; each icon keeps its brand colour,
+ * lightened in dark only where the brand colour is near black or too dim.
+ */
+.brand-cv, .brand-email { --brand: var(--p-link); }
+.brand-scholar { --brand: #4285f4; }
+.brand-github { --brand: #181717; }
+.brand-linkedin { --brand: #0a66c2; }
+.brand-zhihu { --brand: #0084ff; }
+.brand-rednote { --brand: #ff2442; }
+.brand-bilibili { --brand: #00aeec; }
+.brand-steam { --brand: #1b2838; }
+:root[data-theme="dark"] .brand-github { --brand: #f0f6fc; }
+:root[data-theme="dark"] .brand-linkedin { --brand: #70b5f9; }
+:root[data-theme="dark"] .brand-steam { --brand: #c7d5e0; }
+:root[data-style][data-theme] .hero-links .pill-link {
+  background: var(--p-control-bg);
+  border: 1px solid var(--p-control-edge);
+  border-radius: 12px;
+  box-shadow: inset 0 1px 0 var(--p-control-rim), 0 2px 6px rgba(0, 0, 0, 0.05);
+  color: var(--p-ink);
+  font-weight: 600;
+  padding: 6px 13px;
+}
+:root[data-style][data-theme] .hero-links .pill-link > i { color: var(--brand); }
+:root[data-style][data-theme] .hero-links .pill-link .pill-logo,
+:root[data-style][data-theme] .hero-links .pill-link:hover .pill-logo {
+  background: none;
+  box-shadow: none;
+  filter: none;
+}
+:root[data-style][data-theme] .hero-links .pill-link:focus-visible { outline: 2px solid var(--p-focus); outline-offset: 2px; }
+
 /* Hover fills need a real hovering pointer; a tap must not leave them behind. */
 @media (hover: hover) and (pointer: fine) {
   :root[data-style][data-theme="dark"] :is(.pill-link, .pub-link, .research-paper-links a, .filter-btn:not([data-filter])):hover,
@@ -1555,6 +1691,12 @@
     filter: brightness(0) invert(1);
   }
   :root[data-style][data-theme="dark"] .pill-link:hover .pill-logo { filter: brightness(0); }
+  :root[data-style][data-theme] .hero-links .pill-link:hover {
+    background: var(--p-chip-hover-bg);
+    border-color: var(--p-control-edge);
+    box-shadow: inset 0 1px 0 var(--p-control-rim), 0 4px 12px rgba(0, 0, 0, 0.1);
+    color: var(--p-ink);
+  }
   :root[data-style][data-theme="dark"] .paper-highlight:hover {
     background: rgba(235, 204, 152, 0.18);
     border-color: rgba(235, 204, 152, 0.62);
@@ -1565,30 +1707,56 @@
 /*
  * Photo background: one pre-baked texture of the gallery (images/background,
  * built by scripts/build-background.py) repeated on a tilted plane. collage.js
- * sizes the plane to cover the viewport and drifts the texture with a
+ * sizes the plane to cover the background area and drifts the texture with a
  * compositor animation. Blur and corners are baked in, so nothing is filtered
  * at run time, and the fixed, clipped layer keeps rendering to the viewport.
+ *
+ * Wide windows: the area is at most --backdrop-band wide (collage.js sets it
+ * from the page layout), centred on the canvas. Its sides fade into the canvas
+ * colour over --edge-fade, which grows only once the window is wider than the
+ * band (Focus), than 1680px (Wide) or than 1440px (Dusk). Both gradients are
+ * static layers over the plane.
  */
+:root[data-style] {
+  --edge-fade: clamp(0px, (100vw - var(--backdrop-band, 100vw)) / 2, 240px);
+  --backdrop-edges: linear-gradient(90deg, var(--p-canvas), transparent var(--edge-fade), transparent calc(100% - var(--edge-fade)), var(--p-canvas));
+}
+:root[data-style][data-layout="wide"] { --edge-fade: clamp(0px, (100vw - 1680px) * 0.4, 360px); }
+:root[data-style][data-layout="dusk"] { --edge-fade: clamp(0px, (100vw - 1440px) * 0.6, 600px); }
 :root[data-style][data-theme="light"] {
   --backdrop-opacity: 0.3;
   --backdrop-veil: linear-gradient(180deg, rgba(236, 241, 248, 0.27), rgba(242, 245, 250, 0.12) 45%, rgba(236, 241, 248, 0.26));
 }
+/* Dark: the photographs stay recognisable through the glass but recede. */
 :root[data-style][data-theme="dark"] {
-  --backdrop-opacity: 0.66;
+  --backdrop-opacity: 0.5;
   --backdrop-veil:
-    radial-gradient(120% 90% at 50% 40%, rgba(12, 13, 15, 0.06), rgba(12, 13, 15, 0.48)),
-    linear-gradient(180deg, rgba(12, 13, 15, 0.36), rgba(12, 13, 15, 0.1) 30%, rgba(12, 13, 15, 0.4));
+    radial-gradient(120% 90% at 50% 40%, rgba(12, 13, 15, 0.1), rgba(12, 13, 15, 0.5)),
+    linear-gradient(180deg, rgba(12, 13, 15, 0.38), rgba(12, 13, 15, 0.14) 30%, rgba(12, 13, 15, 0.44));
+}
+/* Dusk: dimmer still, and darker towards the bottom of the window. */
+:root[data-style][data-theme="dark"][data-layout="dusk"] {
+  --backdrop-opacity: 0.4;
+  --backdrop-veil:
+    radial-gradient(130% 100% at 50% 20%, rgba(12, 13, 15, 0.05), rgba(12, 13, 15, 0.55)),
+    linear-gradient(180deg, rgba(12, 13, 15, 0.3), rgba(12, 13, 15, 0.12) 25%, rgba(12, 13, 15, 0.6));
+}
+:root[data-style][data-theme="light"][data-layout="dusk"] {
+  --backdrop-opacity: 0.26;
+  --backdrop-veil: linear-gradient(180deg, rgba(236, 241, 248, 0.2), rgba(242, 245, 250, 0.14) 40%, rgba(236, 241, 248, 0.4));
 }
 .backdrop {
   contain: strict;
   inset: 0;
+  margin-inline: auto;
+  max-width: var(--backdrop-band, none);
   overflow: hidden;
   pointer-events: none;
   position: fixed;
   z-index: -1;
 }
 .backdrop::after {
-  background: var(--backdrop-veil);
+  background: var(--backdrop-edges), var(--backdrop-veil);
   content: "";
   inset: 0;
   position: absolute;

@@ -497,6 +497,18 @@ function initGallery() {
   let lightboxDimensions = null;
   const displayPhotos = typeof galleryDisplay === "object" ? galleryDisplay : {};
   const photoCache = new Map();
+  // Viewer motion: the overlay fades and the photo settles in when it opens; a
+  // switch slides the old photo out and the new one in from the side it comes
+  // from. Only opacity and transform animate, and the larger copy of the same
+  // photo replaces the preview without animating again. Reduced motion keeps
+  // the fades only.
+  const reducedViewerMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const viewerTiming = { open: 180, close: 140, swap: 170 };
+  const viewerEase = "cubic-bezier(0.2, 0.8, 0.2, 1)";
+  let viewerFade = null;
+  let photoMotion = null;
+  let outgoing = null;
+  let lightboxClosing = false;
 
   function preparePhoto(photo, priority = "low") {
     let cached = photoCache.get(photo.src);
@@ -583,7 +595,63 @@ function initGallery() {
     moveLightbox(direction);
   }
 
-  function openLightbox(position, indexes) {
+  function fadeViewer(visible) {
+    // Start from the current opacity, so a reopen while closing turns around.
+    const from = viewerFade ? Number(getComputedStyle(lightbox).opacity) : visible ? 0 : 1;
+    if (viewerFade) viewerFade.cancel();
+    viewerFade = lightbox.animate({ opacity: [from, visible ? 1 : 0] }, {
+      duration: visible ? viewerTiming.open : viewerTiming.close,
+      easing: visible ? viewerEase : "ease-in",
+      fill: visible ? "none" : "forwards",
+    });
+    return viewerFade;
+  }
+
+  function stopPhotoMotion() {
+    if (photoMotion) photoMotion.cancel();
+    photoMotion = null;
+    if (outgoing) {
+      outgoing.motion.cancel();
+      outgoing.image.remove();
+      outgoing = null;
+    }
+  }
+
+  // The photo on screen leaves as a copy of itself (same decoded image, no
+  // new request), from wherever an earlier switch left it.
+  function slideOutCurrentPhoto(direction) {
+    const style = getComputedStyle(lightboxImg);
+    const from = { opacity: Number(style.opacity), transform: style.transform === "none" ? "none" : style.transform };
+    const image = lightboxImg.cloneNode(false);
+    image.removeAttribute("id");
+    image.alt = "";
+    image.decoding = "sync";
+    image.setAttribute("aria-hidden", "true");
+    image.style.left = `${lightboxImg.offsetLeft}px`;
+    image.style.top = `${lightboxImg.offsetTop}px`;
+    image.classList.add("lightbox-outgoing");
+    stopPhotoMotion();
+    lightbox.append(image);
+    const keyframes = { opacity: [from.opacity, 0] };
+    if (!reducedViewerMotion.matches) keyframes.transform = [from.transform, `translate3d(${-direction * 28}px, 0, 0)`];
+    const motion = image.animate(keyframes, { duration: viewerTiming.swap, easing: "ease-out", fill: "forwards" });
+    outgoing = { image, motion };
+    motion.finished.then(() => {
+      if (outgoing?.image !== image) return;
+      image.remove();
+      outgoing = null;
+    }, () => {});
+  }
+
+  function bringInPhoto(direction) {
+    if (photoMotion) photoMotion.cancel();
+    const keyframes = { opacity: [0, 1] };
+    if (!reducedViewerMotion.matches) keyframes.transform = [direction ? `translate3d(${direction * 28}px, 0, 0)` : "scale(0.965)", "none"];
+    photoMotion = lightboxImg.animate(keyframes, { duration: direction ? viewerTiming.swap : viewerTiming.open, easing: viewerEase });
+  }
+
+  function openLightbox(position, indexes, direction = 0) {
+    const opening = !lightbox.classList.contains("active") || lightboxClosing;
     activeLightboxIndexes = indexes;
     currentPhotoPosition = position;
     const request = ++lightboxRequest;
@@ -591,12 +659,27 @@ function initGallery() {
     const display = displayPhotos[photo.src];
     const full = preparePhoto(photo, "high");
     let fullShown = false;
-    lightbox.classList.add("active");
-    document.body.style.overflow = "hidden";
+    let entered = false;
+    if (opening) {
+      if (lightboxClosing) {
+        // Reopened while closing: the photo shown there is not the one asked for.
+        lightboxClosing = false;
+        lightbox.classList.remove("is-closing");
+        stopPhotoMotion();
+        lightboxImg.removeAttribute("src");
+      }
+      lightbox.classList.add("active");
+      document.body.style.overflow = "hidden";
+      fadeViewer(true);
+    }
 
     function show(image, isFull) {
       if (!image || request !== lightboxRequest || (fullShown && !isFull)) return;
       fullShown = isFull;
+      // The first image of this photo animates; the larger copy just replaces it.
+      const first = !entered;
+      entered = true;
+      if (first && !opening && direction && lightboxImg.getAttribute("src")) slideOutCurrentPhoto(direction);
       lightboxDimensions = display || { width: image.naturalWidth, height: image.naturalHeight };
       lightboxImg.classList.toggle("portrait", lightboxDimensions.height > lightboxDimensions.width);
       lightboxImg.classList.toggle("landscape", lightboxDimensions.width >= lightboxDimensions.height);
@@ -604,6 +687,7 @@ function initGallery() {
       lightboxImg.alt = photo.caption;
       lightboxCaption.textContent = `${position + 1} / ${indexes.length} - ${photo.caption}`;
       applyProportionalFrame();
+      if (first) bringInPhoto(opening ? 0 : direction);
     }
 
     if (full.ready) {
@@ -623,10 +707,27 @@ function initGallery() {
   }
 
   function closeLightbox() {
+    if (!lightbox.classList.contains("active") || lightboxClosing) return;
     lightboxRequest++;
-    lightbox.classList.remove("active");
+    lightboxClosing = true;
+    lightbox.classList.add("is-closing");
     clearLightboxNavHint();
     lightbox.classList.remove("flash-prev", "flash-next");
+    stopPhotoMotion();
+    if (!reducedViewerMotion.matches && lightboxImg.getAttribute("src")) {
+      photoMotion = lightboxImg.animate({ transform: ["none", "scale(0.97)"] }, { duration: viewerTiming.close, easing: "ease-in", fill: "forwards" });
+    }
+    fadeViewer(false).finished.then(() => {
+      if (lightboxClosing) finishClosingLightbox();
+    }, () => {});
+  }
+
+  function finishClosingLightbox() {
+    lightboxClosing = false;
+    lightbox.classList.remove("active", "is-closing");
+    if (viewerFade) viewerFade.cancel();
+    viewerFade = null;
+    stopPhotoMotion();
     lightboxImg.removeAttribute("src");
     lightboxDimensions = null;
     for (const cached of photoCache.values()) {
@@ -638,8 +739,9 @@ function initGallery() {
   }
 
   function moveLightbox(direction) {
+    if (lightboxClosing) return;
     currentPhotoPosition = (currentPhotoPosition + direction + activeLightboxIndexes.length) % activeLightboxIndexes.length;
-    openLightbox(currentPhotoPosition, activeLightboxIndexes);
+    openLightbox(currentPhotoPosition, activeLightboxIndexes, direction);
   }
 
   function handleLightboxClick(event) {
@@ -937,7 +1039,7 @@ function initGallery() {
   lightboxImg.addEventListener("touchstart", startLightboxSwipe, { passive: true });
   lightboxImg.addEventListener("touchend", finishLightboxSwipe, { passive: false });
   document.addEventListener("keydown", event => {
-    if (!lightbox.classList.contains("active")) return;
+    if (!lightbox.classList.contains("active") || lightboxClosing) return;
     if (event.key === "Escape") closeLightbox();
     if (event.key === "ArrowLeft") moveLightbox(-1);
     if (event.key === "ArrowRight") moveLightbox(1);

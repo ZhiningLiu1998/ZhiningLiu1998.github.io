@@ -10,7 +10,7 @@
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
   const finePointer = matchMedia("(hover: hover) and (pointer: fine)");
   const THEME_KEY = "homepage-appearance";
-  const BACKGROUND_KEY = "homepage-collage";
+  const BACKGROUND_KEY = "homepage-collage-tuning";
   const BLUR_LEVELS = background?.blurLevels?.length ? background.blurLevels : [8];
   const DEFAULTS = { compact: 60, glass: 30, blur: 8, tilt: -12, speed: 0.65 };
   const RANGES = {
@@ -21,6 +21,21 @@
   };
   // Drift in CSS px per second at 1x, the average of the earlier photo columns.
   const DRIFT_SPEED = 15;
+  // Page layouts (data-layout on <html>). The photo background covers at most
+  // `band` CSS px of the width, centred, and collage.css fades its edges into
+  // the canvas; the tilted plane is sized to that area, not to the window.
+  const LAYOUTS = {
+    focus: { label: "Focus", band: 1680 },
+    wide: { label: "Wide", band: 2560 },
+    dusk: { label: "Dusk", band: 2400 },
+  };
+  const bandWidth = () => LAYOUTS[root.dataset.layout]?.band ?? Infinity;
+  function applyLayout() {
+    const band = bandWidth();
+    if (Number.isFinite(band)) root.style.setProperty("--backdrop-band", `${band}px`);
+    else root.style.removeProperty("--backdrop-band");
+  }
+  applyLayout();
 
   function read(key) {
     try { return localStorage.getItem(key); } catch { return null; }
@@ -75,12 +90,13 @@
   let pending = null;
 
   function coverSize() {
+    const width = Math.min(innerWidth, bandWidth());
     const angle = Math.abs(settings.tilt) * Math.PI / 180;
     const cos = Math.cos(angle);
     const sin = Math.sin(angle);
     return {
-      width: Math.ceil(innerWidth * cos + innerHeight * sin) + 2,
-      height: Math.ceil(innerHeight * cos + innerWidth * sin) + 2,
+      width: Math.ceil(width * cos + innerHeight * sin) + 2,
+      height: Math.ceil(innerHeight * cos + width * sin) + 2,
     };
   }
 
@@ -257,6 +273,7 @@
       panel.hidden = true;
       panel.setAttribute("role", "dialog");
       panel.setAttribute("aria-labelledby", "backgroundTitle");
+      const layoutKeys = root.dataset.layout in LAYOUTS ? Object.keys(LAYOUTS) : [];
       panel.innerHTML = `
         <div class="background-panel-heading">
           <strong id="backgroundTitle">Appearance</strong>
@@ -264,6 +281,10 @@
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
           </button>
         </div>
+        ${layoutKeys.length ? `
+          <div class="background-layouts" role="group" aria-label="Layout">
+            ${layoutKeys.map(key => `<button type="button" data-layout-choice="${key}">${LAYOUTS[key].label}</button>`).join("")}
+          </div>` : ""}
         ${SLIDERS.map(slider => `
           <div class="background-setting">
             <label for="background-${slider.key}">${slider.label}</label>
@@ -293,6 +314,20 @@
         drifts.forEach(drift => drift.updatePlaybackRate(settings.speed));
         if (remember) saveSettings();
       }
+
+      // Switches the layout of this page for comparison; each entry page keeps its own.
+      const layoutButtons = panel.querySelectorAll("[data-layout-choice]");
+      function updateLayoutButtons() {
+        layoutButtons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.layoutChoice === root.dataset.layout)));
+      }
+      layoutButtons.forEach(button => button.addEventListener("click", () => {
+        root.dataset.layout = button.dataset.layoutChoice;
+        applyLayout();
+        updateLayoutButtons();
+        sizePlane();
+        requestTexture();
+      }));
+      updateLayoutButtons();
 
       panel.querySelectorAll("input").forEach(input => {
         input.addEventListener("input", () => {
@@ -441,6 +476,21 @@
       if (link) revealInRow(link, LENS_REACH);
     });
 
+    // News scrolls inside its panel. An edge fades only while more items lie
+    // past it; the first and last items tell, so scrolling runs no script.
+    const news = document.querySelector(".news-container");
+    const newsItems = news ? news.querySelectorAll(".news-item") : [];
+    if (newsItems.length > 1) {
+      const first = newsItems[0];
+      const edges = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          news.classList.toggle(entry.target === first ? "has-before" : "has-after", entry.intersectionRatio < 0.99);
+        });
+      }, { root: news, threshold: [0.99] });
+      edges.observe(first);
+      edges.observe(newsItems[newsItems.length - 1]);
+    }
+
     // Current section: a glass lens behind the active link, moved with a transform.
     const lens = document.createElement("span");
     lens.className = "nav-lens";
@@ -476,18 +526,26 @@
 
     // Card feedback follows a mouse pointer. Only pointer movement schedules
     // work: it updates the light's offset and the tilt; the gradients stay static.
+    // A resting pointer lets the card settle flat, so its text is crisp to read.
+    const SETTLE_MS = 300;
     let activeCard = null;
     let activeLight = null;
     let cardBounds = null;
     let pointer = null;
     let frame = 0;
+    let settleTimer = 0;
     const cards = document.querySelectorAll(".fun-fact, .interest-card");
+
+    function settleCard() {
+      activeCard?.classList.remove("is-tilting");
+    }
 
     function resetPointer() {
       cancelAnimationFrame(frame);
       frame = 0;
+      clearTimeout(settleTimer);
       if (activeCard) {
-        activeCard.classList.remove("is-pointer-active");
+        activeCard.classList.remove("is-pointer-active", "is-tilting");
         activeCard.style.removeProperty("--tilt-x");
         activeCard.style.removeProperty("--tilt-y");
       }
@@ -504,6 +562,9 @@
       activeCard.style.setProperty("--tilt-y", `${(x - 0.5) * 9}deg`);
       activeLight.style.setProperty("--light-x", `${x * cardBounds.width}px`);
       activeLight.style.setProperty("--light-y", `${y * cardBounds.height}px`);
+      activeCard.classList.add("is-tilting");
+      clearTimeout(settleTimer);
+      settleTimer = setTimeout(settleCard, SETTLE_MS);
     }
 
     cards.forEach(card => {

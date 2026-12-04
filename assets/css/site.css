@@ -1480,6 +1480,14 @@ html:not(.js-ready) .pub-show-all { display: block; }
 }
 
 .lightbox.active { display: flex; }
+.lightbox.is-closing { pointer-events: none; }
+
+/* The photo leaving during a switch: a copy laid over the one it replaces. */
+.lightbox img.lightbox-outgoing {
+  margin: 0;
+  pointer-events: none;
+  position: absolute;
+}
 
 .lightbox img {
   background: #fff;
