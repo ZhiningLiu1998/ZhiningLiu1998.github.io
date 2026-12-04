@@ -652,6 +652,16 @@ h1 {
   display: none;
 }
 
+/* A window too short for the details lets them scroll (site.js limits the height); the
+   room around them keeps focus rings whole. */
+.research-paper-content {
+  margin: -4px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px;
+  scroll-padding: 4px;
+}
+
 .research-paper-popover::before,
 .research-paper-popover::after {
   border-left: 8px solid transparent;

@@ -427,6 +427,7 @@
       const widget = mapMount?.querySelector("#mapmyvisitors-widget");
       if (!widget) return;
       widget.style.transform = "";
+      mapMount.style.removeProperty("--map-scale");
       mapMount.style.height = "";
       const natural = widget.offsetWidth;
       const available = mapMount.clientWidth;
@@ -434,6 +435,7 @@
       const scale = available / natural;
       widget.style.transformOrigin = "0 0";
       widget.style.transform = `scale(${scale})`;
+      mapMount.style.setProperty("--map-scale", String(scale));
       mapMount.style.height = `${Math.ceil(widget.offsetHeight * scale)}px`;
     }
     function scheduleMapFit() {

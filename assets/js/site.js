@@ -127,6 +127,22 @@ function initHorizontalScrollHints() {
     container.addEventListener("pointercancel", endDrag);
     container.addEventListener("dragstart", event => event.preventDefault());
 
+    // Keyboard focus shows the whole item and its ring, clear of a faded end;
+    // the browser leaves an item that is partly in view where it is.
+    container.addEventListener("focusin", event => {
+      const item = event.target;
+      requestAnimationFrame(() => {
+        if (!item.matches(":focus-visible")) return;
+        const fade = (parseFloat(getComputedStyle(container).getPropertyValue("--scroll-fade-size")) || 0) + 4;
+        const box = container.getBoundingClientRect();
+        const rect = item.getBoundingClientRect();
+        let delta = 0;
+        if (rect.left - fade < box.left) delta = rect.left - fade - box.left;
+        else if (rect.right + fade > box.right) delta = rect.right + fade - box.right;
+        if (delta) container.scrollBy({ left: delta, behavior: "auto" });
+      });
+    });
+
     container.addEventListener("scroll", updateScrollHints, { passive: true });
     container.querySelectorAll("img").forEach(image => {
       image.addEventListener("load", updateScrollHints);
@@ -142,22 +158,36 @@ function initProfileTooltips() {
   if (!container) return;
 
   const pills = Array.from(container.querySelectorAll(".pill-link"));
+  const siteNav = document.querySelector("nav");
+  // A tooltip sits this far from its link (.profile-tooltip in site.css).
+  const tooltipGap = 9;
   let activePill = null;
 
+  // All layout is read before the two style changes, so a call while the page
+  // scrolls forces no extra layout.
   function positionProfileTooltip(pill) {
     const tooltip = pill.querySelector(".profile-tooltip");
     if (!tooltip) return;
+    const pillRect = pill.getBoundingClientRect();
+    if (pillRect.bottom < 0 || pillRect.top > window.innerHeight) return;
 
-    tooltip.style.setProperty("--tooltip-shift-x", "0px");
     const containerRect = container.getBoundingClientRect();
     const tooltipRect = tooltip.getBoundingClientRect();
-    const leftEdge = Math.max(containerRect.left + 4, 4);
-    const rightEdge = Math.min(containerRect.right - 4, window.innerWidth - 4);
-    const minShift = leftEdge - tooltipRect.left;
-    const maxShift = rightEdge - tooltipRect.right;
+    const currentShift = parseFloat(tooltip.style.getPropertyValue("--tooltip-shift-x")) || 0;
+    const navBottom = siteNav ? siteNav.getBoundingClientRect().bottom : 0;
+    // A faded end of the strip would fade the tooltip too, so keep clear of it.
+    const fade = parseFloat(getComputedStyle(container).getPropertyValue("--scroll-fade-size")) || 0;
+    const leftInset = container.classList.contains("scroll-fade-left") ? fade : 4;
+    const rightInset = container.classList.contains("scroll-fade-right") ? fade : 4;
+    const leftEdge = Math.max(containerRect.left + leftInset, 4);
+    const rightEdge = Math.min(containerRect.right - rightInset, window.innerWidth - 4);
+    const minShift = leftEdge - (tooltipRect.left - currentShift);
+    const maxShift = rightEdge - (tooltipRect.right - currentShift);
     const shift = Math.max(minShift, Math.min(0, maxShift));
 
     tooltip.style.setProperty("--tooltip-shift-x", `${shift}px`);
+    // The sticky navigation would cover the tooltip above the link: show it below.
+    tooltip.classList.toggle("is-below", pillRect.top - tooltipRect.height - tooltipGap < navBottom + 4);
   }
 
   pills.forEach(pill => {
@@ -178,6 +208,9 @@ function initProfileTooltips() {
   });
 
   container.addEventListener("scroll", () => {
+    if (activePill) positionProfileTooltip(activePill);
+  }, { passive: true });
+  window.addEventListener("scroll", () => {
     if (activePill) positionProfileTooltip(activePill);
   }, { passive: true });
   window.addEventListener("resize", () => {
@@ -217,19 +250,22 @@ function initResearchPaperPopover() {
       <button class="research-paper-close" type="button" aria-label="Close paper details">
         <i class="fas fa-times" aria-hidden="true"></i>
       </button>
-      <div class="research-paper-venue"></div>
-      <h3 id="researchPaperTitle"></h3>
-      <div class="paper-highlights research-paper-highlights" aria-label="Paper highlights" hidden></div>
-      <p class="research-paper-insight"><strong>Core insight</strong><span></span></p>
-      <div class="research-paper-topics" aria-label="Paper topics"></div>
-      <div class="research-paper-resources">
-        <strong>Resources</strong>
-        <div class="research-paper-links"></div>
+      <div class="research-paper-content">
+        <div class="research-paper-venue"></div>
+        <h3 id="researchPaperTitle"></h3>
+        <div class="paper-highlights research-paper-highlights" aria-label="Paper highlights" hidden></div>
+        <p class="research-paper-insight"><strong>Core insight</strong><span></span></p>
+        <div class="research-paper-topics" aria-label="Paper topics"></div>
+        <div class="research-paper-resources">
+          <strong>Resources</strong>
+          <div class="research-paper-links"></div>
+        </div>
       </div>
     `;
     document.body.appendChild(popover);
 
     const closeButton = popover.querySelector(".research-paper-close");
+    const content = popover.querySelector(".research-paper-content");
     const venue = popover.querySelector(".research-paper-venue");
     const title = popover.querySelector("h3");
     const highlights = popover.querySelector(".research-paper-highlights");
@@ -245,6 +281,10 @@ function initResearchPaperPopover() {
       const triggerRect = activeTrigger.getBoundingClientRect();
       const width = Math.min(360, window.innerWidth - 20);
       popover.style.width = `${width}px`;
+      content.style.maxHeight = "";
+      // A window too short for the whole popover lets its details scroll inside it.
+      const overflow = popover.offsetHeight - (window.innerHeight - 20);
+      if (overflow > 0) content.style.maxHeight = `${Math.max(48, content.offsetHeight - overflow)}px`;
 
       const popoverHeight = popover.offsetHeight;
       const preferredLeft = triggerRect.left + triggerRect.width / 2 - width / 2;

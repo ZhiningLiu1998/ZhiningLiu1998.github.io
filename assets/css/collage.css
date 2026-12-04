@@ -357,6 +357,19 @@
   color: var(--p-inline-badge-text);
 }
 
+/* The strip scrolls sideways, so it clips what it holds. Room below and left of the
+   links keeps a hover shadow, a focus ring and a tooltip shown below a link (when the
+   navigation would cover it above) whole; negative margins keep the layout. That room
+   and the space above for tooltips, which reaches over the end of the bio, let the
+   pointer through: only the badges, links and arrows take it. */
+:root[data-style] .hero-profile-scroll {
+  margin: 0 0 -72px -12px;
+  padding: 50px var(--scroll-fade-size) 72px 12px;
+  width: calc(100% + 12px);
+}
+:root[data-style] :is(.hero-profile-nav, .hero-profile-scroll) { pointer-events: none; }
+:root[data-style] :is(.hero-profile-track, .profile-scroll-arrow) { pointer-events: auto; }
+
 :root[data-style] .profile-scroll-arrow {
   background: var(--p-chip-hover-bg);
   border: 1px solid var(--p-chip-border);
@@ -400,7 +413,24 @@
   color: var(--p-tip-text);
 }
 
-:root[data-style] .profile-tooltip::after { border-top-color: var(--p-tip-bg); }
+/* site.js keeps a tooltip clear of the strip's faded ends; its pointer stays on the box. */
+:root[data-style] .profile-tooltip::after {
+  border-top-color: var(--p-tip-bg);
+  left: clamp(14px, calc(50% - var(--tooltip-shift-x)), calc(100% - 14px));
+}
+/* Below the link when the navigation would cover it above (site.js sets .is-below). */
+:root[data-style] .profile-tooltip.is-below {
+  bottom: auto;
+  top: calc(100% + 9px);
+  transform: translate(-50%, -5px);
+}
+:root[data-style] .pill-link:is(:hover, :focus-visible) .profile-tooltip.is-below { transform: translate(-50%, 0); }
+:root[data-style] .profile-tooltip.is-below::after {
+  border-bottom: 6px solid var(--p-tip-bg);
+  border-top: 0;
+  bottom: 100%;
+  top: auto;
+}
 :root[data-style] .profile-tooltip strong { color: var(--p-tip-text); }
 
 /* Research cards and paper popover */
@@ -467,11 +497,12 @@
 :root[data-style] .research-paper-popover.is-above::before { border-top-color: var(--p-pop-border); }
 :root[data-style] .research-paper-popover.is-above::after { border-top-color: var(--p-pop-solid); }
 
-:root[data-style] .research-paper-close { color: var(--p-muted); border-radius: 6px; }
+/* Opaque, so details scrolling under the button stay behind it. */
+:root[data-style] .research-paper-close { background: var(--p-pop-solid); color: var(--p-muted); border-radius: 6px; }
 
 :root[data-style] .research-paper-close:hover,
 :root[data-style] .research-paper-close:focus-visible {
-  background: var(--p-hover);
+  background: linear-gradient(var(--p-hover), var(--p-hover)), var(--p-pop-solid);
   color: var(--p-ink);
   outline: 0;
 }
@@ -547,7 +578,8 @@
  * News: the list scrolls on the section panel itself, without a card of its
  * own. A thin rounded thumb without arrow buttons; the edge with more items
  * past it fades (collage.js sets .has-before and .has-after). The scrollbar
- * strip at the right stays unfaded.
+ * strip at the right stays unfaded. Scroll padding the size of the fades keeps
+ * a link that keyboard focus scrolls into view clear of them.
  */
 :root[data-style] .news-container {
   --news-bar: 10px;
@@ -564,6 +596,7 @@
     linear-gradient(transparent, #000 var(--news-fade-top), #000 calc(100% - var(--news-fade-bottom)), transparent) left / calc(100% - var(--news-bar)) 100% no-repeat,
     linear-gradient(#000, #000) right / var(--news-bar) 100% no-repeat;
   padding: 0;
+  scroll-padding: 28px 0 36px;
   scrollbar-color: var(--p-scroll-thumb) transparent;
   scrollbar-width: thin;
 }
@@ -844,6 +877,16 @@
   overflow: hidden;
 }
 :root[data-style][data-theme="dark"] #visitorMapMount #mapmyvisitors-widget { filter: brightness(0.8); }
+/* The mount clips the map, so the map's own focus ring would be cut: the mount draws it
+   instead, round like the map's corners, which collage.js scales with the map. */
+@supports selector(:has(*)) {
+  :root[data-style] #visitorMapMount #mapmyvisitors-widget:focus-visible { outline: none; }
+  :root[data-style] #visitorMapMount:has(#mapmyvisitors-widget:focus-visible) {
+    border-radius: calc(12px * var(--map-scale, 1));
+    outline: 2px solid var(--p-focus);
+    outline-offset: 2px;
+  }
+}
 
 :root[data-style] .site-analytics strong { color: var(--p-ink); }
 :root[data-style] .visitor-map-fallback { color: var(--p-muted); }
@@ -1140,7 +1183,9 @@
   box-shadow: none;
   isolation: isolate;
   position: relative;
-  transition: transform 340ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  /* A lifted card (below) stays above its neighbours until its shadow has faded. */
+  transition: transform 340ms cubic-bezier(0.2, 0.7, 0.2, 1), z-index 0s 240ms;
+  z-index: 0;
 }
 :root[data-style] :is(.fun-fact, .interest-card):hover { box-shadow: none; }
 :root[data-style] :is(.fun-fact, .interest-card)::before,
@@ -1211,6 +1256,7 @@
   :root[data-style] :is(.fun-fact, .interest-card).is-pointer-active {
     transform: translateY(-3px);
     transition: transform 200ms cubic-bezier(0.2, 0.7, 0.2, 1);
+    z-index: 1;
   }
   :root[data-style] .fun-fact.is-pointer-active.is-tilting {
     transform: perspective(1200px) translateY(-3px) rotateX(calc(var(--tilt-x) * var(--card-tilt))) rotateY(calc(var(--tilt-y) * var(--card-tilt)));
@@ -1252,14 +1298,14 @@
     grid-row: 2;
     justify-self: stretch;
     /* The row scrolls, so it clips; padding gives focus rings and the current-section
-       lens (10px wider than its link) room, the right padding keeps the lens clear of
-       the fade, and the negative margin keeps the layout. */
+       lens (10px wider than its link) and its shadow room, the right padding keeps the
+       lens clear of the fade, and the negative margins keep the layout. */
     --nav-fade: 28px;
-    margin: -4px 0 0 -18px;
+    margin: -4px 0 -5px -18px;
     -webkit-mask-image: linear-gradient(to right, #000 calc(100% - var(--nav-fade)), transparent);
     mask-image: linear-gradient(to right, #000 calc(100% - var(--nav-fade)), transparent);
     overflow-x: auto;
-    padding: 4px 40px 9px 18px;
+    padding: 4px 40px 14px 18px;
     scrollbar-width: none;
     width: calc(100% + 18px);
   }
