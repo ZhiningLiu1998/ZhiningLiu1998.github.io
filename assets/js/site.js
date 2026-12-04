@@ -369,6 +369,12 @@ function initResearchPaperPopover() {
       closeTimer = setTimeout(closeResearchPaper, 240);
     }
 
+    // A touch pointer leaves when the finger lifts or starts to scroll the details;
+    // only a hovering pointer closes the popover by leaving.
+    function closeOnLeave(event) {
+      if (event.pointerType !== "touch") scheduleResearchPaperClose();
+    }
+
     researchPaperTriggers.forEach(trigger => {
       trigger.setAttribute("aria-controls", popover.id);
       trigger.setAttribute("aria-expanded", "false");
@@ -377,8 +383,13 @@ function initResearchPaperPopover() {
       trigger.addEventListener("pointerenter", event => {
         if (event.pointerType !== "touch") showResearchPaper(trigger);
       });
-      trigger.addEventListener("pointerleave", scheduleResearchPaperClose);
-      trigger.addEventListener("focus", () => showResearchPaper(trigger));
+      trigger.addEventListener("pointerleave", closeOnLeave);
+      // Keyboard focus opens it; a tap opens it on its click. Opened on a tap's focus,
+      // the popover could cover the link before the click, which would then land
+      // outside the link and close it again.
+      trigger.addEventListener("focus", () => {
+        if (trigger.matches(":focus-visible")) showResearchPaper(trigger);
+      });
       trigger.addEventListener("blur", event => {
         if (!popover.contains(event.relatedTarget)) scheduleResearchPaperClose();
       });
@@ -389,7 +400,7 @@ function initResearchPaperPopover() {
     });
 
     popover.addEventListener("pointerenter", () => clearTimeout(closeTimer));
-    popover.addEventListener("pointerleave", scheduleResearchPaperClose);
+    popover.addEventListener("pointerleave", closeOnLeave);
     closeButton.addEventListener("click", closeResearchPaper);
     document.addEventListener("click", event => {
       if (!popover.contains(event.target) && !event.target.closest(".research-paper-trigger")) {
