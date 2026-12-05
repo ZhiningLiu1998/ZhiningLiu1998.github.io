@@ -1,5 +1,5 @@
 /*
- * Collage design: light/dark appearance and the language toggle, the baked
+ * Collage design: light/dark appearance and the language menu, the baked
  * photo background and its settings, card pointer feedback, keyboard focus
  * around the sticky navigation and visitor map scaling. Loaded in <head>, after
  * images/background/data.js and i18n.js, so the appearance applies before the
@@ -318,7 +318,9 @@
     const controls = document.createElement("div");
     controls.className = "site-appearance";
     controls.innerHTML = `
-      <button class="site-control language-toggle" type="button"><span class="language-mark"></span></button>
+      <button class="site-control language-toggle" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="languageMenu" data-i18n-aria-label="language.label" data-i18n-title="language.label">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c-2.3 2.4-3.4 5.2-3.4 8.5s1.1 6.1 3.4 8.5c2.3-2.4 3.4-5.2 3.4-8.5S14.3 5.9 12 3.5Z"/></svg>
+      </button>
       <button class="site-control theme-toggle" type="button">
         <svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.6"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
         <svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 14.3A8.7 8.7 0 0 1 9.7 3.6a8.7 8.7 0 1 0 10.7 10.7Z"/></svg>
@@ -357,20 +359,190 @@
     });
     updateThemeButton();
 
-    // The language button names the other language, in that language.
-    const otherLanguage = () => (window.siteLanguage.current === "en" ? "zh" : "en");
-    function updateLanguageButton() {
-      const target = otherLanguage();
-      const label = t("language.switchTo", null, target);
-      languageToggle.lang = t("language.code", null, target);
-      languageToggle.setAttribute("aria-label", label);
-      languageToggle.title = label;
-      languageToggle.firstElementChild.textContent = t("language.mark", null, target);
+    // The language menu names each language in that language and checks the
+    // current one. A language's file loads on its first choice (pointing at it
+    // or focusing it starts the load); the menu stays open until the language
+    // shows, or says it could not load. Closing the menu drops the choice.
+    const menu = document.createElement("div");
+    menu.className = "language-menu";
+    menu.hidden = true;
+    menu.innerHTML = `
+      <div class="language-options" id="languageMenu" role="menu" data-i18n-aria-label="language.label">
+        ${window.siteLanguage.languages.map(entry => `
+          <button type="button" role="menuitemradio" tabindex="-1" lang="${entry.lang}" data-language="${entry.code}">
+            <span>${entry.name}</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5.5 12.5 4.2 4.2 8.8-9.4"/></svg>
+          </button>`).join("")}
+      </div>
+      <p class="language-status" role="status"></p>`;
+    document.body.append(menu);
+    window.siteLanguage.apply(controls);
+    window.siteLanguage.apply(menu);
+    const languageItems = Array.from(menu.querySelectorAll("[data-language]"));
+    const languageStatus = menu.querySelector(".language-status");
+
+    function updateLanguageMenu() {
+      languageItems.forEach(item => item.setAttribute("aria-checked", String(item.dataset.language === window.siteLanguage.current)));
     }
-    languageToggle.addEventListener("click", () => {
-      keepReadingPosition(() => window.siteLanguage.set(otherLanguage(), true));
+    updateLanguageMenu();
+
+    // state: "loading" or "error" for the item, or none for all.
+    let loadingTimer = 0;
+    function showLanguageState(item, state) {
+      clearTimeout(loadingTimer);
+      languageItems.forEach(other => {
+        const mine = other === item && state;
+        if (mine) other.dataset.state = state;
+        else delete other.dataset.state;
+        if (mine && state === "loading") other.setAttribute("aria-busy", "true");
+        else other.removeAttribute("aria-busy");
+      });
+      languageStatus.dataset.state = state || "";
+      languageStatus.textContent = state ? t(`language.${state}`) : "";
+    }
+
+    function placeLanguageMenu() {
+      if (menu.hidden) return;
+      const button = languageToggle.getBoundingClientRect();
+      const width = menu.offsetWidth;
+      const page = root.clientWidth;
+      menu.style.left = `${Math.max(12, Math.min(button.right - width, page - width - 12))}px`;
+      menu.style.top = `${button.bottom + 8}px`;
+      // A list taller than the window scrolls, and its view ends half way
+      // through a language, so the cut shows there is more.
+      const room = Math.max(120, innerHeight - button.bottom - 20);
+      menu.style.maxHeight = `${room}px`;
+      if (menu.scrollHeight > menu.clientHeight) {
+        const first = languageItems[0], step = languageItems[1].offsetTop - first.offsetTop;
+        const shown = Math.max(1, Math.floor((room - first.offsetTop - first.offsetHeight / 2) / step));
+        menu.style.maxHeight = `${first.offsetTop + shown * step + first.offsetHeight / 2 + menu.offsetHeight - menu.clientHeight}px`;
+      }
+    }
+
+    // Focus moves within the list, which scrolls to show it; the page stays.
+    function focusLanguage(item) {
+      item.focus({ preventScroll: true });
+      item.scrollIntoView({ block: "nearest" });
+    }
+
+    function openLanguageMenu(moveFocus) {
+      menu.hidden = false;
+      languageToggle.setAttribute("aria-expanded", "true");
+      placeLanguageMenu();
+      if (moveFocus) focusLanguage(languageItems.find(item => item.getAttribute("aria-checked") === "true") ?? languageItems[0]);
+    }
+
+    let choice = 0;
+    function closeLanguageMenu(restoreFocus = false) {
+      choice += 1;
+      showLanguageState(null);
+      if (menu.hidden) return;
+      menu.hidden = true;
+      languageToggle.setAttribute("aria-expanded", "false");
+      if (restoreFocus) languageToggle.focus({ preventScroll: true });
+    }
+
+    // A switch fades the visible text out, writes the new language, keeps the
+    // reading position and fades the text back in. Text out of view changes
+    // without a fade. A newer switch takes over the faded text.
+    const FADE_OUT_MS = 120;
+    const FADE_IN_MS = 170;
+    const SWITCHED_TEXT = "[data-i18n], .tag, .filter-btn, .pub-link, .paper-highlight, .pub-show-all, .gallery-actions button, .gallery-city-meta";
+    const fadedText = new Set();
+    let switching = null;
+    let switchCount = 0;
+    function switchLanguage(code) {
+      const id = ++switchCount;
+      switching = code;
+      if (!reducedMotion.matches) {
+        const bottom = innerHeight;
+        document.querySelectorAll(SWITCHED_TEXT).forEach(element => {
+          const box = element.getBoundingClientRect();
+          if (box.bottom > 0 && box.top < bottom && box.width) fadedText.add(element);
+        });
+        fadedText.forEach(element => element.classList.add("is-language-out"));
+      }
+      setTimeout(() => {
+        if (id !== switchCount) return;
+        switching = null;
+        keepReadingPosition(() => window.siteLanguage.set(code, true));
+        const shown = Array.from(fadedText);
+        fadedText.clear();
+        shown.forEach(element => element.classList.replace("is-language-out", "is-language-in"));
+        setTimeout(() => shown.forEach(element => element.classList.remove("is-language-in")), FADE_IN_MS);
+      }, fadedText.size ? FADE_OUT_MS : 0);
+    }
+
+    function chooseLanguage(item) {
+      const code = item.dataset.language;
+      const id = ++choice;
+      showLanguageState(null);
+      // The language on show, or on its way, stays: chosen, it is remembered
+      // and wins over a language still loading for the start.
+      if (code === (switching ?? window.siteLanguage.current)) {
+        if (!switching) window.siteLanguage.set(code, true);
+        closeLanguageMenu(true);
+        return;
+      }
+      loadingTimer = setTimeout(() => showLanguageState(item, "loading"), 120);
+      window.siteLanguage.choose(code).then(() => {
+        if (id !== choice) return;
+        closeLanguageMenu(true);
+        switchLanguage(code);
+      }, () => {
+        if (id === choice) showLanguageState(item, "error");
+      });
+    }
+
+    languageItems.forEach(item => {
+      const prefetch = () => window.siteLanguage.load(item.dataset.language).catch(() => {});
+      item.addEventListener("pointerenter", prefetch);
+      item.addEventListener("focus", prefetch);
+      item.addEventListener("click", () => chooseLanguage(item));
     });
-    updateLanguageButton();
+
+    // Keys follow the menu button pattern: Enter, Space and the arrows open
+    // the menu on the checked language; the arrows, Home and End move; Escape
+    // closes it and returns to the button; Tab closes it and moves on.
+    languageToggle.addEventListener("click", event => {
+      if (!menu.hidden) closeLanguageMenu();
+      else openLanguageMenu(event.detail === 0);
+    });
+    languageToggle.addEventListener("keydown", event => {
+      if (event.key !== "ArrowDown" && event.key !== "ArrowUp") return;
+      event.preventDefault();
+      if (menu.hidden) openLanguageMenu(true);
+      else focusLanguage(event.key === "ArrowDown" ? languageItems[0] : languageItems.at(-1));
+    });
+    menu.addEventListener("keydown", event => {
+      const index = languageItems.indexOf(document.activeElement);
+      const last = languageItems.length - 1;
+      const target = {
+        ArrowDown: index < 0 || index === last ? 0 : index + 1,
+        ArrowUp: index <= 0 ? last : index - 1,
+        Home: 0,
+        End: last,
+      }[event.key];
+      if (target !== undefined) {
+        event.preventDefault();
+        focusLanguage(languageItems[target]);
+      } else if (event.key === "Tab") {
+        // The browser's Tab then continues from the button.
+        closeLanguageMenu(true);
+      }
+    });
+    document.addEventListener("keydown", event => {
+      if (event.key !== "Escape" || menu.hidden) return;
+      event.preventDefault();
+      closeLanguageMenu(menu.contains(document.activeElement));
+    });
+    menu.addEventListener("focusout", event => {
+      const next = event.relatedTarget;
+      if (next && next !== languageToggle && !menu.contains(next)) closeLanguageMenu();
+    });
+    document.addEventListener("pointerdown", event => {
+      if (!menu.hidden && !menu.contains(event.target) && !languageToggle.contains(event.target)) closeLanguageMenu();
+    });
 
     // A change that reflows the page (language, layout) keeps the content just
     // below the navigation where it was.
@@ -379,8 +551,8 @@
       const main = document.querySelector("main");
       const footer = document.querySelector("footer");
       let anchor = document.elementFromPoint(innerWidth / 2, line);
-      // Copy in one language is hidden by a switch; anchor what holds both.
-      anchor = anchor?.closest("[data-lang]")?.parentElement ?? anchor;
+      // A switch changes the copy's length; anchor the block that holds it.
+      anchor = anchor?.closest("[data-i18n]")?.parentElement ?? anchor;
       // Between two blocks, the next block is the anchor.
       if (!anchor || anchor === main || !(main?.contains(anchor) || footer?.contains(anchor))) {
         anchor = Array.from(document.querySelectorAll("main > *, footer")).find(element => element.getBoundingClientRect().bottom > line) ?? null;
@@ -574,12 +746,14 @@
       const top = parseFloat(getComputedStyle(nav).top) || 0;
       root.style.setProperty("--p-scroll-pad", `${Math.ceil(nav.getBoundingClientRect().height + top + 18)}px`);
       positionPanel();
+      placeLanguageMenu();
     }
     new ResizeObserver(updateNavOffset).observe(nav);
     window.addEventListener("resize", () => {
       sizePlanes();
       requestTexture();
       positionPanel();
+      placeLanguageMenu();
     }, { passive: true });
 
     // The visitor map sizes itself once when it loads. If the footer later
@@ -676,10 +850,32 @@
     new ResizeObserver(placeLens).observe(navLinks);
     placeLens();
 
+    // Wider than 980px the links sit between the name and the controls. When a
+    // language's labels leave them too little room there, they take their own
+    // row, as on narrower windows (data-nav-rows, collage.css). The links'
+    // width and the room do not depend on the layout, so the choice is stable.
+    const NAV_GAP = 16;
+    const navName = nav.querySelector(".nav-name");
+    const narrowNav = matchMedia("(max-width: 980px)");
+    function fitNavigation() {
+      const links = navLinks.querySelectorAll("a");
+      const last = links[links.length - 1];
+      const width = last.offsetLeft + last.offsetWidth - links[0].offsetLeft + LENS_REACH;
+      const style = getComputedStyle(navInner);
+      const room = navInner.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight)
+        - navName.offsetWidth - controls.offsetWidth - 2 * NAV_GAP;
+      if (!narrowNav.matches && width > room) root.dataset.navRows = "2";
+      else delete root.dataset.navRows;
+    }
+    new ResizeObserver(fitNavigation).observe(navInner);
+    document.fonts?.ready.then(fitNavigation);
+    fitNavigation();
+
     // A language switch changes the labels' widths but not always the row's.
     window.siteLanguage.onChange(() => {
-      updateLanguageButton();
+      updateLanguageMenu();
       updateThemeButton();
+      fitNavigation();
       placeLens();
     });
 
@@ -689,7 +885,7 @@
     document.addEventListener("focusin", event => {
       const target = event.target;
       if (!(target instanceof Element) || nav.contains(target)) return;
-      if (target.closest(".background-panel, .research-paper-popover, .lightbox, .fig-viewer")) return;
+      if (target.closest(".background-panel, .language-menu, .research-paper-popover, .lightbox, .fig-viewer")) return;
       requestAnimationFrame(() => {
         if (!target.matches(":focus-visible")) return;
         const navBottom = nav.getBoundingClientRect().bottom;

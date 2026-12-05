@@ -27,22 +27,31 @@ python3 scripts/build-gallery.py
 Both scripts accept `--check`, which reports whether their files are out of
 date. They also need Node.js and run without network access.
 
-## English and Chinese
+## Languages
 
-The page is in English by default; the button next to the appearance toggle
-switches to Chinese and remembers the choice (`?lang=en` or `?lang=zh` in the
-address picks one for a link). `assets/js/i18n.js` handles the switch.
+The page is in English by default. The globe button next to the appearance
+toggle lists the languages, each in its own name, and remembers the choice;
+`?lang=<code>` in the address picks one for a link. The codes, names and files
+are in the `siteLanguages` block in the `<head>` of `index.html`, and
+`assets/js/i18n.js` does the switching.
 
-- Copy in `index.html` is written in both languages, side by side:
-  `<span data-lang="en">News</span><span data-lang="zh">新闻</span>`. Copy
-  written once, such as a paper title, shows in both.
-- An attribute takes its Chinese from `data-zh-aria-label`, `data-zh-title` or
-  `data-zh-alt` on the same element.
-- Labels repeated across papers (tags and filters, link labels such as
-  Project, highlights, research topics), the text that scripts write, and the
-  Chinese paper insights for `assets/js/research-data.js` are in the
-  `siteTextZh` block near the end of `index.html`. A label missing there stays
-  in English.
+- English copy is written in `index.html` with a key:
+  `<span data-i18n="nav.news">News</span>`. Copy without a key, such as a paper
+  title, shows as written in every language. An attribute names its key with
+  `data-i18n-aria-label`, `data-i18n-title` or `data-i18n-alt`.
+- Each other language is a file, `assets/i18n/<code>.json`:
+  `{ "language": "<code>", "strings": { "<key>": "<text>" } }`, loaded the first
+  time it is chosen. A key a file lacks shows in English.
+- In a string, `<1>…</1>` and `<2/>` stand for the elements inside the English
+  copy (links, emphasis, logos, line breaks), numbered in order. A translation
+  keeps every number and its nesting and may move them; a string that does not
+  is shown in English. `{count}` and the like are filled in by the page;
+  plural forms are `<key>.one`, `.few`, `.many` and `.other`.
+- Labels repeated across papers use `tag.<filter>` (tags and filters) and
+  `label.<english-words>` (link labels such as Project, highlights, research
+  topics); the paper insights of `assets/js/research-data.js` use
+  `insight.<paper>.<topic>`. Text that scripts write has its English in
+  `i18n.js`.
 
 ## Preview tools
 

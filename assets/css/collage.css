@@ -573,6 +573,9 @@
 :root[data-style] .timeline-date { color: var(--p-muted); font-weight: 600; }
 :root[data-style] .timeline-entry + .timeline-entry::before { background: var(--p-line); }
 :root[data-style] .timeline-detail strong { color: var(--p-ink); }
+/* A word longer than the column (a Russian or German compound on a phone)
+   breaks instead of widening the page. */
+:root[data-style] .timeline-content { overflow-wrap: anywhere; }
 
 /*
  * News: the list scrolls on the section panel itself, without a card of its
@@ -819,9 +822,15 @@
 :root[data-style] .fun-facts-grid { gap: calc(14px * var(--p-space)); }
 :root[data-style] .fun-fact { padding-block: calc(16px * var(--p-space-in)); }
 :root[data-style] .interest-window-content { padding-block: calc(10px * var(--p-space-in)); }
-/* Wider screens give the research cards a fixed height (site.css); it shrinks too. */
+/* Wider screens give the research cards a fixed height (site.css); it shrinks
+   too. A title or topic too long for its card wraps, and the cards in its row
+   grow just enough; the topics share the card's height below the title bar. */
 @media (min-width: 561px) {
-  :root[data-style] .interest-grid { grid-auto-rows: calc(136px - 16px * var(--compact)); }
+  :root[data-style] .interest-grid { grid-auto-rows: minmax(calc(136px - 16px * var(--compact)), auto); }
+  :root[data-style] .interest-card { display: flex; flex-direction: column; }
+  :root[data-style] .interest-window-content { flex: 1; height: auto; }
+  :root[data-style] .interest-topics { grid-template-rows: repeat(3, auto); }
+  :root[data-style] .interest-topics li { white-space: normal; }
 }
 
 /* Overlays and floating controls */
@@ -1076,10 +1085,6 @@
   width: 36px;
 }
 .site-control svg { fill: none; height: 18px; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.65; width: 18px; }
-/* The language button names the other language: EN, or the character for Chinese. */
-.language-mark { display: block; font: 650 12.5px/1 var(--p-font); letter-spacing: 0.02em; }
-.language-toggle:lang(en) .language-mark { text-box: trim-both cap alphabetic; }
-.language-toggle:lang(zh) .language-mark { font-size: 15px; font-weight: 550; letter-spacing: 0; }
 .site-control[hidden] { display: none; }
 @media (hover: hover) and (pointer: fine) {
   .site-control:hover { background: var(--p-chip-hover-bg); box-shadow: inset 0 1px 0 var(--p-control-rim), 0 4px 12px rgba(0, 0, 0, 0.1); }
@@ -1091,6 +1096,82 @@
 :root[data-theme="dark"] .theme-moon,
 .motion-toggle:not([data-state="paused"]) .motion-play,
 .motion-toggle[data-state="paused"] .motion-pause { display: none; }
+
+/* Language menu (collage.js): each language in its own name, the current one checked. */
+.language-menu {
+  background: var(--p-pop-solid);
+  border: 1px solid var(--p-pop-border);
+  border-radius: var(--p-pop-radius);
+  box-shadow: var(--p-pop-shadow);
+  color: var(--p-text);
+  font: 550 14px/1.3 var(--p-font);
+  min-width: 176px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 5px;
+  position: fixed;
+  transform-origin: top right;
+  transition: opacity 140ms ease, transform 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  z-index: 1200;
+}
+.language-menu[hidden] { display: none; }
+@starting-style {
+  .language-menu { opacity: 0; transform: translateY(-4px) scale(0.98); }
+}
+.language-options { display: grid; gap: 1px; }
+.language-options button {
+  align-items: center;
+  appearance: none;
+  background: transparent;
+  border: 0;
+  border-radius: max(6px, calc(var(--p-pop-radius) - 5px));
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  font: inherit;
+  gap: 16px;
+  justify-content: space-between;
+  min-height: 36px;
+  padding: 0 10px 0 12px;
+  text-align: start;
+}
+.language-options button[aria-checked="true"] { color: var(--p-ink); font-weight: 650; }
+.language-options svg { fill: none; flex: 0 0 auto; height: 16px; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2; visibility: hidden; width: 16px; }
+.language-options button[aria-checked="true"]:not([data-state]) svg { visibility: visible; }
+.language-options button[data-state] svg { display: none; }
+/* Loading: a turning ring in the check's place; a failed load: "!" there. */
+.language-options button[data-state]::after {
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  box-sizing: border-box;
+  content: "";
+  flex: 0 0 auto;
+  height: 14px;
+  margin-right: 1px;
+  width: 14px;
+}
+.language-options button[data-state="loading"]::after { animation: language-turn 700ms linear infinite; border-right-color: transparent; opacity: 0.7; }
+.language-options button[data-state="error"]::after { border-width: 1.5px; color: var(--p-muted); content: "!"; font: 700 9.5px/11px var(--p-font); text-align: center; }
+@keyframes language-turn { to { transform: rotate(1turn); } }
+@media (hover: hover) and (pointer: fine) {
+  .language-options button:hover { background: var(--p-hover); }
+}
+.language-options button:focus-visible { outline: 2px solid var(--p-focus); outline-offset: -2px; }
+.language-status { color: var(--p-muted); font-size: 12px; font-weight: 500; line-height: 1.4; margin: 4px 10px 5px 12px; min-width: calc(100% - 22px); width: 0; }
+.language-status:not([data-state="error"]) { clip-path: inset(50%); height: 1px; margin: 0; overflow: hidden; position: absolute; white-space: nowrap; width: 1px; }
+@media (pointer: coarse) {
+  .language-options button { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .language-menu { transition: none; }
+  .language-options button[data-state="loading"]::after { animation: none; }
+}
+
+/* A language switch fades the visible text out and back in (collage.js); while
+   the file of a saved language loads, the copy waits hidden (i18n.js). */
+.is-language-in { transition: opacity 170ms ease-out !important; }
+.is-language-out { opacity: 0 !important; transition: opacity 120ms ease-in !important; }
+:root[data-i18n-pending] [data-i18n] { visibility: hidden; }
 
 .background-panel {
   background: var(--p-pop-solid);
@@ -1323,6 +1404,34 @@
   :root[data-style] .nav-links::-webkit-scrollbar { display: none; }
 }
 
+/* The same two rows on a wider window, when a language's links do not fit
+   beside the name (collage.js sets data-nav-rows). */
+@media (min-width: 981px) {
+  :root[data-style][data-nav-rows="2"] .nav-inner {
+    align-items: center;
+    gap: 5px 12px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    height: auto;
+    padding-bottom: 5px;
+    padding-top: 9px;
+  }
+  :root[data-style][data-nav-rows="2"] .site-appearance { grid-column: 2; }
+  :root[data-style][data-nav-rows="2"] .nav-links {
+    --nav-fade: 28px;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-self: stretch;
+    margin: -4px 0 -5px -18px;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - var(--nav-fade)), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - var(--nav-fade)), transparent);
+    overflow-x: auto;
+    padding: 4px 40px 14px 18px;
+    scrollbar-width: none;
+    width: calc(100% + 18px);
+  }
+  :root[data-style][data-nav-rows="2"] .nav-links::-webkit-scrollbar { display: none; }
+}
+
 @media (min-width: 861px) and (max-width: 960px) {
   :root[data-style] .interest-grid { grid-auto-rows: auto; }
   :root[data-style] .interest-window-content { height: auto; }
@@ -1523,15 +1632,35 @@
   :root[data-style][data-layout="wide"] .gallery-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 
-/* Chinese: CJK fonts after the Latin ones, and no slanted (synthetic italic) Chinese. */
+/* Chinese, Japanese and Korean: their fonts after the Latin ones, and no slanted
+   (synthetic italic) text. */
 :root[data-style][lang|="zh"] {
   --p-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
   --p-font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
   --p-font-quote: "Crimson Pro", "Songti SC", "Noto Serif CJK SC", STSong, serif;
 }
-:root[data-style][lang|="zh"] :is(.hero-quote, .bio-highlight, .pub-note) { font-style: normal; }
-/* Short Chinese headings and captions balance their lines, so none ends on one character. */
-:root[data-style][lang|="zh"] :is(.timeline-content h3, .award-copy h3, .award-copy p, .award-selectivity > span, .site-copyright, .photo-credit) { text-wrap: balance; }
+:root[data-style][lang="zh-TW"] {
+  --p-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Inter, "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", system-ui, sans-serif;
+  --p-font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", system-ui, sans-serif;
+  --p-font-quote: "Crimson Pro", "Songti TC", "Noto Serif CJK TC", serif;
+}
+:root[data-style][lang="ja"] {
+  --p-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Inter, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", YuGothic, Meiryo, "Noto Sans CJK JP", system-ui, sans-serif;
+  --p-font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", YuGothic, Meiryo, "Noto Sans CJK JP", system-ui, sans-serif;
+  --p-font-quote: "Crimson Pro", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
+}
+/* Korean wraps between words, as it is written with spaces. */
+:root[data-style][lang="ko"] {
+  --p-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Inter, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", system-ui, sans-serif;
+  --p-font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", system-ui, sans-serif;
+  --p-font-quote: "Crimson Pro", AppleMyungjo, "Noto Serif CJK KR", serif;
+  overflow-wrap: break-word;
+  word-break: keep-all;
+}
+:root[data-style]:is([lang|="zh"], [lang="ja"], [lang="ko"]) :is(.hero-quote, .bio-highlight, .pub-note) { font-style: normal; }
+/* Short Chinese and Japanese headings and captions balance their lines, so none
+   ends on one character. */
+:root[data-style]:is([lang|="zh"], [lang="ja"]) :is(.timeline-content h3, .award-copy h3, .award-copy p, .award-selectivity > span, .site-copyright, .photo-credit) { text-wrap: balance; }
 
 /* Light appearance */
 :root[data-style][data-theme="light"] {

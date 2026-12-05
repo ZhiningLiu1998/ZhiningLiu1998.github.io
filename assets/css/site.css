@@ -18,11 +18,6 @@
 
 html { scroll-behavior: smooth; }
 
-/* Bilingual copy: index.html writes it in both languages; <html lang>, set by
-   i18n.js, shows one version. */
-:root:not([lang|="zh"]) [data-lang="zh"],
-:root[lang|="zh"] [data-lang="en"] { display: none !important; }
-
 body {
   background: var(--bg);
   color: var(--text);
@@ -1481,8 +1476,8 @@ html:not(.js-ready) .pub-show-all { display: block; }
  * Photo viewer: the photo, as large as the window allows, on a dimmed backdrop,
  * with the controls floating over it as glass panes: close at the top right,
  * and previous, the caption and next together in one bar at the bottom. In a
- * short window the photo takes the height and the arrows move to its sides.
- * site.js fits the photo into the box inside the padding.
+ * short window, and on a large screen used with a mouse, the arrows move to
+ * its sides. site.js fits the photo into the box inside the padding.
  */
 .lightbox {
   --viewer-gap: 16px;
@@ -1644,16 +1639,15 @@ html:not(.js-ready) .pub-show-all { display: block; }
   .lightbox img { border-radius: 10px; }
 }
 
-/* A short window, such as a phone on its side: the photo takes the height,
-   the arrows sit at its sides and the caption is one line below it. */
-@media (max-height: 500px) {
+/* In a short window, such as a phone on its side, and on a large screen used
+   with a mouse, the arrows sit beside the photo, in their own room at the
+   window's edges, and the caption is a pane of its own below it, as tall as a
+   button. */
+@media (max-height: 500px), (hover: hover) and (pointer: fine) and (min-width: 1024px) {
   .lightbox {
-    --viewer-gap: 10px;
-    --viewer-top: 10px;
-    --viewer-bottom: 40px;
+    --viewer-bottom: var(--viewer-top);
     --viewer-side: calc(var(--viewer-gap) * 2 + var(--viewer-control));
   }
-  .lightbox img { border-radius: 10px; }
   .lightbox-bar { display: contents; }
   .lightbox :is(.lightbox-prev, .lightbox-next, .lightbox-caption) {
     background-color: var(--viewer-fill);
@@ -1671,19 +1665,64 @@ html:not(.js-ready) .pub-show-all { display: block; }
   .lightbox-next { right: calc(var(--viewer-gap) + env(safe-area-inset-right)); }
   .lightbox-caption {
     border-radius: 999px;
+    bottom: calc(var(--viewer-gap) + env(safe-area-inset-bottom));
+    left: calc(var(--viewer-side) + env(safe-area-inset-left));
+    margin-inline: auto;
+    padding: 5px 18px;
+    right: calc(var(--viewer-side) + env(safe-area-inset-right));
+    width: fit-content;
+  }
+}
+
+/* A short window: the photo takes the height and the caption is one line. */
+@media (max-height: 500px) {
+  .lightbox {
+    --viewer-gap: 10px;
+    --viewer-top: 10px;
+    --viewer-bottom: 40px;
+  }
+  .lightbox img { border-radius: 10px; }
+  .lightbox-caption {
     bottom: calc(7px + env(safe-area-inset-bottom));
     display: flex;
     gap: 8px;
-    left: calc(var(--viewer-side) + env(safe-area-inset-left));
-    margin-inline: auto;
     padding: 3px 12px;
-    right: calc(var(--viewer-side) + env(safe-area-inset-right));
-    width: fit-content;
   }
   .lightbox-count { line-height: 17px; }
 }
 
+/* A large screen used with a mouse: an arrow slides in while the pointer is
+   over its half of the photo (the hint in site.js) or over the arrow, and both
+   show while the keyboard is in use. */
+@media (hover: hover) and (pointer: fine) and (min-width: 1024px) and (min-height: 501px) {
+  .lightbox { --viewer-reveal: 8px; }
+  .lightbox :is(.lightbox-prev, .lightbox-next) {
+    opacity: 0;
+    transition: opacity 140ms ease-in, translate 140ms ease-in, background-color 140ms ease, transform 140ms ease;
+  }
+  .lightbox-prev { translate: calc(var(--viewer-reveal) * -1) 0; }
+  .lightbox-next { translate: var(--viewer-reveal) 0; }
+  .lightbox:is(.hint-prev, .flash-prev) .lightbox-prev,
+  .lightbox:is(.hint-next, .flash-next) .lightbox-next,
+  .lightbox :is(.lightbox-prev, .lightbox-next):is(:hover, :focus-visible) {
+    opacity: 1;
+    transition-duration: 180ms, 180ms, 140ms, 140ms;
+    transition-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), ease, ease;
+    translate: none;
+  }
+  /* Apart, so that a browser without :has() drops only this rule. */
+  .lightbox:has(.viewer-button:focus-visible) :is(.lightbox-prev, .lightbox-next) {
+    opacity: 1;
+    translate: none;
+  }
+  /* Lit as close is above and below the photo. */
+  .lightbox:is(.hint-prev, .flash-prev) .lightbox-prev,
+  .lightbox:is(.hint-next, .flash-next) .lightbox-next,
+  .lightbox :is(.lightbox-prev, .lightbox-next):hover { background-color: var(--viewer-fill-hover); }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .lightbox { --viewer-reveal: 0px; }
   .viewer-button { transition: background-color 140ms ease; }
   .viewer-button:active,
   .viewer-button.arrow-flash,

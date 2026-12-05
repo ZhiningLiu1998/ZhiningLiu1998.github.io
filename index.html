@@ -5,30 +5,46 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Zhining Liu - Applied Scientist II at Amazon working on agentic, self-improving AI systems.">
   <title>Zhining Liu</title>
-  <script src="assets/js/i18n.js?v=792bdf164772"></script>
+  <!-- Languages for i18n.js: code (?lang= and the saved choice), <html lang>, the name in that language,
+       and the locale file. -->
+  <script type="application/json" id="siteLanguages">
+  [
+    {"code": "en", "lang": "en", "name": "English"},
+    {"code": "zh", "lang": "zh-CN", "name": "简体中文", "file": "assets/i18n/zh.json?v=558b6e80173e"},
+    {"code": "zh-TW", "lang": "zh-TW", "name": "繁體中文", "file": "assets/i18n/zh-TW.json?v=4e77903cecd8"},
+    {"code": "ja", "lang": "ja", "name": "日本語", "file": "assets/i18n/ja.json?v=918542c07213"},
+    {"code": "ko", "lang": "ko", "name": "한국어", "file": "assets/i18n/ko.json?v=80e8ed03f11e"},
+    {"code": "fr", "lang": "fr", "name": "Français", "file": "assets/i18n/fr.json?v=87d8214cebeb"},
+    {"code": "de", "lang": "de", "name": "Deutsch", "file": "assets/i18n/de.json?v=9aaa62572c9b"},
+    {"code": "es", "lang": "es", "name": "Español", "file": "assets/i18n/es.json?v=5a8476647e91"},
+    {"code": "pt", "lang": "pt-BR", "name": "Português", "file": "assets/i18n/pt.json?v=8524b9daaade"},
+    {"code": "ru", "lang": "ru", "name": "Русский", "file": "assets/i18n/ru.json?v=8c9a16c95f60"}
+  ]
+  </script>
+  <script src="assets/js/i18n.js?v=267a831f582a"></script>
   <script src="images/background/data.js?v=d20419cc2b7a"></script>
-  <script src="assets/js/collage.js?v=045bf31cfcab"></script>
+  <script src="assets/js/collage.js?v=ced06ff62957"></script>
   <link rel="icon" type="image/jpeg" href="images/profile/zhiningliu.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700;800&family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="assets/css/site.css?v=7ddd7cc90fae">
-  <link rel="stylesheet" href="assets/css/collage.css?v=c64dfd5c4d36">
+  <link rel="stylesheet" href="assets/css/site.css?v=a7c0969bad1d">
+  <link rel="stylesheet" href="assets/css/collage.css?v=819c835aff79">
 </head>
 <body>
   <nav>
     <div class="nav-inner">
       <a class="nav-name" href="#about">Zhining Liu</a>
-      <div class="nav-links" aria-label="Primary navigation" data-zh-aria-label="主导航">
-        <a href="#about"><span data-lang="en">About</span><span data-lang="zh">关于</span></a>
-        <a href="#news"><span data-lang="en">News</span><span data-lang="zh">新闻</span></a>
-        <a href="#education"><span data-lang="en">Education</span><span data-lang="zh">教育</span></a>
-        <a href="#experience"><span data-lang="en">Experience</span><span data-lang="zh">经历</span></a>
-        <a href="#publications"><span data-lang="en">Publications</span><span data-lang="zh">论文</span></a>
-        <a href="#awards"><span data-lang="en">Awards</span><span data-lang="zh">荣誉</span></a>
-        <a href="#gallery"><span data-lang="en">Gallery</span><span data-lang="zh">相册</span></a>
-        <a href="#fun-facts"><span data-lang="en">Fun Facts</span><span data-lang="zh">趣事</span></a>
+      <div class="nav-links" aria-label="Primary navigation" data-i18n-aria-label="aria.primary-navigation">
+        <a href="#about"><span data-i18n="nav.about">About</span></a>
+        <a href="#news"><span data-i18n="nav.news">News</span></a>
+        <a href="#education"><span data-i18n="nav.education">Education</span></a>
+        <a href="#experience"><span data-i18n="nav.experience">Experience</span></a>
+        <a href="#publications"><span data-i18n="nav.publications">Publications</span></a>
+        <a href="#awards"><span data-i18n="nav.awards">Awards</span></a>
+        <a href="#gallery"><span data-i18n="nav.gallery">Gallery</span></a>
+        <a href="#fun-facts"><span data-i18n="nav.fun-facts">Fun Facts</span></a>
       </div>
     </div>
   </nav>
@@ -38,97 +54,97 @@
       <div class="hero-photo">
         <img src="images/profile/zhiningliu.jpg" alt="Zhining Liu">
         <blockquote class="hero-quote">
-          <span data-lang="en">&ldquo;Everything should be made as simple as possible, but not any simpler.&rdquo;</span><span data-lang="zh">“凡事应力求简单，但不可过于简单。”</span>
+          <span data-i18n="about.everything-should-be-made-as-simple">&ldquo;Everything should be made as simple as possible, but not any simpler.&rdquo;</span>
         </blockquote>
       </div>
       <div class="hero-info">
         <h1>Zhi-ning Liu <span class="cn-name" aria-hidden="true">(刘芷宁)</span></h1>
 
         <div class="subtitle">
-          <div><span data-lang="en">Ph.D. @ <a href="https://illinois.edu/">University of Illinois Urbana-Champaign (UIUC)</a></span><span data-lang="zh">博士 @ <a href="https://illinois.edu/">伊利诺伊大学厄巴纳-香槟分校（UIUC）</a></span></div>
+          <div><span data-i18n="about.ph-d-university-of-illinois-urbana">Ph.D. @ <a href="https://illinois.edu/">University of Illinois Urbana-Champaign (UIUC)</a></span></div>
         </div>
         <div class="hero-bio">
-          <p><span data-lang="en">Hi! I’m building agentic AI systems for industrial R&amp;D at scale, with a focus on:</span><span data-lang="zh">你好！我正在为大规模工业研发构建智能体 AI 系统，主要关注：</span></p>
+          <p><span data-i18n="about.hi-i-m-building-agentic-ai">Hi! I’m building agentic AI systems for industrial R&amp;D at scale, with a focus on:</span></p>
           <ul>
-            <li><i class="fas fa-diagram-project bio-icon bio-icon-horizon" aria-hidden="true"></i><span data-lang="en"><strong>Super-Long-Horizon Agents:</strong> developing harness to orchestrate <span class="bio-highlight">hundreds</span> of agents for <span class="bio-highlight">weeks-long</span> R&D tasks involving <span class="bio-highlight">thousands</span> of compute jobs;</span><span data-lang="zh"><strong>超长程智能体：</strong>开发智能体框架（harness），编排<span class="bio-highlight">数百个</span>智能体，完成持续<span class="bio-highlight">数周</span>、涉及<span class="bio-highlight">数千个</span>计算任务的研发工作；</span></li>
-            <li><i class="fas fa-arrows-rotate bio-icon bio-icon-improve" aria-hidden="true"></i><span data-lang="en"><strong>Self-Improving Agents:</strong> enabling agents to <span class="bio-highlight">learn</span> from self/human feedback and <span class="bio-highlight">reuse</span> accumulated knowledge on new tasks; and</span><span data-lang="zh"><strong>自我改进智能体：</strong>让智能体从自身与人类的反馈中<span class="bio-highlight">学习</span>，并在新任务中<span class="bio-highlight">复用</span>积累的知识；</span></li>
-            <li><i class="fas fa-magnifying-glass-chart bio-icon bio-icon-observe" aria-hidden="true"></i><span data-lang="en"><strong>Agent Observability:</strong> designing infrastructure for <span class="bio-highlight">traceable</span>, <span class="bio-highlight">auditable</span>, and <span class="bio-highlight">resumable</span> long-horizon agent task execution.</span><span data-lang="zh"><strong>智能体可观测性：</strong>设计基础设施，让长程智能体任务的执行<span class="bio-highlight">可追溯</span>、<span class="bio-highlight">可审计</span>、<span class="bio-highlight">可恢复</span>。</span></li>
+            <li><i class="fas fa-diagram-project bio-icon bio-icon-horizon" aria-hidden="true"></i><span data-i18n="about.super-long-horizon-agents-developing-harness"><strong>Super-Long-Horizon Agents:</strong> developing harness to orchestrate <span class="bio-highlight">hundreds</span> of agents for <span class="bio-highlight">weeks-long</span> R&D tasks involving <span class="bio-highlight">thousands</span> of compute jobs;</span></li>
+            <li><i class="fas fa-arrows-rotate bio-icon bio-icon-improve" aria-hidden="true"></i><span data-i18n="about.self-improving-agents-enabling-agents-to"><strong>Self-Improving Agents:</strong> enabling agents to <span class="bio-highlight">learn</span> from self/human feedback and <span class="bio-highlight">reuse</span> accumulated knowledge on new tasks; and</span></li>
+            <li><i class="fas fa-magnifying-glass-chart bio-icon bio-icon-observe" aria-hidden="true"></i><span data-i18n="about.agent-observability-designing-infrastructure-for-traceable"><strong>Agent Observability:</strong> designing infrastructure for <span class="bio-highlight">traceable</span>, <span class="bio-highlight">auditable</span>, and <span class="bio-highlight">resumable</span> long-horizon agent task execution.</span></li>
           </ul>
         </div>
       </div>
         <div class="hero-profile-nav">
-        <button class="profile-scroll-arrow arrow-prev" type="button" aria-label="Scroll badges left" data-zh-aria-label="向左滚动" hidden>
+        <button class="profile-scroll-arrow arrow-prev" type="button" aria-label="Scroll badges left" data-i18n-aria-label="aria.scroll-badges-left" hidden>
           <i class="fas fa-chevron-left" aria-hidden="true"></i>
         </button>
-        <div class="hero-profile-scroll" aria-label="Profile badges and links" data-zh-aria-label="个人主页徽章与链接">
+        <div class="hero-profile-scroll" aria-label="Profile badges and links" data-i18n-aria-label="aria.profile-badges-and-links">
           <div class="hero-profile-track">
             <div class="hero-badges">
               <a class="profile-badge badge-scholar" href="https://scholar.google.com/citations?user=5WORAUQAAAAJ">
-                <img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fscholar.google.com%2Fcitations%3Fuser%3D5WORAUQAAAAJ&amp;query=%28%2F%2Ftd%5B%40class%3D%27gsc_rsb_std%27%5D%29%5B1%5D&amp;label=Scholar&amp;labelColor=dceafe&amp;color=f4f7fa&amp;logo=googlescholar&amp;logoColor=4285f4&amp;style=flat&amp;suffix=+Citations&amp;cacheSeconds=86400" alt="Google Scholar citations" data-zh-alt="Google Scholar 引用数">
+                <img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fscholar.google.com%2Fcitations%3Fuser%3D5WORAUQAAAAJ&amp;query=%28%2F%2Ftd%5B%40class%3D%27gsc_rsb_std%27%5D%29%5B1%5D&amp;label=Scholar&amp;labelColor=dceafe&amp;color=f4f7fa&amp;logo=googlescholar&amp;logoColor=4285f4&amp;style=flat&amp;suffix=+Citations&amp;cacheSeconds=86400" alt="Google Scholar citations" data-i18n-alt="alt.google-scholar-citations">
               </a>
               <a class="profile-badge badge-github" href="https://github.com/ZhiningLiu1998">
-                <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.swo.moe%2Fstats%2Fgithub%2Fzhiningliu1998&query=count&color=f4f7fa&label=GitHub&labelColor=e2e4e8&logo=github&logoColor=181717&style=flat&suffix=+Followers&cacheSeconds=3600" alt="GitHub followers" data-zh-alt="GitHub 关注者">
+                <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.swo.moe%2Fstats%2Fgithub%2Fzhiningliu1998&query=count&color=f4f7fa&label=GitHub&labelColor=e2e4e8&logo=github&logoColor=181717&style=flat&suffix=+Followers&cacheSeconds=3600" alt="GitHub followers" data-i18n-alt="alt.github-followers">
               </a>
               <a class="profile-badge badge-zhihu" href="https://www.zhihu.com/people/liu-zhi-zhu-14">
-                <img id="zhihuFollowersBadge" src="https://img.shields.io/static/v1?label=Zhihu&amp;message=4.7K+Followers&amp;labelColor=d8ecff&amp;color=f4f7fa&amp;logo=zhihu&amp;logoColor=0084ff&amp;style=flat" data-count-src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.zhihu.com%2Fapi%2Fv4%2Fmembers%2Fliu-zhi-zhu-14%3Finclude%3Dfollower_count&amp;query=follower_count&amp;label=Zhihu&amp;labelColor=d8ecff&amp;color=f4f7fa&amp;logo=zhihu&amp;logoColor=0084ff&amp;style=flat&amp;suffix=+Followers&amp;cacheSeconds=3600" alt="Zhihu followers" data-zh-alt="知乎关注者">
+                <img id="zhihuFollowersBadge" src="https://img.shields.io/static/v1?label=Zhihu&amp;message=4.7K+Followers&amp;labelColor=d8ecff&amp;color=f4f7fa&amp;logo=zhihu&amp;logoColor=0084ff&amp;style=flat" data-count-src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.zhihu.com%2Fapi%2Fv4%2Fmembers%2Fliu-zhi-zhu-14%3Finclude%3Dfollower_count&amp;query=follower_count&amp;label=Zhihu&amp;labelColor=d8ecff&amp;color=f4f7fa&amp;logo=zhihu&amp;logoColor=0084ff&amp;style=flat&amp;suffix=+Followers&amp;cacheSeconds=3600" alt="Zhihu followers" data-i18n-alt="alt.zhihu-followers">
               </a>
               <a class="profile-badge badge-rednote" href="https://www.xiaohongshu.com/user/profile/624c1973000000001000b76f">
-                <img src="https://img.shields.io/badge/RedNote-2.0K%2B%20Followers-f4f7fa?style=flat&amp;labelColor=ffe0e6&amp;logo=xiaohongshu&amp;logoColor=ff2442" alt="Xiaohongshu: 2.0K+ followers" data-zh-alt="小红书：2.0K+ 关注者">
+                <img src="https://img.shields.io/badge/RedNote-2.0K%2B%20Followers-f4f7fa?style=flat&amp;labelColor=ffe0e6&amp;logo=xiaohongshu&amp;logoColor=ff2442" alt="Xiaohongshu: 2.0K+ followers" data-i18n-alt="alt.xiaohongshu-2-0k-followers">
               </a>
               <a class="profile-badge badge-bilibili" href="https://space.bilibili.com/8315842">
-                <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.bilibili.com%2Fx%2Frelation%2Fstat%3Fvmid%3D8315842%26jsonp%3Djsonp&query=%24.data.follower&label=Bilibili&labelColor=d8f3fb&color=f4f7fa&logo=bilibili&logoColor=00aeec&style=flat&suffix=+Followers&cacheSeconds=3600" alt="Bilibili followers" data-zh-alt="哔哩哔哩粉丝">
+                <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.bilibili.com%2Fx%2Frelation%2Fstat%3Fvmid%3D8315842%26jsonp%3Djsonp&query=%24.data.follower&label=Bilibili&labelColor=d8f3fb&color=f4f7fa&logo=bilibili&logoColor=00aeec&style=flat&suffix=+Followers&cacheSeconds=3600" alt="Bilibili followers" data-i18n-alt="alt.bilibili-followers">
               </a>
               <a class="profile-badge badge-steam" href="https://steamcommunity.com/id/zhiningliu1998">
-                <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.swo.moe%2Fstats%2Fsteamfriends%2F76561198283527394&query=count&color=f4f7fa&label=Steam&labelColor=dde8f2&logo=steam&logoColor=134375&style=flat&suffix=+Friends&cacheSeconds=3600" alt="Steam friends" data-zh-alt="Steam 好友">
+                <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.swo.moe%2Fstats%2Fsteamfriends%2F76561198283527394&query=count&color=f4f7fa&label=Steam&labelColor=dde8f2&logo=steam&logoColor=134375&style=flat&suffix=+Friends&cacheSeconds=3600" alt="Steam friends" data-i18n-alt="alt.steam-friends">
               </a>
             </div>
             <div class="hero-links">
           <a class="pill-link brand-cv" href="cv/cv_academic.pdf" aria-describedby="tooltip-cv">
-            <i class="fas fa-file-lines" aria-hidden="true"></i> <span data-lang="en">CV</span><span data-lang="zh">简历</span>
+            <i class="fas fa-file-lines" aria-hidden="true"></i> <span data-i18n="about.cv">CV</span>
             <span class="profile-tooltip" id="tooltip-cv" role="tooltip">
-              <strong><span data-lang="en">Academic CV</span><span data-lang="zh">学术简历</span></strong>
+              <strong><span data-i18n="about.academic-cv">Academic CV</span></strong>
             </span>
           </a>
           <a class="pill-link brand-email" href="mailto:zhining.liu@outlook.com" aria-describedby="tooltip-email">
-            <i class="fas fa-envelope" aria-hidden="true"></i> <span data-lang="en">Email</span><span data-lang="zh">邮箱</span>
+            <i class="fas fa-envelope" aria-hidden="true"></i> <span data-i18n="about.email">Email</span>
             <span class="profile-tooltip" id="tooltip-email" role="tooltip">
               <strong>zhining.liu@outlook.com</strong>
             </span>
           </a>
           <a class="pill-link brand-scholar" href="https://scholar.google.com/citations?user=5WORAUQAAAAJ" aria-describedby="tooltip-scholar">
-            <i class="fas fa-graduation-cap" aria-hidden="true"></i> <span data-lang="en">Scholar</span><span data-lang="zh">谷歌学术</span>
+            <i class="fas fa-graduation-cap" aria-hidden="true"></i> <span data-i18n="about.scholar">Scholar</span>
             <span class="profile-tooltip has-badge" id="tooltip-scholar" role="tooltip">
               <strong>Zhining Liu</strong>
-              <img class="profile-tooltip-badge" src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fscholar.google.com%2Fcitations%3Fuser%3D5WORAUQAAAAJ&amp;query=%28%2F%2Ftd%5B%40class%3D%27gsc_rsb_std%27%5D%29%5B1%5D&amp;label=citations&amp;logo=googlescholar&amp;color=124f8f&amp;cacheSeconds=86400" alt="Live Google Scholar citations" data-zh-alt="实时 Google Scholar 引用数">
+              <img class="profile-tooltip-badge" src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fscholar.google.com%2Fcitations%3Fuser%3D5WORAUQAAAAJ&amp;query=%28%2F%2Ftd%5B%40class%3D%27gsc_rsb_std%27%5D%29%5B1%5D&amp;label=citations&amp;logo=googlescholar&amp;color=124f8f&amp;cacheSeconds=86400" alt="Live Google Scholar citations" data-i18n-alt="alt.live-google-scholar-citations">
             </span>
           </a>
           <a class="pill-link brand-github" href="https://github.com/ZhiningLiu1998" aria-describedby="tooltip-github">
             <i class="fab fa-github" aria-hidden="true"></i> GitHub
             <span class="profile-tooltip has-badge" id="tooltip-github" role="tooltip">
               <strong>@ZhiningLiu1998</strong>
-              <img class="profile-tooltip-badge" src="https://img.shields.io/github/stars/ZhiningLiu1998?affiliations=OWNER%2CCOLLABORATOR&amp;style=flat&amp;label=stars&amp;logo=github&amp;color=124f8f&amp;cacheSeconds=3600" alt="Live total GitHub stars" data-zh-alt="实时 GitHub 星标总数">
+              <img class="profile-tooltip-badge" src="https://img.shields.io/github/stars/ZhiningLiu1998?affiliations=OWNER%2CCOLLABORATOR&amp;style=flat&amp;label=stars&amp;logo=github&amp;color=124f8f&amp;cacheSeconds=3600" alt="Live total GitHub stars" data-i18n-alt="alt.live-total-github-stars">
             </span>
           </a>
           <a class="pill-link brand-linkedin" href="https://www.linkedin.com/in/zhiningliu/" aria-describedby="tooltip-linkedin">
-            <i class="fab fa-linkedin-in" aria-hidden="true"></i> <span data-lang="en">LinkedIn</span><span data-lang="zh">领英</span>
+            <i class="fab fa-linkedin-in" aria-hidden="true"></i> <span data-i18n="about.linkedin">LinkedIn</span>
             <span class="profile-tooltip" id="tooltip-linkedin" role="tooltip">
               <strong>@zhiningliu</strong>
             </span>
           </a>
           <a class="pill-link brand-zhihu" href="https://www.zhihu.com/people/liu-zhi-zhu-14" aria-describedby="tooltip-zhihu">
-            <img class="pill-logo" src="images/logos/zhihu.svg" alt="" aria-hidden="true"> <span data-lang="en">Zhihu</span><span data-lang="zh">知乎</span>
+            <img class="pill-logo" src="images/logos/zhihu.svg" alt="" aria-hidden="true"> <span data-i18n="about.zhihu">Zhihu</span>
             <span class="profile-tooltip" id="tooltip-zhihu" role="tooltip">
               <strong>@刘芷宁</strong>
             </span>
           </a>
           <a class="pill-link brand-rednote" href="https://www.xiaohongshu.com/user/profile/624c1973000000001000b76f" aria-describedby="tooltip-rednote">
-            <img class="pill-logo" src="images/logos/xiaohongshu.svg" alt="" aria-hidden="true"> <span data-lang="en">RedNote</span><span data-lang="zh">小红书</span>
+            <img class="pill-logo" src="images/logos/xiaohongshu.svg" alt="" aria-hidden="true"> <span data-i18n="about.rednote">RedNote</span>
             <span class="profile-tooltip" id="tooltip-rednote" role="tooltip">
               <strong>@芷宁</strong>
             </span>
           </a>
           <a class="pill-link brand-bilibili" href="https://space.bilibili.com/8315842" aria-describedby="tooltip-bilibili">
-            <i class="fab fa-bilibili" aria-hidden="true"></i> <span data-lang="en">Bilibili</span><span data-lang="zh">哔哩哔哩</span>
+            <i class="fab fa-bilibili" aria-hidden="true"></i> <span data-i18n="about.bilibili">Bilibili</span>
             <span class="profile-tooltip" id="tooltip-bilibili" role="tooltip">
               <strong>@小月立日</strong>
             </span>
@@ -142,133 +158,133 @@
             </div>
           </div>
         </div>
-        <button class="profile-scroll-arrow arrow-next" type="button" aria-label="Scroll badges right" data-zh-aria-label="向右滚动" hidden>
+        <button class="profile-scroll-arrow arrow-next" type="button" aria-label="Scroll badges right" data-i18n-aria-label="aria.scroll-badges-right" hidden>
           <i class="fas fa-chevron-right" aria-hidden="true"></i>
         </button>
         </div>
-      <p class="collaboration-note"><span data-lang="en">Beyond these areas, I work(ed) on reliable LLM/VLM reasoning, data-centric AI, and automated data mining. I was fortunate to be advised by <a href="http://tonghanghang.org/">Prof. Hanghang Tong</a> (Ph.D. at <a href="https://illinois.edu/"><img class="inline-logo" src="images/logos/uiuc-block-i.svg" alt="" aria-hidden="true">UIUC</a>) and <a href="http://yichang-cs.com/">Prof. Yi Chang</a> (M.Eng. at <a href="https://en.jlu.edu.cn/"><img class="inline-logo inline-logo-seal" src="images/logos/jlu.png" alt="" aria-hidden="true">JLU</a>). I also work closely with researchers from industry research labs including <a href="https://www.amazon.science/"><img class="inline-logo" src="images/logos/amazon-icon.svg" alt="" aria-hidden="true">Amazon Science</a>, <a href="https://www.microsoft.com/en-us/research/"><img class="inline-logo" src="images/logos/microsoft-icon.svg" alt="" aria-hidden="true">Microsoft Research</a>, <a href="https://deepmind.google/"><img class="inline-logo" src="images/logos/google-deepmind-icon.svg" alt="" aria-hidden="true">Google DeepMind</a>, <a href="https://research.facebook.com/"><img class="inline-logo" src="images/logos/meta-icon.svg" alt="" aria-hidden="true">Meta</a>, and <a href="https://research.ibm.com/"><img class="inline-logo inline-logo-wordmark" src="images/logos/ibm-icon.svg" alt="" aria-hidden="true">IBM Research</a>. Other than research, I also enjoy building open-source software <a class="profile-badge badge-github inline-badge" href="https://github.com/ZhiningLiu1998?tab=repositories" title="Total stars across repositories I own or collaborate on"><img src="https://img.shields.io/github/stars/ZhiningLiu1998?affiliations=OWNER%2CCOLLABORATOR&amp;style=flat-square&amp;label=&amp;labelColor=e2e4e8&amp;color=f4f7fa&amp;logo=github&amp;logoColor=181717&amp;cacheSeconds=3600" alt="GitHub star count"> stars</a>. <span class="collaboration-emphasis">I’m always happy to chat and discuss potential collaborations. Reach me via: <span class="collaboration-contact">WeChat (ZhiningLiuCS) or zhining.liu AT outlook.com.</span></span></span><span data-lang="zh">除此之外，我也从事（过）可靠的 LLM/VLM 推理、以数据为中心的 AI 和自动化数据挖掘方面的研究。我有幸在 <a href="https://illinois.edu/"><img class="inline-logo" src="images/logos/uiuc-block-i.svg" alt="" aria-hidden="true">UIUC</a> 读博期间师从 <a href="http://tonghanghang.org/">Hanghang Tong 教授</a>，在 <a href="https://en.jlu.edu.cn/"><img class="inline-logo inline-logo-seal" src="images/logos/jlu.png" alt="" aria-hidden="true">JLU</a> 读硕期间师从 <a href="http://yichang-cs.com/">Yi Chang 教授</a>。我还与多家工业界研究机构的研究者密切合作，包括 <a href="https://www.amazon.science/"><img class="inline-logo" src="images/logos/amazon-icon.svg" alt="" aria-hidden="true">Amazon Science</a>、<a href="https://www.microsoft.com/en-us/research/"><img class="inline-logo" src="images/logos/microsoft-icon.svg" alt="" aria-hidden="true">Microsoft Research</a>、<a href="https://deepmind.google/"><img class="inline-logo" src="images/logos/google-deepmind-icon.svg" alt="" aria-hidden="true">Google DeepMind</a>、<a href="https://research.facebook.com/"><img class="inline-logo" src="images/logos/meta-icon.svg" alt="" aria-hidden="true">Meta</a> 和 <a href="https://research.ibm.com/"><img class="inline-logo inline-logo-wordmark" src="images/logos/ibm-icon.svg" alt="" aria-hidden="true">IBM Research</a>。科研之外，我也喜欢开发开源软件 <a class="profile-badge badge-github inline-badge" href="https://github.com/ZhiningLiu1998?tab=repositories" title="我拥有或参与协作的仓库的星标总数"><img src="https://img.shields.io/github/stars/ZhiningLiu1998?affiliations=OWNER%2CCOLLABORATOR&amp;style=flat-square&amp;label=&amp;labelColor=e2e4e8&amp;color=f4f7fa&amp;logo=github&amp;logoColor=181717&amp;cacheSeconds=3600" alt="GitHub 星标数"> 星标</a>。<span class="collaboration-emphasis">随时欢迎交流、探讨合作，联系方式：<span class="collaboration-contact">微信（ZhiningLiuCS）或 zhining.liu AT outlook.com。</span></span></span></p>
+      <p class="collaboration-note"><span data-i18n="about.beyond-these-areas-i-work-ed">Beyond these areas, I work(ed) on reliable LLM/VLM reasoning, data-centric AI, and automated data mining. I was fortunate to be advised by <a href="http://tonghanghang.org/">Prof. Hanghang Tong</a> (Ph.D. at <a href="https://illinois.edu/"><img class="inline-logo" src="images/logos/uiuc-block-i.svg" alt="" aria-hidden="true">UIUC</a>) and <a href="http://yichang-cs.com/">Prof. Yi Chang</a> (M.Eng. at <a href="https://en.jlu.edu.cn/"><img class="inline-logo inline-logo-seal" src="images/logos/jlu.png" alt="" aria-hidden="true">JLU</a>). I also work closely with researchers from industry research labs including <a href="https://www.amazon.science/"><img class="inline-logo" src="images/logos/amazon-icon.svg" alt="" aria-hidden="true">Amazon Science</a>, <a href="https://www.microsoft.com/en-us/research/"><img class="inline-logo" src="images/logos/microsoft-icon.svg" alt="" aria-hidden="true">Microsoft Research</a>, <a href="https://deepmind.google/"><img class="inline-logo" src="images/logos/google-deepmind-icon.svg" alt="" aria-hidden="true">Google DeepMind</a>, <a href="https://research.facebook.com/"><img class="inline-logo" src="images/logos/meta-icon.svg" alt="" aria-hidden="true">Meta</a>, and <a href="https://research.ibm.com/"><img class="inline-logo inline-logo-wordmark" src="images/logos/ibm-icon.svg" alt="" aria-hidden="true">IBM Research</a>. Other than research, I also enjoy building open-source software <a class="profile-badge badge-github inline-badge" href="https://github.com/ZhiningLiu1998?tab=repositories" title="Total stars across repositories I own or collaborate on" data-i18n-title="title.total-stars-across-repositories-i-own"><img src="https://img.shields.io/github/stars/ZhiningLiu1998?affiliations=OWNER%2CCOLLABORATOR&amp;style=flat-square&amp;label=&amp;labelColor=e2e4e8&amp;color=f4f7fa&amp;logo=github&amp;logoColor=181717&amp;cacheSeconds=3600" alt="GitHub star count" data-i18n-alt="alt.github-star-count"> stars</a>. <span class="collaboration-emphasis">I’m always happy to chat and discuss potential collaborations. Reach me via: <span class="collaboration-contact">WeChat (ZhiningLiuCS) or zhining.liu AT outlook.com.</span></span></span></p>
     </section>
 
-    <div class="interest-grid" aria-label="Research interests" data-zh-aria-label="研究方向">
+    <div class="interest-grid" aria-label="Research interests" data-i18n-aria-label="aria.research-interests">
       <div class="interest-card">
         <div class="interest-window-bar">
-          <strong class="interest-title"><span class="interest-title-icon" aria-hidden="true">🤖</span><span data-lang="en">Agentic &amp; Self-Improving AI</span><span data-lang="zh">智能体与自我改进 AI</span></strong>
+          <strong class="interest-title"><span class="interest-title-icon" aria-hidden="true">🤖</span><span data-i18n="research.agentic-self-improving-ai">Agentic &amp; Self-Improving AI</span></strong>
         </div>
         <div class="interest-window-content">
           <ul class="interest-topics">
-            <li><span class="interest-topic-label"><span data-lang="en">Agent Harness</span><span data-lang="zh">智能体框架</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="code-harness" data-topic-id="agent-harness">arXiv'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="recontext" data-topic-id="agent-harness">EMNLP'26 Findings</button>)</span></li>
-            <li><span class="interest-topic-label"><span data-lang="en">Agentic Reasoning &amp; Planning</span><span data-lang="zh">智能体推理与规划</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="pro-memory" data-topic-id="agentic-reasoning">arXiv'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="agentic-reasoning" data-topic-id="agentic-reasoning">TMLR'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="selfelicit" data-topic-id="agentic-reasoning">ACL'25</button>)</span></li>
-            <li><span class="interest-topic-label"><span data-lang="en">Self-Improving Agents</span><span data-lang="zh">自我改进智能体</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="splice" data-topic-id="self-improving-agents">arXiv'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="agentic-reasoning" data-topic-id="self-improving-agents">TMLR'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="mem-gallery" data-topic-id="self-improving-agents">ACL'26</button>)</span></li>
+            <li><span class="interest-topic-label"><span data-i18n="research.agent-harness">Agent Harness</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="code-harness" data-topic-id="agent-harness">arXiv'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="recontext" data-topic-id="agent-harness">EMNLP'26 Findings</button>)</span></li>
+            <li><span class="interest-topic-label"><span data-i18n="research.agentic-reasoning-planning">Agentic Reasoning &amp; Planning</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="pro-memory" data-topic-id="agentic-reasoning">arXiv'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="agentic-reasoning" data-topic-id="agentic-reasoning">TMLR'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="selfelicit" data-topic-id="agentic-reasoning">ACL'25</button>)</span></li>
+            <li><span class="interest-topic-label"><span data-i18n="research.self-improving-agents">Self-Improving Agents</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="splice" data-topic-id="self-improving-agents">arXiv'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="agentic-reasoning" data-topic-id="self-improving-agents">TMLR'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="mem-gallery" data-topic-id="self-improving-agents">ACL'26</button>)</span></li>
           </ul>
         </div>
       </div>
       <div class="interest-card">
         <div class="interest-window-bar">
-          <strong class="interest-title"><span class="interest-title-icon" aria-hidden="true">🛡️</span><span data-lang="en">Reliable LLM &amp; VLM Reasoning</span><span data-lang="zh">可靠的 LLM 与 VLM 推理</span></strong>
+          <strong class="interest-title"><span class="interest-title-icon" aria-hidden="true">🛡️</span><span data-i18n="research.reliable-llm-vlm-reasoning">Reliable LLM &amp; VLM Reasoning</span></strong>
         </div>
         <div class="interest-window-content">
           <ul class="interest-topics">
-            <li><span class="interest-topic-label"><span data-lang="en">Long-Context Reasoning</span><span data-lang="zh">长上下文推理</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="recontext" data-topic-id="context-grounding">EMNLP'26 Findings</button>, <button class="research-paper-trigger" type="button" data-paper-id="selfelicit" data-topic-id="context-grounding">ACL'25</button>)</span></li>
-            <li><span class="interest-topic-label"><span data-lang="en">Multimodal Grounding</span><span data-lang="zh">多模态 Grounding</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="seeing-not-believing" data-topic-id="reasoning-reliability">ICLR'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="mem-gallery" data-topic-id="reasoning-reliability">ACL'26</button>)</span></li>
-            <li><span class="interest-topic-label"><span data-lang="en">Safety &amp; Alignment</span><span data-lang="zh">安全与对齐</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="moralise" data-topic-id="fairness-alignment">ICML'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="moral-backbone" data-topic-id="fairness-alignment">ACL'26 Findings</button>, <button class="research-paper-trigger" type="button" data-paper-id="reward-diversity" data-topic-id="fairness-alignment">EMNLP'25 Findings</button>)</span></li>
+            <li><span class="interest-topic-label"><span data-i18n="research.long-context-reasoning">Long-Context Reasoning</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="recontext" data-topic-id="context-grounding">EMNLP'26 Findings</button>, <button class="research-paper-trigger" type="button" data-paper-id="selfelicit" data-topic-id="context-grounding">ACL'25</button>)</span></li>
+            <li><span class="interest-topic-label"><span data-i18n="research.multimodal-grounding">Multimodal Grounding</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="seeing-not-believing" data-topic-id="reasoning-reliability">ICLR'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="mem-gallery" data-topic-id="reasoning-reliability">ACL'26</button>)</span></li>
+            <li><span class="interest-topic-label"><span data-i18n="research.safety-alignment">Safety &amp; Alignment</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="moralise" data-topic-id="fairness-alignment">ICML'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="moral-backbone" data-topic-id="fairness-alignment">ACL'26 Findings</button>, <button class="research-paper-trigger" type="button" data-paper-id="reward-diversity" data-topic-id="fairness-alignment">EMNLP'25 Findings</button>)</span></li>
           </ul>
         </div>
       </div>
       <div class="interest-card">
         <div class="interest-window-bar">
-          <strong class="interest-title"><span class="interest-title-icon" aria-hidden="true">🗂️</span><span data-lang="en">Data-Centric AI</span><span data-lang="zh">以数据为中心的 AI</span></strong>
+          <strong class="interest-title"><span class="interest-title-icon" aria-hidden="true">🗂️</span><span data-i18n="research.data-centric-ai">Data-Centric AI</span></strong>
         </div>
         <div class="interest-window-content">
           <ul class="interest-topics">
-            <li><span class="interest-topic-label"><span data-lang="en">Data Optimization</span><span data-lang="zh">数据优化</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="mem-gallery" data-topic-id="data-optimization">ACL'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="mesa" data-topic-id="data-optimization">NeurIPS'20</button>, <button class="research-paper-trigger" type="button" data-paper-id="self-paced-ensemble" data-topic-id="data-optimization">ICDE'20</button>)</span></li>
-            <li><span class="interest-topic-label"><span data-lang="en">Data Interpretability</span><span data-lang="zh">数据可解释性</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="seeing-not-believing" data-topic-id="data-interpretability">ICLR'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="climb" data-topic-id="data-interpretability">NeurIPS'25</button>, <button class="research-paper-trigger" type="button" data-paper-id="aim" data-topic-id="data-interpretability">KDD'24</button>)</span></li>
-            <li><span class="interest-topic-label"><span data-lang="en">Long-Tail Learning</span><span data-lang="zh">长尾学习</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="reward-diversity" data-topic-id="rare-case-generalization">EMNLP'25 Findings</button>, <button class="research-paper-trigger" type="button" data-paper-id="bat" data-topic-id="rare-case-generalization">ICML'24</button>, <button class="research-paper-trigger" type="button" data-paper-id="mesa" data-topic-id="rare-case-generalization">NeurIPS'20</button>)</span></li>
+            <li><span class="interest-topic-label"><span data-i18n="research.data-optimization">Data Optimization</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="mem-gallery" data-topic-id="data-optimization">ACL'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="mesa" data-topic-id="data-optimization">NeurIPS'20</button>, <button class="research-paper-trigger" type="button" data-paper-id="self-paced-ensemble" data-topic-id="data-optimization">ICDE'20</button>)</span></li>
+            <li><span class="interest-topic-label"><span data-i18n="research.data-interpretability">Data Interpretability</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="seeing-not-believing" data-topic-id="data-interpretability">ICLR'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="climb" data-topic-id="data-interpretability">NeurIPS'25</button>, <button class="research-paper-trigger" type="button" data-paper-id="aim" data-topic-id="data-interpretability">KDD'24</button>)</span></li>
+            <li><span class="interest-topic-label"><span data-i18n="research.long-tail-learning">Long-Tail Learning</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="reward-diversity" data-topic-id="rare-case-generalization">EMNLP'25 Findings</button>, <button class="research-paper-trigger" type="button" data-paper-id="bat" data-topic-id="rare-case-generalization">ICML'24</button>, <button class="research-paper-trigger" type="button" data-paper-id="mesa" data-topic-id="rare-case-generalization">NeurIPS'20</button>)</span></li>
           </ul>
         </div>
       </div>
       <div class="interest-card">
         <div class="interest-window-bar">
-          <strong class="interest-title"><span class="interest-title-icon" aria-hidden="true">📈</span><span data-lang="en">Automated Data Mining</span><span data-lang="zh">自动化数据挖掘</span></strong>
+          <strong class="interest-title"><span class="interest-title-icon" aria-hidden="true">📈</span><span data-i18n="research.automated-data-mining">Automated Data Mining</span></strong>
         </div>
         <div class="interest-window-content">
           <ul class="interest-topics">
-            <li><span class="interest-topic-label"><span data-lang="en">Model Fusion</span><span data-lang="zh">模型融合</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="adafuse" data-topic-id="model-fusion">ACL'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="remix" data-topic-id="model-fusion">COLM'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="timefuse" data-topic-id="model-fusion">ICML'25</button>)</span></li>
-            <li><span class="interest-topic-label"><span data-lang="en">Time Series</span><span data-lang="zh">时间序列</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="language-flow" data-topic-id="time-series-analysis">ICLR'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="timefuse" data-topic-id="time-series-analysis">ICML'25</button>, <button class="research-paper-trigger" type="button" data-paper-id="backtime" data-topic-id="time-series-analysis">NeurIPS'24</button>)</span></li>
-            <li><span class="interest-topic-label"><span data-lang="en">Graph Learning</span><span data-lang="zh">图学习</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="planetalign" data-topic-id="graph-learning">ICLR'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="matcha" data-topic-id="graph-learning">ICLR'25</button>)</span></li>
+            <li><span class="interest-topic-label"><span data-i18n="research.model-fusion">Model Fusion</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="adafuse" data-topic-id="model-fusion">ACL'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="remix" data-topic-id="model-fusion">COLM'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="timefuse" data-topic-id="model-fusion">ICML'25</button>)</span></li>
+            <li><span class="interest-topic-label"><span data-i18n="research.time-series">Time Series</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="language-flow" data-topic-id="time-series-analysis">ICLR'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="timefuse" data-topic-id="time-series-analysis">ICML'25</button>, <button class="research-paper-trigger" type="button" data-paper-id="backtime" data-topic-id="time-series-analysis">NeurIPS'24</button>)</span></li>
+            <li><span class="interest-topic-label"><span data-i18n="research.graph-learning">Graph Learning</span></span> <span class="topic-papers">(<button class="research-paper-trigger" type="button" data-paper-id="planetalign" data-topic-id="graph-learning">ICLR'26</button>, <button class="research-paper-trigger" type="button" data-paper-id="matcha" data-topic-id="graph-learning">ICLR'25</button>)</span></li>
           </ul>
         </div>
       </div>
     </div>
     
     <section id="news">
-      <h2 class="section-title"><span data-lang="en">News</span><span data-lang="zh">新闻</span></h2>
-      <div class="news-container" tabindex="0" role="region" aria-label="News" data-zh-aria-label="新闻">
-        <div class="news-item"><div class="news-date">Nov 2026</div><div class="news-text">⏰ <span data-lang="en"><strong>Preprint:</strong> Pro-Memory helps proactive agents act on future intentions at the right time. [<a href="https://arxiv.org/pdf/2611.05731">PDF</a>]</span><span data-lang="zh"><strong>预印本：</strong>Pro-Memory 让主动式智能体在合适的时机执行未来的意图。[<a href="https://arxiv.org/pdf/2611.05731">PDF</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Oct 2026</div><div class="news-text">🧬 <span data-lang="en"><strong>Preprint:</strong> SPLICE co-evolves an agent's knowledge and model from experience. [<a href="https://arxiv.org/pdf/2610.30790">PDF</a>]</span><span data-lang="zh"><strong>预印本：</strong>SPLICE 让智能体的知识与模型从经验中协同演化。[<a href="https://arxiv.org/pdf/2610.30790">PDF</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Sep 2026</div><div class="news-text">🎉 <span data-lang="en"><strong>TMLR:</strong> Our survey of agentic reasoning, recursive self-improvement, and collective agents accepted to TMLR. [<a href="https://arxiv.org/pdf/2601.12538">PDF</a>/<a href="https://github.com/weitianxin/Awesome-Agentic-Reasoning">Repo</a>]</span><span data-lang="zh"><strong>TMLR：</strong>我们关于智能体推理、递归式自我改进与群体智能体的综述被 TMLR 接收。[<a href="https://arxiv.org/pdf/2601.12538">PDF</a>/<a href="https://github.com/weitianxin/Awesome-Agentic-Reasoning">仓库</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Aug 2026</div><div class="news-text">🎓 <span data-lang="en"><strong>Ph.D. unlocked!</strong> Successfully defended on August 21st : )</span><span data-lang="zh"><strong>博士成就解锁！</strong>8 月 21 日顺利通过答辩 : )</span></div></div>
-        <div class="news-item"><div class="news-date">Aug 2026</div><div class="news-text">🎉 <span data-lang="en"><strong>EMNLP'26 Findings:</strong> ReContext accepted to Findings of EMNLP 2026. [<a href="https://aclanthology.org/2026.findings-emnlp.1255.pdf">PDF</a>/<a href="https://github.com/Yanjun-Zhao/ReContext">Code</a>]</span><span data-lang="zh"><strong>EMNLP'26 Findings：</strong>ReContext 被 EMNLP 2026 Findings 接收。[<a href="https://aclanthology.org/2026.findings-emnlp.1255.pdf">PDF</a>/<a href="https://github.com/Yanjun-Zhao/ReContext">代码</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Jul 2026</div><div class="news-text">🎉 <span data-lang="en"><strong>COLM'26:</strong> <a href="https://openreview.net/forum?id=Y089dOJOwf">ReMix</a> and <a href="https://openreview.net/forum?id=PCopXh8epf">Inference Scaling of LLM Ensembling</a> accepted to COLM 2026.</span><span data-lang="zh"><strong>COLM'26：</strong><a href="https://openreview.net/forum?id=Y089dOJOwf">ReMix</a> 和 <a href="https://openreview.net/forum?id=PCopXh8epf">Inference Scaling of LLM Ensembling</a> 被 COLM 2026 接收。</span></div></div>
-        <div class="news-item"><div class="news-date">May 2026</div><div class="news-text">🏆 <span data-lang="en"><strong>Award:</strong> <a href="https://siebelschool.illinois.edu/about/awards/graduate-fellowships-awards/cw-gear-outstanding-graduate-student">2026 C.W. Gear Outstanding Graduate Student</a> (1 in UIUC CS Dept.).</span><span data-lang="zh"><strong>获奖：</strong><a href="https://siebelschool.illinois.edu/about/awards/graduate-fellowships-awards/cw-gear-outstanding-graduate-student">2026 C.W. Gear 杰出研究生奖</a>（UIUC 计算机系仅 1 人）。</span></div></div>
-        <div class="news-item"><div class="news-date">May 2026</div><div class="news-text">🔥 <span data-lang="en"><strong>HF Daily #1 Paper:</strong> Code as Agent Harness! [<a href="https://huggingface.co/papers/2605.18747">HF</a>/<a href="https://github.com/YennNing/Awesome-Code-as-Agent-Harness-Papers">GitHub</a>]</span><span data-lang="zh"><strong>HF 每日论文榜第一：</strong>Code as Agent Harness！[<a href="https://huggingface.co/papers/2605.18747">HF</a>/<a href="https://github.com/YennNing/Awesome-Code-as-Agent-Harness-Papers">GitHub</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">May 2026</div><div class="news-text">🎉 <span data-lang="en"><strong>ICML'26:</strong> <a href="https://icml.cc/virtual/2026/poster/62199">MORALISE</a> accepted to ICML 2026.</span><span data-lang="zh"><strong>ICML'26：</strong><a href="https://icml.cc/virtual/2026/poster/62199">MORALISE</a> 被 ICML 2026 接收。</span></div></div>
-        <div class="news-item"><div class="news-date">Apr 2026</div><div class="news-text">🎉 <span data-lang="en"><strong>ACL'26:</strong> 3 papers (2 Main, 1 Findings) accepted to ACL 2026.</span><span data-lang="zh"><strong>ACL'26：</strong>3 篇论文（2 篇主会、1 篇 Findings）被 ACL 2026 接收。</span></div></div>
-        <div class="news-item"><div class="news-date">Jan 2026</div><div class="news-text">🔥 <span data-lang="en"><strong>HF Week #1 Paper:</strong> All you need to know about Agentic Reasoning! [<a href="https://huggingface.co/papers/2601.12538">HF</a>/<a href="https://github.com/weitianxin/Awesome-Agentic-Reasoning">GitHub</a>]</span><span data-lang="zh"><strong>HF 每周论文榜第一：</strong>关于智能体推理，你需要知道的一切！[<a href="https://huggingface.co/papers/2601.12538">HF</a>/<a href="https://github.com/weitianxin/Awesome-Agentic-Reasoning">GitHub</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Jan 2026</div><div class="news-text">🇧🇷 <span data-lang="en"><strong>ICLR'26:</strong> 4 papers accepted to ICLR 2026. See you in Brazil!</span><span data-lang="zh"><strong>ICLR'26：</strong>4 篇论文被 ICLR 2026 接收，巴西见！</span></div></div>
-        <div class="news-item"><div class="news-date">Jan 2026</div><div class="news-text">🌟 <span data-lang="en"><strong>WWW'26 Oral:</strong> One paper accepted to WWW 2026 as an oral presentation. [<a href="https://arxiv.org/pdf/2604.20858">PDF</a>/<a href="https://github.com/xiaolin-cs/MoS">Code</a>]</span><span data-lang="zh"><strong>WWW'26 Oral：</strong>1 篇论文被 WWW 2026 接收为口头报告。[<a href="https://arxiv.org/pdf/2604.20858">PDF</a>/<a href="https://github.com/xiaolin-cs/MoS">代码</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Oct 2025</div><div class="news-text">👀 <span data-lang="en"><strong>VLM Perception:</strong> VLMs can see the image, but still may not use it. [<a href="https://arxiv.org/pdf/2510.17771">PDF</a>]</span><span data-lang="zh"><strong>VLM 感知：</strong>VLM 能看到图像，却未必会用上它。[<a href="https://arxiv.org/pdf/2510.17771">PDF</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Sep 2025</div><div class="news-text">📊 <span data-lang="en"><strong>NeurIPS'25:</strong> One paper on benchmarking class-imbalanced tabular learning accepted to NeurIPS 2025. [<a href="https://github.com/ZhiningLiu1998/imbalanced-ensemble">Code</a>/<a href="https://arxiv.org/pdf/2505.17451">PDF</a>]</span><span data-lang="zh"><strong>NeurIPS'25：</strong>1 篇关于类别不平衡表格学习基准评测的论文被 NeurIPS 2025 接收。[<a href="https://github.com/ZhiningLiu1998/imbalanced-ensemble">代码</a>/<a href="https://arxiv.org/pdf/2505.17451">PDF</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Aug 2025</div><div class="news-text">🎉 <span data-lang="en"><strong>EMNLP'25:</strong> One Findings paper accepted to EMNLP 2025. [<a href="https://aclanthology.org/2025.findings-emnlp.183.pdf">PDF</a>/<a href="https://github.com/Violet24K/FaRM">Code</a>]</span><span data-lang="zh"><strong>EMNLP'25：</strong>1 篇 Findings 论文被 EMNLP 2025 接收。[<a href="https://aclanthology.org/2025.findings-emnlp.183.pdf">PDF</a>/<a href="https://github.com/Violet24K/FaRM">代码</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Aug 2025</div><div class="news-text">🎉 <span data-lang="en"><strong>CIKM'25:</strong> One paper accepted to CIKM 2025. [<a href="https://arxiv.org/pdf/2504.07394">PDF</a>/<a href="https://github.com/iDEA-iSAIL-Lab-UIUC/ClimateBench-M">Code</a>]</span><span data-lang="zh"><strong>CIKM'25：</strong>1 篇论文被 CIKM 2025 接收。[<a href="https://arxiv.org/pdf/2504.07394">PDF</a>/<a href="https://github.com/iDEA-iSAIL-Lab-UIUC/ClimateBench-M">代码</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Jul 2025</div><div class="news-text">🎉 <span data-lang="en"><strong>RecSys'25 Spotlight Oral:</strong> LLM-RecG accepted to RecSys 2025 as a spotlight oral presentation. [<a href="https://arxiv.org/pdf/2501.19232">PDF</a>/<a href="https://github.com/yunzhel2/LLM-RecG">Code</a>]</span><span data-lang="zh"><strong>RecSys'25 Spotlight Oral：</strong>LLM-RecG 被 RecSys 2025 接收为 Spotlight 口头报告。[<a href="https://arxiv.org/pdf/2501.19232">PDF</a>/<a href="https://github.com/yunzhel2/LLM-RecG">代码</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">May 2025</div><div class="news-text">🏆 <span data-lang="en"><strong>Award:</strong> Honored to receive the <a href="https://siebelschool.illinois.edu/about/awards/graduate-fellowships-awards/cl-and-jane-w-s-liu-award">2025 C.L. and Jane Liu Award</a>! (2 in UIUC CS Dept.) <a href="https://siebelschool.illinois.edu/about/awards/celebration-of-excellence/2026">(school website)</a></span><span data-lang="zh"><strong>获奖：</strong>很荣幸获得 <a href="https://siebelschool.illinois.edu/about/awards/graduate-fellowships-awards/cl-and-jane-w-s-liu-award">2025 C.L. and Jane Liu 奖</a>！（UIUC 计算机系共 2 人）<a href="https://siebelschool.illinois.edu/about/awards/celebration-of-excellence/2026">（学院网站）</a></span></div></div>
-        <div class="news-item"><div class="news-date">May 2025</div><div class="news-text">🔎 <span data-lang="en"><strong>ACL'25:</strong> How to prevent LLMs from overlooking the evidence in your RAG? [<a href="https://github.com/ZhiningLiu1998/SelfElicit">Code</a>/<a href="https://arxiv.org/pdf/2502.08767">PDF</a>]</span><span data-lang="zh"><strong>ACL'25：</strong>如何避免 LLM 忽视 RAG 中检索到的证据？[<a href="https://github.com/ZhiningLiu1998/SelfElicit">代码</a>/<a href="https://arxiv.org/pdf/2502.08767">PDF</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">May 2025</div><div class="news-text">📈 <span data-lang="en"><strong>ICML'25:</strong> Sample-level adaptive model fusion for time series forecasting. [<a href="https://github.com/ZhiningLiu1998/TimeFuse">Code</a>/<a href="https://arxiv.org/pdf/2505.18442">PDF</a>]</span><span data-lang="zh"><strong>ICML'25：</strong>面向时间序列预测的样本级自适应模型融合。[<a href="https://github.com/ZhiningLiu1998/TimeFuse">代码</a>/<a href="https://arxiv.org/pdf/2505.18442">PDF</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">May 2025</div><div class="news-text">💼 <span data-lang="en"><strong>Intern@Amazon:</strong> Back to the Bay Area again.</span><span data-lang="zh"><strong>Amazon 实习：</strong>再次回到湾区。</span></div></div>
-        <div class="news-item"><div class="news-date">Jan 2025</div><div class="news-text">🎉 <span data-lang="en"><strong>ICLR'25:</strong> One paper on test-time adaptation for graph structural shift accepted. [<a href="https://openreview.net/pdf?id=EpgoFFUM2q">PDF</a>]</span><span data-lang="zh"><strong>ICLR'25：</strong>1 篇关于图结构偏移下测试时自适应的论文被接收。[<a href="https://openreview.net/pdf?id=EpgoFFUM2q">PDF</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Sep 2024</div><div class="news-text">🌟 <span data-lang="en"><strong>NeurIPS'24 Spotlight:</strong> One paper on time-series backdoor attacks accepted. [<a href="https://github.com/xiaolin-cs/BackTime">Code</a>/<a href="https://arxiv.org/pdf/2410.02195">PDF</a>]</span><span data-lang="zh"><strong>NeurIPS'24 Spotlight：</strong>1 篇关于时间序列后门攻击的论文被接收。[<a href="https://github.com/xiaolin-cs/BackTime">代码</a>/<a href="https://arxiv.org/pdf/2410.02195">PDF</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">May 2024</div><div class="news-text">⚖️ <span data-lang="en"><strong>KDD'24:</strong> AIM: Attributing, Interpreting, Mitigating Data-encoded Unfairness. [<a href="https://github.com/ZhiningLiu1998/AIM">Code</a>/<a href="https://arxiv.org/pdf/2406.08819">PDF</a>]</span><span data-lang="zh"><strong>KDD'24：</strong>AIM：对数据中蕴含的不公平性进行归因、解释与缓解。[<a href="https://github.com/ZhiningLiu1998/AIM">代码</a>/<a href="https://arxiv.org/pdf/2406.08819">PDF</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">May 2024</div><div class="news-text">💼 <span data-lang="en"><strong>Intern@Amazon:</strong> Starting my Applied Scientist Internship in the Bay Area.</span><span data-lang="zh"><strong>Amazon 实习：</strong>在湾区开始应用科学家实习。</span></div></div>
-        <div class="news-item"><div class="news-date">Apr 2024</div><div class="news-text">🧩 <span data-lang="en"><strong>ICML'24:</strong> Class-imbalanced graph learning without class rebalancing? [<a href="https://github.com/ZhiningLiu1998/BAT">Code</a>/<a href="https://arxiv.org/pdf/2308.14181">PDF</a>]</span><span data-lang="zh"><strong>ICML'24：</strong>不做类别重平衡，也能解决类别不平衡的图学习？[<a href="https://github.com/ZhiningLiu1998/BAT">代码</a>/<a href="https://arxiv.org/pdf/2308.14181">PDF</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Mar 2024</div><div class="news-text">⚖️ <span data-lang="en"><strong>FAccT'24:</strong> Group Fairness via Group Consensus, with Eunice Chan. [<a href="https://dl.acm.org/doi/pdf/10.1145/3630106.3659006">PDF</a>]</span><span data-lang="zh"><strong>FAccT'24：</strong>通过群体共识实现群体公平，与 Eunice Chan 合作。[<a href="https://dl.acm.org/doi/pdf/10.1145/3630106.3659006">PDF</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">May 2023</div><div class="news-text">🏥 <span data-lang="en"><strong>KDD'23:</strong> Web-based Long-term Spine Treatment Outcome Forecasting, with Hangting Ye. [<a href="https://dl.acm.org/doi/pdf/10.1145/3580305.3599545">PDF</a>]</span><span data-lang="zh"><strong>KDD'23：</strong>基于网络数据的脊柱治疗长期疗效预测，与 Hangting Ye 合作。[<a href="https://dl.acm.org/doi/pdf/10.1145/3580305.3599545">PDF</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">May 2023</div><div class="news-text">💼 <span data-lang="en"><strong>Intern@Amazon:</strong> Starting my Applied Scientist Internship in Seattle.</span><span data-lang="zh"><strong>Amazon 实习：</strong>在西雅图开始应用科学家实习。</span></div></div>
-        <div class="news-item"><div class="news-date">Feb 2023</div><div class="news-text">📦 <span data-lang="en"><strong>Open-source:</strong> Major release of <a href="https://github.com/ZhiningLiu1998/imbalanced-ensemble">IMBENS</a>, an imbalanced learning toolbox. [<a href="https://github.com/ZhiningLiu1998/imbalanced-ensemble">GitHub</a>/<a href="https://imbalanced-ensemble.readthedocs.io">Docs</a>/<a href="https://pypi.org/project/imbalanced-ensemble/">PyPI</a>]</span><span data-lang="zh"><strong>开源：</strong>不平衡学习工具箱 <a href="https://github.com/ZhiningLiu1998/imbalanced-ensemble">IMBENS</a> 发布重大更新。[<a href="https://github.com/ZhiningLiu1998/imbalanced-ensemble">GitHub</a>/<a href="https://imbalanced-ensemble.readthedocs.io">文档</a>/<a href="https://pypi.org/project/imbalanced-ensemble/">PyPI</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Feb 2023</div><div class="news-text">🔬 <span data-lang="en"><strong>ICDE'23:</strong> UADB: Unsupervised Anomaly Detection Booster, with Hangting Ye. [<a href="https://github.com/HangtingYe/UADB">Code</a>/<a href="https://arxiv.org/pdf/2306.01997">PDF</a>]</span><span data-lang="zh"><strong>ICDE'23：</strong>UADB：无监督异常检测增强器，与 Hangting Ye 合作。[<a href="https://github.com/HangtingYe/UADB">代码</a>/<a href="https://arxiv.org/pdf/2306.01997">PDF</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Mar 2022</div><div class="news-text">🎓 <span data-lang="en"><strong>Starting Ph.D.@UIUC:</strong> I will join Prof. <a href="http://tonghanghang.org/">Hanghang Tong</a>'s group at UIUC in Fall 2022.</span><span data-lang="zh"><strong>开始在 UIUC 读博：</strong>2022 年秋季我将加入 UIUC <a href="http://tonghanghang.org/">Hanghang Tong</a> 教授的课题组。</span></div></div>
-        <div class="news-item"><div class="news-date">Jan 2022</div><div class="news-text">📦 <span data-lang="en"><strong>Open-source:</strong> <a href="https://github.com/ZhiningLiu1998/awesome-awesome-machine-learning">Awesome2ML</a>, a curated list across machine learning topics. [<a href="https://github.com/ZhiningLiu1998/awesome-awesome-machine-learning">ENG</a>/<a href="https://github.com/ZhiningLiu1998/awesome-awesome-machine-learning/blob/main/README_CN.md">中文</a>]</span><span data-lang="zh"><strong>开源：</strong><a href="https://github.com/ZhiningLiu1998/awesome-awesome-machine-learning">Awesome2ML</a>，涵盖机器学习各方向的精选资源列表。[<a href="https://github.com/ZhiningLiu1998/awesome-awesome-machine-learning">ENG</a>/<a href="https://github.com/ZhiningLiu1998/awesome-awesome-machine-learning/blob/main/README_CN.md">中文</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Nov 2021</div><div class="news-text">📝 <span data-lang="en"><strong>Preprint:</strong> IMBENS: Ensemble Class-imbalanced Learning in Python. [<a href="https://github.com/ZhiningLiu1998/imbalanced-ensemble">Code</a>/<a href="https://arxiv.org/abs/2111.12776">PDF</a>]</span><span data-lang="zh"><strong>预印本：</strong>IMBENS：Python 集成类别不平衡学习库。[<a href="https://github.com/ZhiningLiu1998/imbalanced-ensemble">代码</a>/<a href="https://arxiv.org/abs/2111.12776">PDF</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Jun 2021</div><div class="news-text">📦 <span data-lang="en"><strong>Open-source:</strong> <a href="https://github.com/ZhiningLiu1998/imbalanced-ensemble">IMBENS</a>, an imbalanced learning toolbox. [<a href="https://github.com/ZhiningLiu1998/imbalanced-ensemble">GitHub</a>/<a href="https://imbalanced-ensemble.readthedocs.io">Docs</a>/<a href="https://pypi.org/project/imbalanced-ensemble/">PyPI</a>]</span><span data-lang="zh"><strong>开源：</strong>发布不平衡学习工具箱 <a href="https://github.com/ZhiningLiu1998/imbalanced-ensemble">IMBENS</a>。[<a href="https://github.com/ZhiningLiu1998/imbalanced-ensemble">GitHub</a>/<a href="https://imbalanced-ensemble.readthedocs.io">文档</a>/<a href="https://pypi.org/project/imbalanced-ensemble/">PyPI</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Oct 2020</div><div class="news-text">🧠 <span data-lang="en"><strong>NeurIPS'20:</strong> MESA: Boost Ensemble Imbalanced Learning with MEta-SAmpler. [<a href="https://github.com/ZhiningLiu1998/mesa">Code</a>/<a href="https://proceedings.neurips.cc/paper/2020/file/a64bd53139f71961c5c31a9af03d775e-Paper.pdf">PDF</a>]</span><span data-lang="zh"><strong>NeurIPS'20：</strong>MESA：用元采样器（MEta-SAmpler）提升集成不平衡学习。[<a href="https://github.com/ZhiningLiu1998/mesa">代码</a>/<a href="https://proceedings.neurips.cc/paper/2020/file/a64bd53139f71961c5c31a9af03d775e-Paper.pdf">PDF</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Apr 2020</div><div class="news-text">📦 <span data-lang="en"><strong>Open-source:</strong> <a href="https://github.com/ZhiningLiu1998/awesome-imbalanced-learning">Awesome-Imbalanced-Learning</a>, a curated list of imbalanced learning resources.</span><span data-lang="zh"><strong>开源：</strong><a href="https://github.com/ZhiningLiu1998/awesome-imbalanced-learning">Awesome-Imbalanced-Learning</a>，不平衡学习精选资源列表。</span></div></div>
-        <div class="news-item"><div class="news-date">Oct 2019</div><div class="news-text">🔬 <span data-lang="en"><strong>ICDE'20:</strong> Self-paced Ensemble for Highly Imbalanced Massive Data Classification. [<a href="https://github.com/ZhiningLiu1998/self-paced-ensemble">Code</a>/<a href="https://conferences.computer.org/icde/2020/pdfs/ICDE2020-5acyuqhpJ6L9P042wmjY1p/290300a841/290300a841.pdf">PDF</a>]</span><span data-lang="zh"><strong>ICDE'20：</strong>面向高度不平衡海量数据分类的自步集成学习。[<a href="https://github.com/ZhiningLiu1998/self-paced-ensemble">代码</a>/<a href="https://conferences.computer.org/icde/2020/pdfs/ICDE2020-5acyuqhpJ6L9P042wmjY1p/290300a841/290300a841.pdf">PDF</a>]</span></div></div>
-        <div class="news-item"><div class="news-date">Jul 2019</div><div class="news-text">🎓 <span data-lang="en"><strong>Graduation@JilinU:</strong> Received my B.Sc. from Tang Aoqing Honors Program in Science, Jilin University.</span><span data-lang="zh"><strong>吉林大学毕业：</strong>获吉林大学唐敖庆理科试验班理学学士学位。</span></div></div>
-        <div class="news-item"><div class="news-date">Sep 2018</div><div class="news-text">💼 <span data-lang="en"><strong>Intern@Microsoft:</strong> Starting my internship at Microsoft Research Asia. Supervisors: Dr. <a href="https://sites.google.com/view/jiangbian">Jiang Bian</a> and Dr. <a href="https://weicao1990.github.io/">Wei Cao</a>.</span><span data-lang="zh"><strong>微软实习：</strong>开始在微软亚洲研究院实习，导师为 <a href="https://sites.google.com/view/jiangbian">Jiang Bian</a> 博士和 <a href="https://weicao1990.github.io/">Wei Cao</a> 博士。</span></div></div>
+      <h2 class="section-title"><span data-i18n="news.news">News</span></h2>
+      <div class="news-container" tabindex="0" role="region" aria-label="News" data-i18n-aria-label="aria.news">
+        <div class="news-item"><div class="news-date">Nov 2026</div><div class="news-text">⏰ <span data-i18n="news.2026-11.preprint-pro-memory-helps-proactive"><strong>Preprint:</strong> Pro-Memory helps proactive agents act on future intentions at the right time. [<a href="https://arxiv.org/pdf/2611.05731">PDF</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Oct 2026</div><div class="news-text">🧬 <span data-i18n="news.2026-10.preprint-splice-co-evolves-an"><strong>Preprint:</strong> SPLICE co-evolves an agent's knowledge and model from experience. [<a href="https://arxiv.org/pdf/2610.30790">PDF</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Sep 2026</div><div class="news-text">🎉 <span data-i18n="news.2026-09.tmlr-our-survey-of-agentic"><strong>TMLR:</strong> Our survey of agentic reasoning, recursive self-improvement, and collective agents accepted to TMLR. [<a href="https://arxiv.org/pdf/2601.12538">PDF</a>/<a href="https://github.com/weitianxin/Awesome-Agentic-Reasoning">Repo</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Aug 2026</div><div class="news-text">🎓 <span data-i18n="news.2026-08.ph-d-unlocked-successfully-defended"><strong>Ph.D. unlocked!</strong> Successfully defended on August 21st : )</span></div></div>
+        <div class="news-item"><div class="news-date">Aug 2026</div><div class="news-text">🎉 <span data-i18n="news.2026-08.emnlp26-findings-recontext-accepted-to"><strong>EMNLP'26 Findings:</strong> ReContext accepted to Findings of EMNLP 2026. [<a href="https://aclanthology.org/2026.findings-emnlp.1255.pdf">PDF</a>/<a href="https://github.com/Yanjun-Zhao/ReContext">Code</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Jul 2026</div><div class="news-text">🎉 <span data-i18n="news.2026-07.colm26-remix-and-inference-scaling"><strong>COLM'26:</strong> <a href="https://openreview.net/forum?id=Y089dOJOwf">ReMix</a> and <a href="https://openreview.net/forum?id=PCopXh8epf">Inference Scaling of LLM Ensembling</a> accepted to COLM 2026.</span></div></div>
+        <div class="news-item"><div class="news-date">May 2026</div><div class="news-text">🏆 <span data-i18n="news.2026-05.award-2026-c-w-gear"><strong>Award:</strong> <a href="https://siebelschool.illinois.edu/about/awards/graduate-fellowships-awards/cw-gear-outstanding-graduate-student">2026 C.W. Gear Outstanding Graduate Student</a> (1 in UIUC CS Dept.).</span></div></div>
+        <div class="news-item"><div class="news-date">May 2026</div><div class="news-text">🔥 <span data-i18n="news.2026-05.hf-daily-1-paper-code"><strong>HF Daily #1 Paper:</strong> Code as Agent Harness! [<a href="https://huggingface.co/papers/2605.18747">HF</a>/<a href="https://github.com/YennNing/Awesome-Code-as-Agent-Harness-Papers">GitHub</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">May 2026</div><div class="news-text">🎉 <span data-i18n="news.2026-05.icml26-moralise-accepted-to-icml"><strong>ICML'26:</strong> <a href="https://icml.cc/virtual/2026/poster/62199">MORALISE</a> accepted to ICML 2026.</span></div></div>
+        <div class="news-item"><div class="news-date">Apr 2026</div><div class="news-text">🎉 <span data-i18n="news.2026-04.acl26-3-papers-2-main"><strong>ACL'26:</strong> 3 papers (2 Main, 1 Findings) accepted to ACL 2026.</span></div></div>
+        <div class="news-item"><div class="news-date">Jan 2026</div><div class="news-text">🔥 <span data-i18n="news.2026-01.hf-week-1-paper-all"><strong>HF Week #1 Paper:</strong> All you need to know about Agentic Reasoning! [<a href="https://huggingface.co/papers/2601.12538">HF</a>/<a href="https://github.com/weitianxin/Awesome-Agentic-Reasoning">GitHub</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Jan 2026</div><div class="news-text">🇧🇷 <span data-i18n="news.2026-01.iclr26-4-papers-accepted-to"><strong>ICLR'26:</strong> 4 papers accepted to ICLR 2026. See you in Brazil!</span></div></div>
+        <div class="news-item"><div class="news-date">Jan 2026</div><div class="news-text">🌟 <span data-i18n="news.2026-01.www26-oral-one-paper-accepted"><strong>WWW'26 Oral:</strong> One paper accepted to WWW 2026 as an oral presentation. [<a href="https://arxiv.org/pdf/2604.20858">PDF</a>/<a href="https://github.com/xiaolin-cs/MoS">Code</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Oct 2025</div><div class="news-text">👀 <span data-i18n="news.2025-10.vlm-perception-vlms-can-see"><strong>VLM Perception:</strong> VLMs can see the image, but still may not use it. [<a href="https://arxiv.org/pdf/2510.17771">PDF</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Sep 2025</div><div class="news-text">📊 <span data-i18n="news.2025-09.neurips25-one-paper-on-benchmarking"><strong>NeurIPS'25:</strong> One paper on benchmarking class-imbalanced tabular learning accepted to NeurIPS 2025. [<a href="https://github.com/ZhiningLiu1998/imbalanced-ensemble">Code</a>/<a href="https://arxiv.org/pdf/2505.17451">PDF</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Aug 2025</div><div class="news-text">🎉 <span data-i18n="news.2025-08.emnlp25-one-findings-paper-accepted"><strong>EMNLP'25:</strong> One Findings paper accepted to EMNLP 2025. [<a href="https://aclanthology.org/2025.findings-emnlp.183.pdf">PDF</a>/<a href="https://github.com/Violet24K/FaRM">Code</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Aug 2025</div><div class="news-text">🎉 <span data-i18n="news.2025-08.cikm25-one-paper-accepted-to"><strong>CIKM'25:</strong> One paper accepted to CIKM 2025. [<a href="https://arxiv.org/pdf/2504.07394">PDF</a>/<a href="https://github.com/iDEA-iSAIL-Lab-UIUC/ClimateBench-M">Code</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Jul 2025</div><div class="news-text">🎉 <span data-i18n="news.2025-07.recsys25-spotlight-oral-llm-recg"><strong>RecSys'25 Spotlight Oral:</strong> LLM-RecG accepted to RecSys 2025 as a spotlight oral presentation. [<a href="https://arxiv.org/pdf/2501.19232">PDF</a>/<a href="https://github.com/yunzhel2/LLM-RecG">Code</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">May 2025</div><div class="news-text">🏆 <span data-i18n="news.2025-05.award-honored-to-receive-the"><strong>Award:</strong> Honored to receive the <a href="https://siebelschool.illinois.edu/about/awards/graduate-fellowships-awards/cl-and-jane-w-s-liu-award">2025 C.L. and Jane Liu Award</a>! (2 in UIUC CS Dept.) <a href="https://siebelschool.illinois.edu/about/awards/celebration-of-excellence/2026">(school website)</a></span></div></div>
+        <div class="news-item"><div class="news-date">May 2025</div><div class="news-text">🔎 <span data-i18n="news.2025-05.acl25-how-to-prevent-llms"><strong>ACL'25:</strong> How to prevent LLMs from overlooking the evidence in your RAG? [<a href="https://github.com/ZhiningLiu1998/SelfElicit">Code</a>/<a href="https://arxiv.org/pdf/2502.08767">PDF</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">May 2025</div><div class="news-text">📈 <span data-i18n="news.2025-05.icml25-sample-level-adaptive-model"><strong>ICML'25:</strong> Sample-level adaptive model fusion for time series forecasting. [<a href="https://github.com/ZhiningLiu1998/TimeFuse">Code</a>/<a href="https://arxiv.org/pdf/2505.18442">PDF</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">May 2025</div><div class="news-text">💼 <span data-i18n="news.2025-05.intern-amazon-back-to-the"><strong>Intern@Amazon:</strong> Back to the Bay Area again.</span></div></div>
+        <div class="news-item"><div class="news-date">Jan 2025</div><div class="news-text">🎉 <span data-i18n="news.2025-01.iclr25-one-paper-on-test"><strong>ICLR'25:</strong> One paper on test-time adaptation for graph structural shift accepted. [<a href="https://openreview.net/pdf?id=EpgoFFUM2q">PDF</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Sep 2024</div><div class="news-text">🌟 <span data-i18n="news.2024-09.neurips24-spotlight-one-paper-on"><strong>NeurIPS'24 Spotlight:</strong> One paper on time-series backdoor attacks accepted. [<a href="https://github.com/xiaolin-cs/BackTime">Code</a>/<a href="https://arxiv.org/pdf/2410.02195">PDF</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">May 2024</div><div class="news-text">⚖️ <span data-i18n="news.2024-05.kdd24-aim-attributing-interpreting-mitigating"><strong>KDD'24:</strong> AIM: Attributing, Interpreting, Mitigating Data-encoded Unfairness. [<a href="https://github.com/ZhiningLiu1998/AIM">Code</a>/<a href="https://arxiv.org/pdf/2406.08819">PDF</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">May 2024</div><div class="news-text">💼 <span data-i18n="news.2024-05.intern-amazon-starting-my-applied"><strong>Intern@Amazon:</strong> Starting my Applied Scientist Internship in the Bay Area.</span></div></div>
+        <div class="news-item"><div class="news-date">Apr 2024</div><div class="news-text">🧩 <span data-i18n="news.2024-04.icml24-class-imbalanced-graph-learning"><strong>ICML'24:</strong> Class-imbalanced graph learning without class rebalancing? [<a href="https://github.com/ZhiningLiu1998/BAT">Code</a>/<a href="https://arxiv.org/pdf/2308.14181">PDF</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Mar 2024</div><div class="news-text">⚖️ <span data-i18n="news.2024-03.facct24-group-fairness-via-group"><strong>FAccT'24:</strong> Group Fairness via Group Consensus, with Eunice Chan. [<a href="https://dl.acm.org/doi/pdf/10.1145/3630106.3659006">PDF</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">May 2023</div><div class="news-text">🏥 <span data-i18n="news.2023-05.kdd23-web-based-long-term"><strong>KDD'23:</strong> Web-based Long-term Spine Treatment Outcome Forecasting, with Hangting Ye. [<a href="https://dl.acm.org/doi/pdf/10.1145/3580305.3599545">PDF</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">May 2023</div><div class="news-text">💼 <span data-i18n="news.2023-05.intern-amazon-starting-my-applied"><strong>Intern@Amazon:</strong> Starting my Applied Scientist Internship in Seattle.</span></div></div>
+        <div class="news-item"><div class="news-date">Feb 2023</div><div class="news-text">📦 <span data-i18n="news.2023-02.open-source-major-release-of"><strong>Open-source:</strong> Major release of <a href="https://github.com/ZhiningLiu1998/imbalanced-ensemble">IMBENS</a>, an imbalanced learning toolbox. [<a href="https://github.com/ZhiningLiu1998/imbalanced-ensemble">GitHub</a>/<a href="https://imbalanced-ensemble.readthedocs.io">Docs</a>/<a href="https://pypi.org/project/imbalanced-ensemble/">PyPI</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Feb 2023</div><div class="news-text">🔬 <span data-i18n="news.2023-02.icde23-uadb-unsupervised-anomaly-detection"><strong>ICDE'23:</strong> UADB: Unsupervised Anomaly Detection Booster, with Hangting Ye. [<a href="https://github.com/HangtingYe/UADB">Code</a>/<a href="https://arxiv.org/pdf/2306.01997">PDF</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Mar 2022</div><div class="news-text">🎓 <span data-i18n="news.2022-03.starting-ph-d-uiuc-i"><strong>Starting Ph.D.@UIUC:</strong> I will join Prof. <a href="http://tonghanghang.org/">Hanghang Tong</a>'s group at UIUC in Fall 2022.</span></div></div>
+        <div class="news-item"><div class="news-date">Jan 2022</div><div class="news-text">📦 <span data-i18n="news.2022-01.open-source-awesome2ml-a-curated"><strong>Open-source:</strong> <a href="https://github.com/ZhiningLiu1998/awesome-awesome-machine-learning">Awesome2ML</a>, a curated list across machine learning topics. [<a href="https://github.com/ZhiningLiu1998/awesome-awesome-machine-learning">ENG</a>/<a href="https://github.com/ZhiningLiu1998/awesome-awesome-machine-learning/blob/main/README_CN.md">中文</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Nov 2021</div><div class="news-text">📝 <span data-i18n="news.2021-11.preprint-imbens-ensemble-class-imbalanced"><strong>Preprint:</strong> IMBENS: Ensemble Class-imbalanced Learning in Python. [<a href="https://github.com/ZhiningLiu1998/imbalanced-ensemble">Code</a>/<a href="https://arxiv.org/abs/2111.12776">PDF</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Jun 2021</div><div class="news-text">📦 <span data-i18n="news.2021-06.open-source-imbens-an-imbalanced"><strong>Open-source:</strong> <a href="https://github.com/ZhiningLiu1998/imbalanced-ensemble">IMBENS</a>, an imbalanced learning toolbox. [<a href="https://github.com/ZhiningLiu1998/imbalanced-ensemble">GitHub</a>/<a href="https://imbalanced-ensemble.readthedocs.io">Docs</a>/<a href="https://pypi.org/project/imbalanced-ensemble/">PyPI</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Oct 2020</div><div class="news-text">🧠 <span data-i18n="news.2020-10.neurips20-mesa-boost-ensemble-imbalanced"><strong>NeurIPS'20:</strong> MESA: Boost Ensemble Imbalanced Learning with MEta-SAmpler. [<a href="https://github.com/ZhiningLiu1998/mesa">Code</a>/<a href="https://proceedings.neurips.cc/paper/2020/file/a64bd53139f71961c5c31a9af03d775e-Paper.pdf">PDF</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Apr 2020</div><div class="news-text">📦 <span data-i18n="news.2020-04.open-source-awesome-imbalanced-learning"><strong>Open-source:</strong> <a href="https://github.com/ZhiningLiu1998/awesome-imbalanced-learning">Awesome-Imbalanced-Learning</a>, a curated list of imbalanced learning resources.</span></div></div>
+        <div class="news-item"><div class="news-date">Oct 2019</div><div class="news-text">🔬 <span data-i18n="news.2019-10.icde20-self-paced-ensemble-for"><strong>ICDE'20:</strong> Self-paced Ensemble for Highly Imbalanced Massive Data Classification. [<a href="https://github.com/ZhiningLiu1998/self-paced-ensemble">Code</a>/<a href="https://conferences.computer.org/icde/2020/pdfs/ICDE2020-5acyuqhpJ6L9P042wmjY1p/290300a841/290300a841.pdf">PDF</a>]</span></div></div>
+        <div class="news-item"><div class="news-date">Jul 2019</div><div class="news-text">🎓 <span data-i18n="news.2019-07.graduation-jilinu-received-my-b"><strong>Graduation@JilinU:</strong> Received my B.Sc. from Tang Aoqing Honors Program in Science, Jilin University.</span></div></div>
+        <div class="news-item"><div class="news-date">Sep 2018</div><div class="news-text">💼 <span data-i18n="news.2018-09.intern-microsoft-starting-my-internship"><strong>Intern@Microsoft:</strong> Starting my internship at Microsoft Research Asia. Supervisors: Dr. <a href="https://sites.google.com/view/jiangbian">Jiang Bian</a> and Dr. <a href="https://weicao1990.github.io/">Wei Cao</a>.</span></div></div>
       </div>
     </section>
 
     <section id="education">
-      <h2 class="section-title"><span data-lang="en">Education</span><span data-lang="zh">教育经历</span></h2>
+      <h2 class="section-title"><span data-i18n="education.education">Education</span></h2>
       <div class="timeline">
         <div class="timeline-item">
           <div class="timeline-logo"><img src="images/logos/uiuc.png" alt="UIUC"></div>
           <div class="timeline-content">
-            <h3><a href="https://illinois.edu/"><span data-lang="en">University of Illinois Urbana-Champaign</span><span data-lang="zh">伊利诺伊大学厄巴纳-香槟分校</span></a></h3>
-            <div class="timeline-date"><span data-lang="en">Ph.D. in Computer Science</span><span data-lang="zh">计算机科学博士</span> &middot; 2022 - 2026</div>
-            <div class="timeline-detail"><span data-lang="en"><strong><a href="https://siebelschool.illinois.edu/">Department of Computer Science</a></strong> &middot; Advisor: <a href="http://tonghanghang.org/">Prof. Hanghang Tong</a></span><span data-lang="zh"><strong><a href="https://siebelschool.illinois.edu/">计算机科学系</a></strong> &middot; 导师：<a href="http://tonghanghang.org/">Hanghang Tong 教授</a></span></div>
+            <h3><a href="https://illinois.edu/"><span data-i18n="education.university-of-illinois-urbana-champaign">University of Illinois Urbana-Champaign</span></a></h3>
+            <div class="timeline-date"><span data-i18n="education.ph-d-in-computer-science">Ph.D. in Computer Science</span> &middot; 2022 - 2026</div>
+            <div class="timeline-detail"><span data-i18n="education.department-of-computer-science-advisor-prof"><strong><a href="https://siebelschool.illinois.edu/">Department of Computer Science</a></strong> &middot; Advisor: <a href="http://tonghanghang.org/">Prof. Hanghang Tong</a></span></div>
           </div>
         </div>
         <div class="timeline-item">
-          <div class="timeline-logo"><img src="images/logos/jlu.png" alt="Jilin University" data-zh-alt="吉林大学"></div>
+          <div class="timeline-logo"><img src="images/logos/jlu.png" alt="Jilin University" data-i18n-alt="alt.jilin-university"></div>
           <div class="timeline-content">
-            <h3><a href="https://en.jlu.edu.cn/"><span data-lang="en">Jilin University</span><span data-lang="zh">吉林大学</span></a></h3>
+            <h3><a href="https://en.jlu.edu.cn/"><span data-i18n="education.jilin-university">Jilin University</span></a></h3>
             <div class="timeline-entry">
-              <div class="timeline-date"><span data-lang="en">M.Eng. in Computer Science</span><span data-lang="zh">计算机科学工学硕士</span> &middot; 2019 - 2022</div>
-              <div class="timeline-detail"><span data-lang="en"><strong><a href="https://sai.jlu.edu.cn/">School of Artificial Intelligence</a></strong> &middot; Advisor: <a href="http://yichang-cs.com/">Prof. Yi Chang</a></span><span data-lang="zh"><strong><a href="https://sai.jlu.edu.cn/">人工智能学院</a></strong> &middot; 导师：<a href="http://yichang-cs.com/">Yi Chang 教授</a></span></div>
+              <div class="timeline-date"><span data-i18n="education.m-eng-in-computer-science">M.Eng. in Computer Science</span> &middot; 2019 - 2022</div>
+              <div class="timeline-detail"><span data-i18n="education.school-of-artificial-intelligence-advisor-prof"><strong><a href="https://sai.jlu.edu.cn/">School of Artificial Intelligence</a></strong> &middot; Advisor: <a href="http://yichang-cs.com/">Prof. Yi Chang</a></span></div>
             </div>
             <div class="timeline-entry">
-              <div class="timeline-date"><span data-lang="en">B.Sc. in Computer Science</span><span data-lang="zh">计算机科学理学学士</span> &middot; 2015 - 2019</div>
-              <div class="timeline-detail"><span data-lang="en"><strong><a href="https://zh.wikipedia.org/zh-cn/%E5%90%89%E6%9E%97%E5%A4%A7%E5%AD%A6%E5%94%90%E6%95%96%E5%BA%86%E7%8F%AD">Tang-Aoqing Honors Program</a></strong> (Top ~0.5% at matriculation)</span><span data-lang="zh"><strong><a href="https://zh.wikipedia.org/zh-cn/%E5%90%89%E6%9E%97%E5%A4%A7%E5%AD%A6%E5%94%90%E6%95%96%E5%BA%86%E7%8F%AD">唐敖庆理科试验班</a></strong>（入学时排名前约 0.5%）</span></div>
+              <div class="timeline-date"><span data-i18n="education.b-sc-in-computer-science">B.Sc. in Computer Science</span> &middot; 2015 - 2019</div>
+              <div class="timeline-detail"><span data-i18n="education.tang-aoqing-honors-program-top-0"><strong><a href="https://zh.wikipedia.org/zh-cn/%E5%90%89%E6%9E%97%E5%A4%A7%E5%AD%A6%E5%94%90%E6%95%96%E5%BA%86%E7%8F%AD">Tang-Aoqing Honors Program</a></strong> (Top ~0.5% at matriculation)</span></div>
             </div>
           </div>
         </div>
@@ -276,21 +292,21 @@
     </section>
 
     <section id="experience">
-      <h2 class="section-title"><span data-lang="en">Experience</span><span data-lang="zh">工作经历</span></h2>
+      <h2 class="section-title"><span data-i18n="experience.experience">Experience</span></h2>
       <div class="timeline">
         <div class="timeline-item">
           <div class="timeline-logo"><img src="images/logos/amazon.png" alt="Amazon"></div>
           <div class="timeline-content">
             <h3>Amazon</h3>
             <div class="timeline-entry">
-              <div class="timeline-date"><span data-lang="en">Applied Scientist II, Palo Alto, CA, Jul 2026 - Present</span><span data-lang="zh">应用科学家 II，加州帕洛阿尔托，2026 年 7 月至今</span></div>
-              <div class="timeline-detail"><strong><span data-lang="en">Self-improving agent harness for industrial R&amp;D at scale.</span><span data-lang="zh">面向大规模工业研发的自我改进智能体框架。</span></strong></div>
+              <div class="timeline-date"><span data-i18n="experience.applied-scientist-ii-palo-alto-ca">Applied Scientist II, Palo Alto, CA, Jul 2026 - Present</span></div>
+              <div class="timeline-detail"><strong><span data-i18n="experience.self-improving-agent-harness-for-industrial">Self-improving agent harness for industrial R&amp;D at scale.</span></strong></div>
             </div>
             <div class="timeline-entry">
-              <div class="timeline-date"><span data-lang="en">Applied Scientist Internships</span><span data-lang="zh">应用科学家实习</span></div>
-              <div class="timeline-detail"><span class="timeline-date"><span data-lang="en">2025, Palo Alto, CA (8 months):</span><span data-lang="zh">2025，加州帕洛阿尔托（8 个月）：</span></span> <strong><span data-lang="en">Reliable VLM Reasoning</span><span data-lang="zh">可靠的 VLM 推理</span></strong> -> <button class="research-paper-trigger" type="button" data-paper-id="seeing-not-believing" data-topic-id="reasoning-reliability">ICLR 2026</button>, <button class="research-paper-trigger" type="button" data-paper-id="moralise" data-topic-id="reasoning-reliability">ICML 2026</button>, <button class="research-paper-trigger" type="button" data-paper-id="moral-backbone" data-topic-id="fairness-alignment">ACL 2026 Findings</button></div>
-              <div class="timeline-detail"><span class="timeline-date"><span data-lang="en">2024, Palo Alto, CA (4 months):</span><span data-lang="zh">2024，加州帕洛阿尔托（4 个月）：</span></span> <strong><span data-lang="en">RAG-Enhanced LLM Reasoning</span><span data-lang="zh">RAG 增强的 LLM 推理</span></strong> -> <button class="research-paper-trigger" type="button" data-paper-id="selfelicit" data-topic-id="context-grounding">ACL 2025</button></div>
-              <div class="timeline-detail"><span class="timeline-date"><span data-lang="en">2023, Seattle, WA (4 months):</span><span data-lang="zh">2023，华盛顿州西雅图（4 个月）：</span></span> <span data-lang="en">User query understanding</span><span data-lang="zh">用户查询理解</span></div>
+              <div class="timeline-date"><span data-i18n="experience.applied-scientist-internships">Applied Scientist Internships</span></div>
+              <div class="timeline-detail"><span class="timeline-date"><span data-i18n="experience.2025-palo-alto-ca-8-months">2025, Palo Alto, CA (8 months):</span></span> <strong><span data-i18n="experience.reliable-vlm-reasoning">Reliable VLM Reasoning</span></strong> -> <button class="research-paper-trigger" type="button" data-paper-id="seeing-not-believing" data-topic-id="reasoning-reliability">ICLR 2026</button>, <button class="research-paper-trigger" type="button" data-paper-id="moralise" data-topic-id="reasoning-reliability">ICML 2026</button>, <button class="research-paper-trigger" type="button" data-paper-id="moral-backbone" data-topic-id="fairness-alignment">ACL 2026 Findings</button></div>
+              <div class="timeline-detail"><span class="timeline-date"><span data-i18n="experience.2024-palo-alto-ca-4-months">2024, Palo Alto, CA (4 months):</span></span> <strong><span data-i18n="experience.rag-enhanced-llm-reasoning">RAG-Enhanced LLM Reasoning</span></strong> -> <button class="research-paper-trigger" type="button" data-paper-id="selfelicit" data-topic-id="context-grounding">ACL 2025</button></div>
+              <div class="timeline-detail"><span class="timeline-date"><span data-i18n="experience.2023-seattle-wa-4-months">2023, Seattle, WA (4 months):</span></span> <span data-i18n="experience.user-query-understanding">User query understanding</span></div>
             </div>
           </div>
         </div>
@@ -298,16 +314,16 @@
           <div class="timeline-logo"><img src="images/logos/microsoft-research.png" alt="Microsoft Research"></div>
           <div class="timeline-content">
             <h3>Microsoft Research</h3>
-            <div class="timeline-date"><span data-lang="en">Research Intern, Beijing, Aug 2018 - June 2019 (9 months)</span><span data-lang="zh">研究实习生，北京，2018 年 8 月 - 2019 年 6 月（9 个月）</span></div>
-            <div class="timeline-detail"><strong><span data-lang="en">Extreme class-imbalanced learning</span><span data-lang="zh">极端类别不平衡学习</span></strong> -> <button class="research-paper-trigger" type="button" data-paper-id="self-paced-ensemble" data-topic-id="data-optimization">ICDE 2020</button>, <button class="research-paper-trigger" type="button" data-paper-id="mesa" data-topic-id="data-optimization">NeurIPS 2020</button></div>
+            <div class="timeline-date"><span data-i18n="experience.research-intern-beijing-aug-2018-june">Research Intern, Beijing, Aug 2018 - June 2019 (9 months)</span></div>
+            <div class="timeline-detail"><strong><span data-i18n="experience.extreme-class-imbalanced-learning">Extreme class-imbalanced learning</span></strong> -> <button class="research-paper-trigger" type="button" data-paper-id="self-paced-ensemble" data-topic-id="data-optimization">ICDE 2020</button>, <button class="research-paper-trigger" type="button" data-paper-id="mesa" data-topic-id="data-optimization">NeurIPS 2020</button></div>
           </div>
         </div>
       </div>
     </section>
 
     <section id="publications">
-      <h2 class="section-title"><span data-lang="en">Publications</span><span data-lang="zh">论文</span></h2>
-      <p class="pub-note"><span data-lang="en">Publications, preprints, and submissions, sorted by year. See the full list on <a href="https://scholar.google.com/citations?user=5WORAUQAAAAJ">Google Scholar</a>.</span><span data-lang="zh">包括已发表的论文、预印本和在投稿件，按年份排序。完整列表见 <a href="https://scholar.google.com/citations?user=5WORAUQAAAAJ">Google Scholar</a>。</span></p>
+      <h2 class="section-title"><span data-i18n="publications.publications">Publications</span></h2>
+      <p class="pub-note"><span data-i18n="publications.publications-preprints-and-submissions-sorted-by">Publications, preprints, and submissions, sorted by year. See the full list on <a href="https://scholar.google.com/citations?user=5WORAUQAAAAJ">Google Scholar</a>.</span></p>
       <div class="pub-filter" id="pubFilter">
         <button class="filter-btn active" data-filter="all">All</button>
         <button class="filter-btn" data-filter="llm">LLM</button>
@@ -811,58 +827,58 @@
     </section>
 
     <section id="awards">
-      <h2 class="section-title"><span data-lang="en">Awards &amp; Honors</span><span data-lang="zh">奖项与荣誉</span></h2>
+      <h2 class="section-title"><span data-i18n="awards.awards-honors">Awards &amp; Honors</span></h2>
       <ol class="awards-list">
         <li class="award-item">
           <time class="award-year" datetime="2026">2026</time>
           <div class="award-copy">
-            <h3><a href="https://siebelschool.illinois.edu/about/awards/graduate-fellowships-awards/cw-gear-outstanding-graduate-student"><span data-lang="en">C.W. Gear Outstanding Graduate Student</span><span data-lang="zh">C.W. Gear 杰出研究生奖</span></a></h3>
-            <p><span data-lang="en">University of Illinois Urbana-Champaign</span><span data-lang="zh">伊利诺伊大学厄巴纳-香槟分校</span></p>
+            <h3><a href="https://siebelschool.illinois.edu/about/awards/graduate-fellowships-awards/cw-gear-outstanding-graduate-student"><span data-i18n="awards.c-w-gear-outstanding-graduate-student">C.W. Gear Outstanding Graduate Student</span></a></h3>
+            <p><span data-i18n="awards.university-of-illinois-urbana-champaign">University of Illinois Urbana-Champaign</span></p>
           </div>
-          <div class="award-selectivity"><strong><span data-lang="en">Top 0.2%*</span><span data-lang="zh">前 0.2%*</span></strong><span><span data-lang="en">1 recipient in UIUC CS department</span><span data-lang="zh">UIUC 计算机系仅 1 人获得</span></span></div>
+          <div class="award-selectivity"><strong><span data-i18n="awards.top-0-2">Top 0.2%*</span></strong><span><span data-i18n="awards.1-recipient-in-uiuc-cs-department">1 recipient in UIUC CS department</span></span></div>
         </li>
         <li class="award-item">
           <time class="award-year" datetime="2025">2025</time>
           <div class="award-copy">
-            <h3><a href="https://siebelschool.illinois.edu/about/awards/graduate-fellowships-awards/cl-and-jane-w-s-liu-award"><span data-lang="en">C.L. and Jane Liu Award</span><span data-lang="zh">C.L. and Jane Liu 奖</span></a></h3>
-            <p><span data-lang="en">University of Illinois Urbana-Champaign</span><span data-lang="zh">伊利诺伊大学厄巴纳-香槟分校</span></p>
+            <h3><a href="https://siebelschool.illinois.edu/about/awards/graduate-fellowships-awards/cl-and-jane-w-s-liu-award"><span data-i18n="awards.c-l-and-jane-liu-award">C.L. and Jane Liu Award</span></a></h3>
+            <p><span data-i18n="awards.university-of-illinois-urbana-champaign">University of Illinois Urbana-Champaign</span></p>
           </div>
-          <div class="award-selectivity"><strong><span data-lang="en">Top 0.3%*</span><span data-lang="zh">前 0.3%*</span></strong><span><span data-lang="en">2 recipients in UIUC CS department</span><span data-lang="zh">UIUC 计算机系共 2 人获得</span></span></div>
+          <div class="award-selectivity"><strong><span data-i18n="awards.top-0-3">Top 0.3%*</span></strong><span><span data-i18n="awards.2-recipients-in-uiuc-cs-department">2 recipients in UIUC CS department</span></span></div>
         </li>
         <li class="award-item">
           <time class="award-year" datetime="2022">2022</time>
           <div class="award-copy">
-            <h3><a href="https://sai.jlu.edu.cn/info/1064/3259.htm"><span data-lang="en">Top 10 Graduate Student (University Highest Honor)</span><span data-lang="zh">十佳研究生（学校最高荣誉）</span></a></h3>
-            <p><span data-lang="en">Jilin University</span><span data-lang="zh">吉林大学</span></p>
+            <h3><a href="https://sai.jlu.edu.cn/info/1064/3259.htm"><span data-i18n="awards.top-10-graduate-student-university-highest">Top 10 Graduate Student (University Highest Honor)</span></a></h3>
+            <p><span data-i18n="awards.jilin-university">Jilin University</span></p>
           </div>
-          <div class="award-selectivity"><strong><span data-lang="en">Top 0.04%*</span><span data-lang="zh">前 0.04%*</span></strong><span><span data-lang="en">10 of 28,373 graduate students</span><span data-lang="zh">28,373 名研究生中的 10 人</span></span></div>
+          <div class="award-selectivity"><strong><span data-i18n="awards.top-0-04">Top 0.04%*</span></strong><span><span data-i18n="awards.10-of-28-373-graduate-students">10 of 28,373 graduate students</span></span></div>
         </li>
         <li class="award-item">
           <time class="award-year" datetime="2020">2020</time>
           <div class="award-copy">
-            <h3><a href="https://baike.baidu.com/en/item/China%20National%20Scholarship/15335"><span data-lang="en">National Scholarship</span><span data-lang="zh">国家奖学金</span></a></h3>
-            <p><span data-lang="en">Ministry of Education of China</span><span data-lang="zh">中华人民共和国教育部</span></p>
+            <h3><a href="https://baike.baidu.com/en/item/China%20National%20Scholarship/15335"><span data-i18n="awards.national-scholarship">National Scholarship</span></a></h3>
+            <p><span data-i18n="awards.ministry-of-education-of-china">Ministry of Education of China</span></p>
           </div>
-          <div class="award-selectivity"><strong><span data-lang="en">Top 0.2%</span><span data-lang="zh">前 0.2%</span></strong><span><span data-lang="en">Nationwide</span><span data-lang="zh">全国</span></span></div>
+          <div class="award-selectivity"><strong><span data-i18n="awards.top-0-2-2">Top 0.2%</span></strong><span><span data-i18n="awards.nationwide">Nationwide</span></span></div>
         </li>
         <li class="award-item">
           <time class="award-year" datetime="2019">2019</time>
           <div class="award-copy">
-            <h3><a href="https://baike.baidu.com/en/item/China%20National%20Scholarship/15335"><span data-lang="en">National Scholarship</span><span data-lang="zh">国家奖学金</span></a></h3>
-            <p><span data-lang="en">Ministry of Education of China</span><span data-lang="zh">中华人民共和国教育部</span></p>
+            <h3><a href="https://baike.baidu.com/en/item/China%20National%20Scholarship/15335"><span data-i18n="awards.national-scholarship">National Scholarship</span></a></h3>
+            <p><span data-i18n="awards.ministry-of-education-of-china">Ministry of Education of China</span></p>
           </div>
-          <div class="award-selectivity"><strong><span data-lang="en">Top 0.2%</span><span data-lang="zh">前 0.2%</span></strong><span><span data-lang="en">Nationwide</span><span data-lang="zh">全国</span></span></div>
+          <div class="award-selectivity"><strong><span data-i18n="awards.top-0-2-2">Top 0.2%</span></strong><span><span data-i18n="awards.nationwide">Nationwide</span></span></div>
         </li>
       </ol>
-      <p class="awards-note"><span data-lang="en">* Estimated using official enrollment data at the time: <a href="https://siebelschool.illinois.edu/about/statistics#gEnroll">UIUC CS PhD students (644)</a>; <a href="https://gongkai.jlu.edu.cn/info/1059/9398.htm">Jilin University graduate students (28,373)</a>.</span><span data-lang="zh">* 按当时的官方在读人数估算：<a href="https://siebelschool.illinois.edu/about/statistics#gEnroll">UIUC 计算机系博士生（644 人）</a>；<a href="https://gongkai.jlu.edu.cn/info/1059/9398.htm">吉林大学研究生（28,373 人）</a>。</span></p>
+      <p class="awards-note"><span data-i18n="awards.estimated-using-official-enrollment-data-at">* Estimated using official enrollment data at the time: <a href="https://siebelschool.illinois.edu/about/statistics#gEnroll">UIUC CS PhD students (644)</a>; <a href="https://gongkai.jlu.edu.cn/info/1059/9398.htm">Jilin University graduate students (28,373)</a>.</span></p>
     </section>
 
     <section id="gallery">
       <div class="gallery-heading">
-        <h2 class="section-title"><span data-lang="en">Gallery</span><span data-lang="zh">相册</span></h2>
-        <div class="gallery-view-toggle" aria-label="Gallery view" data-zh-aria-label="相册视图">
-          <button class="active" type="button" data-gallery-view="location"><span data-lang="en">Location</span><span data-lang="zh">地点</span></button>
-          <button type="button" data-gallery-view="time"><span data-lang="en">Time</span><span data-lang="zh">时间</span></button>
+        <h2 class="section-title"><span data-i18n="gallery.gallery">Gallery</span></h2>
+        <div class="gallery-view-toggle" aria-label="Gallery view" data-i18n-aria-label="aria.gallery-view">
+          <button class="active" type="button" data-gallery-view="location"><span data-i18n="gallery.location">Location</span></button>
+          <button type="button" data-gallery-view="time"><span data-i18n="gallery.time">Time</span></button>
         </div>
       </div>
       <div class="gallery-grid" id="galleryGrid"></div>
@@ -874,28 +890,28 @@
     </section>
 
     <section id="fun-facts">
-      <h2 class="section-title"><span data-lang="en">Fun Facts</span><span data-lang="zh">趣事</span></h2>
+      <h2 class="section-title"><span data-i18n="fun-facts.fun-facts">Fun Facts</span></h2>
       <div class="fun-facts-grid">
-        <div class="fun-fact"><span data-lang="en"><strong>🌿 My Name</strong><br>In Chinese, "Zhi Ning" has a gently feminine feeling: Zhi (芷) means fragrant herb, and Ning (宁) means peace and tranquility. Because of this name, some friends once expected to meet a cute girl before seeing me in person, and were mildly disappointed when reality arrived.</span><span data-lang="zh"><strong>🌿 我的名字</strong><br>“芷宁”这个名字在中文里带着几分温婉：芷是一种香草，宁意为安宁。正因为这个名字，有些朋友在见到我本人之前，以为会见到一位可爱的女生，见面后都有点小失望。</span></div>
-        <div class="fun-fact"><span data-lang="en"><strong>🎮 Games</strong><br>I enjoy nearly every kind of video game, although I am not necessarily good at them: shooters, strategy, 4X, role playing games, roguelikes, racing games, and more. Some of my favorites include Battlefield, Civilization, Stellaris, GTA, The Witcher, DiRT, Homeworld, Metro, BioShock, and Borderlands.</span><span data-lang="zh"><strong>🎮 游戏</strong><br>我几乎喜欢所有类型的电子游戏，虽然不一定玩得好：射击、策略、4X、角色扮演、Roguelike、竞速等等。我最喜欢的包括《战地》《文明》《群星》《GTA》《巫师》《尘埃》《家园》《地铁》《生化奇兵》和《无主之地》。</span></div>
-        <div class="fun-fact"><span data-lang="en"><strong>🎨 Making Things</strong><br>Making things look nice and organized makes me happy. That's why I make good paper figures, tables, and website. I also have a sleek desktop setup. In another life, I might be a designer or a professional organizer. Unfortunately, the former may soon be replaced by AI, while the latter probably still has some time.</span><span data-lang="zh"><strong>🎨 动手做东西</strong><br>把东西做得美观、整齐会让我很开心，所以我会认真做论文配图、表格和网站，也把桌面布置得简洁利落。换一种人生，我也许会成为设计师或职业收纳师。可惜前者可能很快就会被 AI 取代，后者大概还能撑一阵子。</span></div>
+        <div class="fun-fact"><span data-i18n="fun-facts.my-name-in-chinese-zhi-ning"><strong>🌿 My Name</strong><br>In Chinese, "Zhi Ning" has a gently feminine feeling: Zhi (芷) means fragrant herb, and Ning (宁) means peace and tranquility. Because of this name, some friends once expected to meet a cute girl before seeing me in person, and were mildly disappointed when reality arrived.</span></div>
+        <div class="fun-fact"><span data-i18n="fun-facts.games-i-enjoy-nearly-every-kind"><strong>🎮 Games</strong><br>I enjoy nearly every kind of video game, although I am not necessarily good at them: shooters, strategy, 4X, role playing games, roguelikes, racing games, and more. Some of my favorites include Battlefield, Civilization, Stellaris, GTA, The Witcher, DiRT, Homeworld, Metro, BioShock, and Borderlands.</span></div>
+        <div class="fun-fact"><span data-i18n="fun-facts.making-things-making-things-look-nice"><strong>🎨 Making Things</strong><br>Making things look nice and organized makes me happy. That's why I make good paper figures, tables, and website. I also have a sleek desktop setup. In another life, I might be a designer or a professional organizer. Unfortunately, the former may soon be replaced by AI, while the latter probably still has some time.</span></div>
       </div>
     </section>
   </main>
 
-  <button class="back-to-top" id="backToTop" aria-label="Back to top" data-zh-aria-label="返回顶部"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" data-i18n-aria-label="aria.back-to-top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
 
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" data-zh-aria-label="照片查看器" tabindex="-1">
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" data-i18n-aria-label="aria.photo-viewer" tabindex="-1">
     <img id="lightboxImg" src="" alt="">
-    <button class="viewer-button viewer-glass lightbox-close" id="lightboxClose" type="button" aria-label="Close" data-zh-aria-label="关闭">
+    <button class="viewer-button viewer-glass lightbox-close" id="lightboxClose" type="button" aria-label="Close" data-i18n-aria-label="aria.close">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg>
     </button>
     <div class="viewer-glass lightbox-bar">
-      <button class="viewer-button lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous photo" data-zh-aria-label="上一张">
+      <button class="viewer-button lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous photo" data-i18n-aria-label="aria.previous-photo">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.25 5.5 8.75 12l6.5 6.5"/></svg>
       </button>
       <div class="lightbox-caption" id="lightboxCaption" aria-live="polite"><span class="lightbox-title"></span><span class="lightbox-count"></span></div>
-      <button class="viewer-button lightbox-next" id="lightboxNext" type="button" aria-label="Next photo" data-zh-aria-label="下一张">
+      <button class="viewer-button lightbox-next" id="lightboxNext" type="button" aria-label="Next photo" data-i18n-aria-label="aria.next-photo">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8.75 5.5 6.5 6.5-6.5 6.5"/></svg>
       </button>
     </div>
@@ -904,217 +920,17 @@
   <footer>
     <div class="container">
       <div class="site-analytics">
-        <strong><span data-lang="en">Site Analytics</span><span data-lang="zh">站点统计</span></strong>
+        <strong><span data-i18n="research.site-analytics">Site Analytics</span></strong>
         <div id="visitorMapMount" aria-live="polite">
-          <a class="visitor-map-fallback" href="https://mapmyvisitors.com/web/1c7ld" title="Visitor map stats" data-zh-title="访客地图统计"><span data-lang="en">Loading visitor map...</span><span data-lang="zh">正在加载访客地图…</span></a>
+          <a class="visitor-map-fallback" href="https://mapmyvisitors.com/web/1c7ld" title="Visitor map stats" data-i18n-title="title.visitor-map-stats"><span data-i18n="research.loading-visitor-map">Loading visitor map...</span></a>
         </div>
-        <noscript><a class="visitor-map-fallback" href="https://mapmyvisitors.com/web/1c7ld" title="Visitor map stats"><span data-lang="en">View visitor map</span><span data-lang="zh">查看访客地图</span></a></noscript>
+        <noscript><a class="visitor-map-fallback" href="https://mapmyvisitors.com/web/1c7ld" title="Visitor map stats"><span data-i18n="research.view-visitor-map">View visitor map</span></a></noscript>
       </div>
-      <div class="site-copyright">© <span id="year"></span> Zhining Liu<span data-lang="en">. Built as a lightweight static homepage.</span><span data-lang="zh">。本站为轻量静态主页。</span></div>
-      <div class="photo-credit"><span data-lang="en">All photos in the scrolling background were taken by Zhining Liu, who holds their copyright.</span><span data-lang="zh">滚动背景中的照片均由 Zhining Liu 拍摄，版权归其本人所有。</span></div>
+      <div class="site-copyright">© <span id="year"></span> Zhining Liu<span data-i18n="research.built-as-a-lightweight-static-homepage">. Built as a lightweight static homepage.</span></div>
+      <div class="photo-credit"><span data-i18n="research.all-photos-in-the-scrolling-background">All photos in the scrolling background were taken by Zhining Liu, who holds their copyright.</span></div>
     </div>
   </footer>
 
-  <!-- Chinese text for i18n.js: script text, tag and label tables, paper insights. -->
-  <script type="application/json" id="siteTextZh">
-  {
-    "text": {
-      "language.code": "zh-CN",
-      "language.mark": "中",
-      "language.switchTo": "切换到中文",
-      "theme.light": "切换到浅色外观",
-      "theme.dark": "切换到深色外观",
-      "gallery.more": "再显示 {count} 张（还剩 {remaining} 张）",
-      "gallery.all": "显示全部 {count} 张照片",
-      "gallery.locations": "显示全部 {count} 个地点",
-      "gallery.image": "1 张照片",
-      "gallery.images": "{count} 张照片",
-      "papers.all": "显示全部 {count} 篇论文",
-      "tags.more": "显示全部标签（+{count}）",
-      "tags.fewer": "收起标签",
-      "figure.label": "论文图示",
-      "figure.close": "关闭图示",
-      "figure.paper": "查看论文",
-      "figure.alt": "论文关键图示：{title}",
-      "paper.close": "关闭论文详情",
-      "paper.highlights": "论文亮点",
-      "paper.topics": "论文主题",
-      "paper.insight": "核心观点",
-      "paper.resources": "资源",
-      "map.unavailable": "访客地图暂时无法加载"
-    },
-    "tags": {
-      "all": "全部",
-      "agent": "智能体",
-      "memory": "记忆",
-      "harness": "智能体框架",
-      "reasoning": "推理",
-      "long-context": "长上下文",
-      "rl": "强化学习",
-      "multimodal": "多模态",
-      "alignment": "AI 对齐",
-      "fairness": "公平性",
-      "security": "安全",
-      "interpretability": "可解释性",
-      "graph": "图学习",
-      "optimal-transport": "最优传输",
-      "heterophily": "异配性",
-      "time-series": "时间序列",
-      "recommendation": "推荐系统",
-      "ensemble": "集成学习",
-      "class-imbalance": "类别不平衡",
-      "anomaly-detection": "异常检测",
-      "knowledge-distillation": "知识蒸馏",
-      "adaptation": "自适应",
-      "healthcare": "医疗健康",
-      "benchmarking": "基准评测",
-      "survey": "综述"
-    },
-    "labels": {
-      "Project": "项目主页",
-      "Dataset": "数据集",
-      "Docs": "文档",
-      "Journal": "期刊版",
-      "Paper": "论文",
-      "Software": "软件",
-      "Scholar": "谷歌学术",
-      "Hugging Face Daily #1 Paper": "Hugging Face 每日论文榜第一",
-      "Hugging Face Weekly #1 Paper": "Hugging Face 每周论文榜第一",
-      "Agent Harness": "智能体框架",
-      "Tool Use": "工具使用",
-      "Context Engineering": "上下文工程",
-      "Long-Context Reasoning": "长上下文推理",
-      "Evidence Replay": "证据回放",
-      "Agentic Reasoning": "智能体推理",
-      "Planning": "规划",
-      "Self-Improvement": "自我改进",
-      "Proactive Agents": "主动式智能体",
-      "Prospective Memory": "前瞻记忆",
-      "Intention Tracking": "意图追踪",
-      "Self-Improving Agents": "自我改进智能体",
-      "Knowledge Evolution": "知识演化",
-      "Consistency Regularization": "一致性正则化",
-      "MLLM Agents": "MLLM 智能体",
-      "Long-Term Memory": "长期记忆",
-      "Benchmarking": "基准评测",
-      "Long-Context QA": "长上下文问答",
-      "Evidence Grounding": "证据定位",
-      "Interpretability": "可解释性",
-      "VLM Reliability": "VLM 可靠性",
-      "Visual Grounding": "视觉定位",
-      "Attention": "注意力",
-      "VLM Alignment": "VLM 对齐",
-      "Moral Reasoning": "道德推理",
-      "Robustness": "鲁棒性",
-      "Reward Models": "奖励模型",
-      "Human Diversity": "人群多样性",
-      "Fairness": "公平性",
-      "Data Attribution": "数据归因",
-      "Mitigation": "偏差缓解",
-      "Class Imbalance": "类别不平衡",
-      "Meta-Sampling": "元采样",
-      "Ensembles": "集成学习",
-      "Self-Paced Learning": "自步学习",
-      "Tabular Learning": "表格学习",
-      "Graph Learning": "图学习",
-      "Test-Time Adaptation": "测试时自适应",
-      "Structure Shift": "结构偏移",
-      "Generalization": "泛化",
-      "LLM Ensembles": "LLM 集成",
-      "Adaptive Decoding": "自适应解码",
-      "Model Fusion": "模型融合",
-      "LoRA Routing": "LoRA 路由",
-      "Reinforcement Learning": "强化学习",
-      "Time Series": "时间序列",
-      "Forecasting": "预测",
-      "Language Modeling": "语言建模",
-      "Multimodal Learning": "多模态学习",
-      "Backdoor Attacks": "后门攻击",
-      "Network Alignment": "网络对齐"
-    },
-    "insights": {
-      "code-harness": {
-        "agent-harness": "代码为智能体提供可组合的工具、持久的状态和可验证的执行。"
-      },
-      "recontext": {
-        "agent-harness": "递归式证据回放无需重新训练即可提升长上下文推理。",
-        "context-grounding": "递归回放把长上下文中的证据定位变成一个反复寻找证据的过程。"
-      },
-      "agentic-reasoning": {
-        "agentic-reasoning": "智能体推理结合了规划、工具、记忆与反馈。",
-        "self-improving-agents": "反馈与记忆让静态的推理变成持续的改进。"
-      },
-      "pro-memory": {
-        "agentic-reasoning": "记住正确的意图还不够，智能体还要判断新的线索何时让它变得可以执行。"
-      },
-      "splice": {
-        "self-improving-agents": "效用的提升，以及它在同一经验的不同分析之间是否一致，共同指导知识更新与模型训练。"
-      },
-      "mem-gallery": {
-        "self-improving-agents": "多模态记忆让智能体能够保留不断演进的对话，并在其上推理。",
-        "data-optimization": "精心整理的多轮图文对话揭示了记忆系统应如何保留、更新和组织数据。",
-        "reasoning-reliability": "可靠的多模态智能体必须检索出正确的历史视觉与文本证据，而不只是把它们存起来。"
-      },
-      "selfelicit": {
-        "agentic-reasoning": "让模型自主标出关键证据，无需额外训练即可提升基于证据的推理。",
-        "context-grounding": "模型自身的内部信号能找出常规长上下文处理所忽略的相关证据。"
-      },
-      "seeing-not-believing": {
-        "data-interpretability": "逐层注意力揭示了 VLM 何时看到了正确的证据却没有加以利用。",
-        "reasoning-reliability": "视觉注意力看起来合理时，答案仍可能出错，因此仅凭注意力并不能可靠地判断模型是否依据了证据。"
-      },
-      "moralise": {
-        "fairness-alignment": "专家整理的道德情境揭示了模型在视觉与文本线索上的对齐失败。",
-        "reasoning-reliability": "结构化的视觉道德情境揭示了被总体基准分数掩盖的对齐失败。"
-      },
-      "moral-backbone": {
-        "fairness-alignment": "VLM 的道德判断会随表面的语境变化而改变，暴露出对齐的脆弱。"
-      },
-      "reward-diversity": {
-        "fairness-alignment": "总体的奖励质量可能掩盖不同人口与价值观群体之间系统性的偏好差距。",
-        "rare-case-generalization": "人口分布失衡的偏好数据使少数群体在奖励模型对齐中代表性不足。"
-      },
-      "aim": {
-        "data-interpretability": "样本级归因揭示了哪些训练数据造成了不公平的结果，以及原因。"
-      },
-      "mesa": {
-        "data-optimization": "采样应根据当前集成模型的状态自适应调整，而不是遵循固定的平衡规则。",
-        "rare-case-generalization": "自适应采样帮助集成模型学习少数类样本，同时不丢弃有用的多数类数据。"
-      },
-      "self-paced-ensemble": {
-        "data-optimization": "自步欠采样在平衡每个集成学习器的同时，保留了有信息量的多数类样本。"
-      },
-      "climb": {
-        "data-interpretability": "受控的数据设置揭示了不平衡的类型和程度如何影响模型行为。"
-      },
-      "matcha": {
-        "graph-learning": "在推理时有针对性地适应结构偏移，可以提升图模型的鲁棒性。"
-      },
-      "bat": {
-        "rare-case-generalization": "拓扑感知的数据增强无需依赖类别重平衡即可提升少数类的表现。"
-      },
-      "adafuse": {
-        "model-fusion": "最优模型随输入和解码步骤而变化，因此自适应融合优于固定的集成。"
-      },
-      "remix": {
-        "model-fusion": "利用任务反馈为模块化适配器做路由，比把所有专家模型一视同仁地合并更有效。"
-      },
-      "timefuse": {
-        "model-fusion": "按样本选择并融合模型，能捕捉静态集成所遗漏的互补优势。",
-        "time-series-analysis": "不同的时序样本适合不同的预测模型，因此样本级的自适应很有价值。"
-      },
-      "language-flow": {
-        "time-series-analysis": "共享的时间叙事让模型能够结合数值信号与语言上下文进行推理。"
-      },
-      "backtime": {
-        "time-series-analysis": "预测模型在干净数据上仍能保持精度，却会在稀疏的时间触发器下失效，暴露出隐藏的可靠性风险。"
-      },
-      "planetalign": {
-        "graph-learning": "标准化评测揭示了网络对齐的性能在多大程度上取决于图的条件与评测协议的选择。"
-      }
-    }
-  }
-  </script>
   <script src="assets/js/gallery-data.js" defer></script>
   <script src="images/gallery/display/data.js" defer></script>
   <script src="assets/js/research-data.js" defer></script>
