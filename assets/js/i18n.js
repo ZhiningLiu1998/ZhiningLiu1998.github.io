@@ -54,6 +54,7 @@
     "figure.label": "Paper figure",
     "figure.close": "Close figure",
     "figure.paper": "View paper",
+    "figure.alt": "Key figure from {title}",
     "paper.close": "Close paper details",
     "paper.highlights": "Paper highlights",
     "paper.topics": "Paper topics",
@@ -129,9 +130,20 @@
     });
   }
 
+  // A paper figure's description: "Key figure from <title>", the title as written.
+  const FIGURE_PREFIX = "Key figure from ";
+  function swapFigureAlts(scope) {
+    within(scope, ".pub-thumb img").forEach(image => {
+      if (!image.hasAttribute("data-en-alt")) image.setAttribute("data-en-alt", image.alt);
+      const english = image.getAttribute("data-en-alt");
+      if (english.startsWith(FIGURE_PREFIX)) image.alt = t("figure.alt", { title: english.slice(FIGURE_PREFIX.length) });
+    });
+  }
+
   function apply(scope = document) {
     swapAttributes(scope);
     swapLabels(scope);
+    swapFigureAlts(scope);
   }
 
   const listeners = new Set();

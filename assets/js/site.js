@@ -1213,6 +1213,10 @@ function initPublicationFigures() {
     if (event.key === "Escape") closeViewer();
     if (event.key === "Tab" && !viewer.hidden) keepFocusIn(event, [viewerClose, viewerLink]);
   });
+  // An open figure takes its thumbnail's description in the new language.
+  window.siteLanguage.onChange(() => {
+    if (!viewer.hidden && lastTrigger) viewerImage.alt = lastTrigger.querySelector("img").alt;
+  });
 }
 
 function loadVisitorMap() {

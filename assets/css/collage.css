@@ -1530,6 +1530,8 @@
   --p-font-quote: "Crimson Pro", "Songti SC", "Noto Serif CJK SC", STSong, serif;
 }
 :root[data-style][lang|="zh"] :is(.hero-quote, .bio-highlight, .pub-note) { font-style: normal; }
+/* Short Chinese headings and captions balance their lines, so none ends on one character. */
+:root[data-style][lang|="zh"] :is(.timeline-content h3, .award-copy h3, .award-copy p, .award-selectivity > span, .site-copyright, .photo-credit) { text-wrap: balance; }
 
 /* Light appearance */
 :root[data-style][data-theme="light"] {
