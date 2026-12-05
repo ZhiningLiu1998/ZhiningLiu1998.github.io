@@ -1,5 +1,5 @@
 {
-  "source_sha256": "781233da9b0c1e30875195868ce6d9fd8c2e816cfa4f408f6e2b4c5fed08ca25",
+  "source_sha256": "1ac0ee23c4bdcb2a043bee47e424291542afd8859fa0ab337fb07b9214dc916b",
   "photo_count": 142,
   "cell_px": 128,
   "pillow_version": "12.2.0",
@@ -866,6 +866,10 @@
       "bytes": 239600,
       "sha256": "49abbe7849c2e5f2bbe05fe6dc2654253c7be537bedbf2b7a8d3fc35c92b6ce9"
     },
+    "collage-desktop-b6.webp": {
+      "bytes": 269982,
+      "sha256": "dce88b0fba35dbf0e90fc3d7d94d7d14d78b1abdb8a979a0bed434067b68e3de"
+    },
     "collage-desktop-b8.webp": {
       "bytes": 304630,
       "sha256": "0e312fc28c1559454eada9bff449c1db02af0852d71e2792330d45cf558445a0"
@@ -886,6 +890,10 @@
       "bytes": 244512,
       "sha256": "582ee06e456b0b9bb3cf046e970a7effee6819f8516703a4d7702701651c2217"
     },
+    "collage-mobile-b6.webp": {
+      "bytes": 278256,
+      "sha256": "74f343e8d4bd53e31b2d4c47ba81d9cd128a8adbb6854fe7cf6d49f34fa9de7e"
+    },
     "collage-mobile-b8.webp": {
       "bytes": 296754,
       "sha256": "dd3e1644dd858adbdbe4363ad90bd8beadceab29f1e4047286d95192b7a96888"
@@ -899,8 +907,8 @@
       "sha256": "5c9e96ebd46b8ed473eeb16fcd8471e5d37a577bd2540df39989272fd630dac8"
     },
     "data.js": {
-      "bytes": 8809,
-      "sha256": "a3d8445c8b1b29c2f1f4352d86cea2a6bd75d8f2e351139a836b6b18d8d3bf5a"
+      "bytes": 8944,
+      "sha256": "d20419cc2b7a7a64f8c0c3a8b7554d1a0eeb96d69869ea10fb2e2ef72d5f3465"
     }
   },
   "layouts": {

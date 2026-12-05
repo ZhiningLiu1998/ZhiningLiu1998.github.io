@@ -18,6 +18,11 @@
 
 html { scroll-behavior: smooth; }
 
+/* Bilingual copy: index.html writes it in both languages; <html lang>, set by
+   i18n.js, shows one version. */
+:root:not([lang|="zh"]) [data-lang="zh"],
+:root[lang|="zh"] [data-lang="en"] { display: none !important; }
+
 body {
   background: var(--bg);
   color: var(--text);
@@ -1035,22 +1040,6 @@ h1 {
 
 .fig-viewer-link:hover { color: #fff; }
 
-.fig-viewer-close {
-  background: transparent;
-  border: 0;
-  color: #fff;
-  cursor: pointer;
-  font-size: 26px;
-  line-height: 1;
-  opacity: 0.75;
-  padding: 10px;
-  position: absolute;
-  right: 22px;
-  top: 18px;
-  transition: opacity 0.2s ease;
-}
-
-.fig-viewer-close:hover { opacity: 1; }
 
 .pub-item.hidden { display: none; }
 
@@ -1311,7 +1300,7 @@ html:not(.js-ready) .pub-show-all { display: block; }
   line-height: 1.3;
 }
 
-.award-selectivity span {
+.award-selectivity > span {
   color: var(--muted);
   font-size: 12px;
   line-height: 1.4;
@@ -1488,21 +1477,44 @@ html:not(.js-ready) .pub-show-all { display: block; }
 
 .gallery-actions.visible { display: flex; }
 
+/*
+ * Photo viewer: the photo, as large as the window allows, on a dimmed backdrop,
+ * with the controls floating over it as glass panes: close at the top right,
+ * and previous, the caption and next together in one bar at the bottom. In a
+ * short window the photo takes the height and the arrows move to its sides.
+ * site.js fits the photo into the box inside the padding.
+ */
 .lightbox {
-  --lightbox-next-edge: 34px;
-  --lightbox-prev-edge: 34px;
+  --viewer-gap: 16px;
+  --viewer-control: 44px;
+  /* The room the controls take above, below and beside the photo. */
+  --viewer-top: calc(var(--viewer-gap) * 2 + var(--viewer-control));
+  --viewer-bottom: calc(var(--viewer-gap) * 2 + var(--viewer-control) + 8px);
+  --viewer-side: calc(var(--viewer-gap) * 3);
   align-items: center;
   background: rgba(0, 0, 0, 0.92);
   display: none;
-  flex-direction: column;
   inset: 0;
   justify-content: center;
+  padding: calc(var(--viewer-top) + env(safe-area-inset-top)) calc(var(--viewer-side) + env(safe-area-inset-right)) calc(var(--viewer-bottom) + env(safe-area-inset-bottom)) calc(var(--viewer-side) + env(safe-area-inset-left));
   position: fixed;
   z-index: 999;
 }
 
 .lightbox.active { display: flex; }
+.lightbox:focus { outline: none; }
 .lightbox.is-closing { pointer-events: none; }
+
+.lightbox img {
+  border-radius: 14px;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  display: block;
+  flex: none;
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
 
 /* The photo leaving during a switch: a copy laid over the one it replaces. */
 .lightbox img.lightbox-outgoing {
@@ -1511,112 +1523,172 @@ html:not(.js-ready) .pub-show-all { display: block; }
   position: absolute;
 }
 
-.lightbox img {
-  background: #fff;
-  /* Frame width is set by JS as a fixed ratio of the displayed photo size
-     (see applyProportionalFrame); the clamp is a fallback before JS runs. */
-  border: var(--frame-w, clamp(18px, 4.8vw, 36px)) solid #fff;
-  border-radius: 0;
-  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.36);
-  cursor: pointer;
-  max-height: min(80vh, calc(100vh - 120px));
-  max-width: 86vw;
-  object-fit: contain;
+/* Controls of the photo and figure viewers: 44px circles, the icon centred.
+   The viewers' backdrop is always dark, and so is their glass. */
+.lightbox,
+.fig-viewer {
+  --viewer-fill: rgba(40, 42, 50, 0.62);
+  --viewer-fill-hover: rgba(72, 74, 82, 0.74);
+  --viewer-edge: rgba(255, 255, 255, 0.14);
+  --viewer-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 10px 30px rgba(0, 0, 0, 0.32);
 }
 
-.lightbox img.portrait {
-  max-height: min(84vh, calc(100vh - 120px));
-  max-width: 82vw;
-}
-
-@media (max-width: 640px) {
-  .lightbox img,
-  .lightbox img.portrait {
-    border-width: 0;
-    max-height: calc(100vh - 110px);
-    max-width: 94vw;
-  }
-}
-
-.lightbox button {
-  background: transparent;
-  border: 0;
-  color: #fff;
-  cursor: pointer;
-  opacity: 0.78;
-  position: absolute;
-  transition: left 0.18s ease, opacity 0.2s ease, right 0.18s ease, transform 0.18s ease;
-  z-index: 1001;
-}
-
-.lightbox button:hover { opacity: 1; }
-
-.lightbox-close {
+.viewer-button {
   align-items: center;
+  appearance: none;
+  background-color: transparent;
+  border: 0;
   border-radius: 50%;
+  color: #f5f6f8;
+  cursor: pointer;
   display: inline-flex;
-  height: 54px;
-  font-size: 34px;
+  flex: none;
+  height: 44px;
   justify-content: center;
-  line-height: 1;
-  right: 36px;
-  top: 28px;
-  transform: scale(1);
-  width: 54px;
+  padding: 0;
+  transition: background-color 140ms ease, transform 140ms ease;
+  width: 44px;
 }
 
-.lightbox-prev,
-.lightbox-next {
-  font-size: 68px;
-  top: 50%;
-  transform: translateY(-50%) scale(1);
+.viewer-button svg {
+  display: block;
+  fill: none;
+  height: 20px;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+  width: 20px;
 }
 
-.lightbox-prev {
-  left: 18px;
+.viewer-glass {
+  background-color: var(--viewer-fill);
+  border: 1px solid var(--viewer-edge);
+  box-shadow: var(--viewer-shadow);
 }
 
-.lightbox-next {
-  right: 18px;
+/* Hover, the hint of what a click on the photo does, and a press. */
+@media (hover: hover) and (pointer: fine) {
+  .viewer-button:hover { background-color: rgba(255, 255, 255, 0.16); }
+  .viewer-glass.viewer-button:hover { background-color: var(--viewer-fill-hover); }
 }
 
-.lightbox.hint-prev .lightbox-prev,
+.lightbox:is(.hint-prev, .flash-prev) .lightbox-prev,
+.lightbox:is(.hint-next, .flash-next) .lightbox-next { background-color: rgba(255, 255, 255, 0.16); }
+.lightbox.hint-close .lightbox-close { background-color: var(--viewer-fill-hover); }
+
+.viewer-button:active,
+.viewer-button.arrow-flash,
 .lightbox.flash-prev .lightbox-prev,
-.lightbox.hint-next .lightbox-next,
-.lightbox.flash-next .lightbox-next {
-  opacity: 1;
-  transform: translateY(-50%) scale(1.6);
+.lightbox.flash-next .lightbox-next { transform: scale(0.92); }
+
+.viewer-button:focus-visible {
+  outline: 2px solid #bad4ff;
+  outline-offset: 2px;
 }
 
-.lightbox.hint-prev .lightbox-prev,
-.lightbox.flash-prev .lightbox-prev {
-  left: var(--lightbox-prev-edge, 18px);
+.lightbox-close,
+.fig-viewer-close {
+  position: absolute;
+  right: calc(var(--viewer-gap, 16px) + env(safe-area-inset-right));
+  top: calc(var(--viewer-gap, 16px) + env(safe-area-inset-top));
+  z-index: 1;
 }
 
-.lightbox.hint-next .lightbox-next,
-.lightbox.flash-next .lightbox-next {
-  right: var(--lightbox-next-edge, 18px);
-}
-
-.lightbox-prev:hover,
-.lightbox-prev.arrow-flash,
-.lightbox-next:hover,
-.lightbox-next.arrow-flash {
-  opacity: 1;
-  transform: translateY(-50%) scale(1.6);
-}
-
-.lightbox.hint-close .lightbox-close {
-  background: rgba(255, 255, 255, 0.14);
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.34), 0 10px 30px rgba(0, 0, 0, 0.38);
-  opacity: 1;
-  transform: scale(1.18);
+/* Centred by margins, so it may use the whole width before the caption shortens. */
+.lightbox-bar {
+  align-items: center;
+  border-radius: 999px;
+  bottom: calc(var(--viewer-gap) + env(safe-area-inset-bottom));
+  display: flex;
+  gap: 2px;
+  left: calc(var(--viewer-gap) + env(safe-area-inset-left));
+  margin-inline: auto;
+  padding: 3px;
+  position: absolute;
+  right: calc(var(--viewer-gap) + env(safe-area-inset-right));
+  width: fit-content;
+  z-index: 1;
 }
 
 .lightbox-caption {
-  color: rgba(255, 255, 255, 0.72);
-  font-size: 14px;
-  margin-top: 12px;
+  color: rgba(255, 255, 255, 0.94);
+  display: grid;
+  flex: 0 1 auto;
+  font-size: 13px;
+  line-height: 17px;
+  min-width: 0;
+  padding: 0 10px;
+  text-align: center;
+}
+
+.lightbox-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lightbox-count {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  line-height: 15px;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .lightbox {
+    --viewer-gap: 12px;
+    --viewer-side: 8px;
+  }
+  .lightbox img { border-radius: 10px; }
+}
+
+/* A short window, such as a phone on its side: the photo takes the height,
+   the arrows sit at its sides and the caption is one line below it. */
+@media (max-height: 500px) {
+  .lightbox {
+    --viewer-gap: 10px;
+    --viewer-top: 10px;
+    --viewer-bottom: 40px;
+    --viewer-side: calc(var(--viewer-gap) * 2 + var(--viewer-control));
+  }
+  .lightbox img { border-radius: 10px; }
+  .lightbox-bar { display: contents; }
+  .lightbox :is(.lightbox-prev, .lightbox-next, .lightbox-caption) {
+    background-color: var(--viewer-fill);
+    border: 1px solid var(--viewer-edge);
+    box-shadow: var(--viewer-shadow);
+    position: absolute;
+    z-index: 1;
+  }
+  /* Centred on the photo's box. */
+  .lightbox :is(.lightbox-prev, .lightbox-next) {
+    margin-top: calc(var(--viewer-control) / -2);
+    top: calc((100% + var(--viewer-top) - var(--viewer-bottom) + env(safe-area-inset-top) - env(safe-area-inset-bottom)) / 2);
+  }
+  .lightbox-prev { left: calc(var(--viewer-gap) + env(safe-area-inset-left)); }
+  .lightbox-next { right: calc(var(--viewer-gap) + env(safe-area-inset-right)); }
+  .lightbox-caption {
+    border-radius: 999px;
+    bottom: calc(7px + env(safe-area-inset-bottom));
+    display: flex;
+    gap: 8px;
+    left: calc(var(--viewer-side) + env(safe-area-inset-left));
+    margin-inline: auto;
+    padding: 3px 12px;
+    right: calc(var(--viewer-side) + env(safe-area-inset-right));
+    width: fit-content;
+  }
+  .lightbox-count { line-height: 17px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .viewer-button { transition: background-color 140ms ease; }
+  .viewer-button:active,
+  .viewer-button.arrow-flash,
+  .lightbox.flash-prev .lightbox-prev,
+  .lightbox.flash-next .lightbox-next { transform: none; }
 }
 
 .back-to-top {
@@ -1803,8 +1875,8 @@ footer {
     width: auto;
   }
   .award-selectivity strong { font-size: 15px; }
-  .award-selectivity span { font-size: 12px; }
-  .award-selectivity span::before { content: "· "; }
+  .award-selectivity > span { font-size: 12px; }
+  .award-selectivity > span::before { content: "· "; }
   .awards-note { text-align: left; }
   .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .back-to-top { bottom: 18px; right: 18px; }

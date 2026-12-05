@@ -24,7 +24,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageOps, ImageStat, features
 
 CELL = 128
 DISPLAY_CELL = 210
-BLURS = (0, 4, 8, 12, 20)
+BLURS = (0, 4, 6, 8, 12, 20)
 COLUMNS = {"desktop": 8, "mobile": 3}
 EXTRACT_GALLERY = """
 const fs = require("fs"), vm = require("vm");

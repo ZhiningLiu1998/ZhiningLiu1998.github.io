@@ -1,3 +1,12 @@
+// Tab and Shift+Tab move only between a dialog's controls.
+function keepFocusIn(event, controls) {
+  const index = controls.indexOf(document.activeElement);
+  const last = controls.length - 1;
+  if (event.shiftKey ? index > 0 : index > -1 && index < last) return;
+  event.preventDefault();
+  controls[event.shiftKey ? last : 0].focus();
+}
+
 function initNavigation() {
   const sections = Array.from(document.querySelectorAll("main section[id]"));
   const navLinks = Array.from(document.querySelectorAll(".nav-links a"));
@@ -149,6 +158,7 @@ function initHorizontalScrollHints() {
     });
     new ResizeObserver(updateScrollHints).observe(container);
     document.fonts?.ready.then(updateScrollHints);
+    window.siteLanguage.onChange(updateScrollHints);
     updateScrollHints();
   });
 }
@@ -216,6 +226,9 @@ function initProfileTooltips() {
   window.addEventListener("resize", () => {
     if (activePill) positionProfileTooltip(activePill);
   });
+  window.siteLanguage.onChange(() => {
+    if (activePill) positionProfileTooltip(activePill);
+  });
 }
 
 function initResearchPaperPopover() {
@@ -247,21 +260,22 @@ function initResearchPaperPopover() {
     popover.setAttribute("role", "dialog");
     popover.setAttribute("aria-labelledby", "researchPaperTitle");
     popover.innerHTML = `
-      <button class="research-paper-close" type="button" aria-label="Close paper details">
+      <button class="research-paper-close" type="button" data-i18n-aria-label="paper.close">
         <i class="fas fa-times" aria-hidden="true"></i>
       </button>
       <div class="research-paper-content">
         <div class="research-paper-venue"></div>
         <h3 id="researchPaperTitle"></h3>
-        <div class="paper-highlights research-paper-highlights" aria-label="Paper highlights" hidden></div>
-        <p class="research-paper-insight"><strong>Core insight</strong><span></span></p>
-        <div class="research-paper-topics" aria-label="Paper topics"></div>
+        <div class="paper-highlights research-paper-highlights" data-i18n-aria-label="paper.highlights" hidden></div>
+        <p class="research-paper-insight"><strong data-i18n="paper.insight"></strong><span></span></p>
+        <div class="research-paper-topics" data-i18n-aria-label="paper.topics"></div>
         <div class="research-paper-resources">
-          <strong>Resources</strong>
+          <strong data-i18n="paper.resources"></strong>
           <div class="research-paper-links"></div>
         </div>
       </div>
     `;
+    window.siteLanguage.apply(popover);
     document.body.appendChild(popover);
 
     const closeButton = popover.querySelector(".research-paper-close");
@@ -315,7 +329,7 @@ function initResearchPaperPopover() {
         anchor.href = link.url;
         anchor.target = "_blank";
         anchor.rel = "noopener noreferrer";
-        anchor.append(icon, link.label);
+        anchor.append(icon, window.siteLanguage.label(link.label));
         resourceLinks.appendChild(anchor);
       });
     }
@@ -344,10 +358,10 @@ function initResearchPaperPopover() {
       venue.textContent = paper.venue;
       title.textContent = paper.title;
       renderPaperHighlights(trigger.dataset.paperId);
-      insight.textContent = topicInsight;
+      insight.textContent = window.siteLanguage.insight(trigger.dataset.paperId, trigger.dataset.topicId, topicInsight);
       topics.replaceChildren(...paper.topics.map(topic => {
         const tag = document.createElement("span");
-        tag.textContent = topic;
+        tag.textContent = window.siteLanguage.label(topic);
         return tag;
       }));
       renderResourceLinks(paper.links);
@@ -416,6 +430,10 @@ function initResearchPaperPopover() {
     });
     window.addEventListener("resize", closeResearchPaper);
     window.addEventListener("scroll", closeResearchPaper, { passive: true });
+    // An open popover is written again in the new language.
+    window.siteLanguage.onChange(() => {
+      if (activeTrigger && !popover.hidden) showResearchPaper(activeTrigger);
+    });
   }
 }
 
@@ -426,9 +444,14 @@ function initPublicationFilter() {
   const pubShowAll = document.getElementById("pubShowAll");
   const maxCollapsedPapers = 10;
   const minDefaultFilterCount = 3;
+  const { t } = window.siteLanguage;
   let activePublicationFilter = "all";
   let publicationsExpanded = false;
   let publicationFiltersExpanded = false;
+  let filteredCount = 0;
+  let filterToggle = null;
+
+  const updatePaperButton = () => { pubShowAll.textContent = t("papers.all", { count: filteredCount }); };
 
   function getFilteredPublications(filter) {
     if (filter === "all") return pubItems;
@@ -453,7 +476,8 @@ function initPublicationFilter() {
 
     const shouldCollapse = filteredItems.length > maxCollapsedPapers && !publicationsExpanded;
     pubShowAll.classList.toggle("visible", shouldCollapse);
-    pubShowAll.textContent = `Show all ${filteredItems.length} papers`;
+    filteredCount = filteredItems.length;
+    updatePaperButton();
   }
 
   filterButtons.forEach(button => {
@@ -491,22 +515,29 @@ function initPublicationFilter() {
     });
   }
 
+  const filterToggleText = () => (publicationFiltersExpanded
+    ? t("tags.fewer")
+    : t("tags.more", { count: lowFrequencyFilterButtons.length }));
+
   if (lowFrequencyFilterButtons.length > 0) {
-    const filterToggle = document.createElement("button");
+    filterToggle = document.createElement("button");
     filterToggle.className = "filter-btn";
     filterToggle.type = "button";
     filterToggle.setAttribute("aria-expanded", "false");
-    filterToggle.textContent = `Show all tags (+${lowFrequencyFilterButtons.length})`;
+    filterToggle.textContent = filterToggleText();
     filterToggle.addEventListener("click", () => {
       setPublicationFiltersExpanded(!publicationFiltersExpanded);
       filterToggle.setAttribute("aria-expanded", String(publicationFiltersExpanded));
-      filterToggle.textContent = publicationFiltersExpanded
-        ? "Show fewer tags"
-        : `Show all tags (+${lowFrequencyFilterButtons.length})`;
+      filterToggle.textContent = filterToggleText();
     });
     pubFilter.appendChild(filterToggle);
     setPublicationFiltersExpanded(false);
   }
+
+  window.siteLanguage.onChange(() => {
+    updatePaperButton();
+    if (filterToggle) filterToggle.textContent = filterToggleText();
+  });
 
   pubShowAll.addEventListener("click", () => {
     publicationsExpanded = true;
@@ -526,12 +557,13 @@ function initGallery() {
   const galleryViewButtons = Array.from(document.querySelectorAll("[data-gallery-view]"));
   const lightbox = document.getElementById("lightbox");
   const lightboxImg = document.getElementById("lightboxImg");
-  const lightboxCaption = document.getElementById("lightboxCaption");
+  const lightboxTitle = lightbox.querySelector(".lightbox-title");
+  const lightboxCount = lightbox.querySelector(".lightbox-count");
+  const lightboxClose = document.getElementById("lightboxClose");
   const lightboxPrev = document.getElementById("lightboxPrev");
   const lightboxNext = document.getElementById("lightboxNext");
+  const { t } = window.siteLanguage;
   const galleryBatchSize = 10;
-  // White frame thickness as a fraction of the displayed photo's shorter side.
-  const lightboxFrameRatio = 0.04;
   const mobileGalleryQuery = window.matchMedia("(max-width: 640px)");
   function initialGalleryItemCount() {
     return mobileGalleryQuery.matches ? 10 : 20;
@@ -542,10 +574,16 @@ function initGallery() {
   let activeLightboxIndexes = [];
   let currentPhotoPosition = 0;
   let lightboxTouchStart = null;
-  let suppressNextLightboxClick = false;
+  // A browser may still send a click for a short swipe: a click soon after a
+  // swipe, before any new touch, is ignored.
+  let lightboxSwipedAt = -Infinity;
   let lightboxFeedbackTimer = null;
   let lightboxRequest = 0;
   let lightboxDimensions = null;
+  // What opened the viewer gets the focus back when it closes.
+  let lightboxOpener = null;
+  let galleryView = "location";
+  let locationTotal = 0;
   const displayPhotos = typeof galleryDisplay === "object" ? galleryDisplay : {};
   const photoCache = new Map();
   // Viewer motion: the overlay fades and the photo settles in when it opens; a
@@ -606,9 +644,10 @@ function initGallery() {
     return cached;
   }
 
+  // Focus coming back from the viewer loads nothing.
   function warmPhotoOnFocus(item, photo) {
     item.addEventListener("focus", () => {
-      if (item.matches(":focus-visible")) preparePhoto(photo);
+      if (item.matches(":focus-visible") && !lightbox.classList.contains("active")) preparePhoto(photo);
     });
   }
 
@@ -617,6 +656,11 @@ function initGallery() {
   }
 
   function updateLightboxNavHint(event) {
+    // Over a control, its own hover shows what a click does.
+    if (event.target.closest(".viewer-button, .lightbox-bar")) {
+      clearLightboxNavHint();
+      return;
+    }
     const imageBounds = lightboxImg.getBoundingClientRect();
     if (event.clientY < imageBounds.top || event.clientY > imageBounds.bottom) {
       lightbox.classList.remove("hint-prev", "hint-next");
@@ -722,6 +766,9 @@ function initGallery() {
       lightbox.classList.add("active");
       document.body.style.overflow = "hidden";
       fadeViewer(true);
+      if (!lightbox.contains(document.activeElement)) lightboxOpener = document.activeElement;
+      // A keyboard opening shows the ring on close, as on the card it came from.
+      lightboxClose.focus({ preventScroll: true, focusVisible: Boolean(lightboxOpener?.matches(":focus-visible")) });
     }
 
     function show(image, isFull) {
@@ -732,12 +779,11 @@ function initGallery() {
       entered = true;
       if (first && !opening && direction && lightboxImg.getAttribute("src")) slideOutCurrentPhoto(direction);
       lightboxDimensions = display || { width: image.naturalWidth, height: image.naturalHeight };
-      lightboxImg.classList.toggle("portrait", lightboxDimensions.height > lightboxDimensions.width);
-      lightboxImg.classList.toggle("landscape", lightboxDimensions.width >= lightboxDimensions.height);
       lightboxImg.src = image.src;
       lightboxImg.alt = photo.caption;
-      lightboxCaption.textContent = `${position + 1} / ${indexes.length} - ${photo.caption}`;
-      applyProportionalFrame();
+      lightboxTitle.textContent = photo.caption;
+      lightboxCount.textContent = `${position + 1} / ${indexes.length}`;
+      fitLightboxPhoto();
       if (first) bringInPhoto(opening ? 0 : direction);
     }
 
@@ -762,6 +808,11 @@ function initGallery() {
     lightboxRequest++;
     lightboxClosing = true;
     lightbox.classList.add("is-closing");
+    // The focus goes back where the viewer was opened, without scrolling.
+    const opener = lightboxOpener;
+    lightboxOpener = null;
+    if (opener?.isConnected) opener.focus({ preventScroll: true });
+    else if (lightbox.contains(document.activeElement)) document.activeElement.blur();
     clearLightboxNavHint();
     lightbox.classList.remove("flash-prev", "flash-next");
     stopPhotoMotion();
@@ -796,11 +847,8 @@ function initGallery() {
   }
 
   function handleLightboxClick(event) {
-    if (event.target.closest("button")) return;
-    if (suppressNextLightboxClick) {
-      suppressNextLightboxClick = false;
-      return;
-    }
+    if (event.target.closest(".viewer-button, .lightbox-bar")) return;
+    if (event.timeStamp - lightboxSwipedAt < 350) return;
     const imageBounds = lightboxImg.getBoundingClientRect();
     if (event.clientY < imageBounds.top || event.clientY > imageBounds.bottom) {
       closeLightbox();
@@ -811,8 +859,12 @@ function initGallery() {
     moveLightbox(direction);
   }
 
+  // A swipe can start anywhere on the viewer but its controls. A new touch is a
+  // new gesture: a click after it is the visitor's, not one left by the swipe.
   function startLightboxSwipe(event) {
-    if (event.touches.length !== 1) return;
+    lightboxTouchStart = null;
+    lightboxSwipedAt = -Infinity;
+    if (event.touches.length !== 1 || event.target.closest(".viewer-button, .lightbox-bar")) return;
     const touch = event.touches[0];
     lightboxTouchStart = { x: touch.clientX, y: touch.clientY };
   }
@@ -825,45 +877,27 @@ function initGallery() {
     lightboxTouchStart = null;
     if (Math.abs(deltaX) < 45 || Math.abs(deltaX) < Math.abs(deltaY) * 1.4) return;
     event.preventDefault();
-    suppressNextLightboxClick = true;
+    lightboxSwipedAt = event.timeStamp;
     const direction = deltaX < 0 ? 1 : -1;
     showLightboxNavFeedback(direction);
     moveLightbox(direction);
   }
 
-  function applyProportionalFrame() {
-    if (lightboxDimensions) {
-      // Reserve one size for the cached preview and the decoded display image.
-      const { width, height } = lightboxDimensions;
-      const mobile = mobileGalleryQuery.matches;
-      const portrait = height > width;
-      const frame = mobile ? 0 : Math.min(width, height) * lightboxFrameRatio;
-      const maxWidth = window.innerWidth * (mobile ? 0.94 : portrait ? 0.82 : 0.86);
-      const maxHeight = mobile ? window.innerHeight - 110
-        : Math.min(window.innerHeight * (portrait ? 0.84 : 0.8), window.innerHeight - 120);
-      const scale = Math.min(1, maxWidth / (width + 2 * frame), maxHeight / (height + 2 * frame));
-      lightboxImg.style.width = `${Math.round((width + 2 * frame) * scale)}px`;
-      lightboxImg.style.height = `${Math.round((height + 2 * frame) * scale)}px`;
-      lightboxImg.style.setProperty("--frame-w", `${frame * scale}px`);
-      return;
-    }
-    // Measure against the CSS fallback border, then set the frame as a fixed
-    // ratio of the displayed photo's shorter side so it scales with the image.
-    lightboxImg.style.removeProperty("--frame-w");
-    const shorter = Math.min(lightboxImg.clientWidth, lightboxImg.clientHeight);
-    if (shorter > 0) {
-      lightboxImg.style.setProperty("--frame-w", `${Math.round(shorter * lightboxFrameRatio)}px`);
-    }
+  // The photo fills the box inside the viewer's padding (site.css), at most at
+  // its own size; the cached preview and the larger copy get the same size.
+  function fitLightboxPhoto() {
+    if (!lightboxDimensions) return;
+    const style = getComputedStyle(lightbox);
+    const maxWidth = lightbox.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+    const maxHeight = lightbox.clientHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom);
+    const { width, height } = lightboxDimensions;
+    const scale = Math.min(1, maxWidth / width, maxHeight / height);
+    lightboxImg.style.width = `${Math.round(width * scale)}px`;
+    lightboxImg.style.height = `${Math.round(height * scale)}px`;
   }
 
-  lightboxImg.addEventListener("load", () => {
-    lightboxImg.classList.toggle("portrait", lightboxImg.naturalHeight > lightboxImg.naturalWidth);
-    lightboxImg.classList.toggle("landscape", lightboxImg.naturalWidth >= lightboxImg.naturalHeight);
-    applyProportionalFrame();
-  });
-
   window.addEventListener("resize", () => {
-    if (lightbox.classList.contains("active")) applyProportionalFrame();
+    if (lightbox.classList.contains("active")) fitLightboxPhoto();
   });
 
   function thumbnailSrc(src) {
@@ -881,15 +915,20 @@ function initGallery() {
   function updateGalleryButton() {
     const remainingImages = galleryPhotos.length - visibleGalleryCount;
     setGalleryActions(false, remainingImages > 0);
-    galleryShowMore.textContent = `Show ${galleryBatchSize} more (${remainingImages} remaining)`;
-    galleryShowAll.textContent = `Show all ${galleryPhotos.length} images`;
+    galleryShowMore.textContent = t("gallery.more", { count: galleryBatchSize, remaining: remainingImages });
+    galleryShowAll.textContent = t("gallery.all", { count: galleryPhotos.length });
   }
 
   function updateLocationButton(totalLocations) {
+    locationTotal = totalLocations;
     const hasHiddenLocations = visibleLocationCount < totalLocations;
     setGalleryActions(true, hasHiddenLocations);
-    galleryShowAllLocations.textContent = `Show all ${totalLocations} locations`;
+    galleryShowAllLocations.textContent = t("gallery.locations", { count: totalLocations });
   }
+
+  const imagesText = count => (count === 1 ? t("gallery.image") : t("gallery.images", { count }));
+  // A location card's photo count and years, from what the card keeps.
+  const cityMeta = span => `${imagesText(Number(span.dataset.count))} \u00b7 ${span.dataset.years}`;
 
   function visibleTimeIndexes() {
     return galleryPhotos.slice(0, visibleGalleryCount).map((_, index) => index);
@@ -1035,9 +1074,10 @@ function initGallery() {
       item.className = "gallery-item gallery-city-card";
       item.type = "button";
       const coverPhoto = galleryPhotos[group.indexes[0]];
-      const imageText = group.indexes.length === 1 ? "1 image" : `${group.indexes.length} images`;
       const regionText = group.regions.length > 0 ? `<span class="gallery-city-region">${group.regions.join(" / ")}</span>` : "";
-      item.innerHTML = `<img src="${thumbnailSrc(coverPhoto.src)}" alt="${group.location}" width="260" height="260" loading="eager" decoding="async" fetchpriority="low"><span class="gallery-city-label"><span class="gallery-city-title">${group.location}</span>${regionText}</span><span class="gallery-city-meta"><span>${imageText} &middot; ${formatYearRange(group.years)}</span></span>`;
+      item.innerHTML = `<img src="${thumbnailSrc(coverPhoto.src)}" alt="${group.location}" width="260" height="260" loading="eager" decoding="async" fetchpriority="low"><span class="gallery-city-label"><span class="gallery-city-title">${group.location}</span>${regionText}</span><span class="gallery-city-meta"><span data-count="${group.indexes.length}" data-years="${formatYearRange(group.years)}"></span></span>`;
+      const meta = item.querySelector("[data-count]");
+      meta.textContent = cityMeta(meta);
       item.addEventListener("click", () => openLightbox(lightboxIndexes.indexOf(group.indexes[0]), lightboxIndexes));
       warmPhotoOnFocus(item, coverPhoto);
       galleryGrid.appendChild(item);
@@ -1053,6 +1093,7 @@ function initGallery() {
   }
 
   function setGalleryView(view) {
+    galleryView = view;
     galleryViewButtons.forEach(button => {
       button.classList.toggle("active", button.dataset.galleryView === view);
     });
@@ -1081,19 +1122,27 @@ function initGallery() {
   });
   setGalleryView("location");
 
-  document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
+  // Labels change in place; no card or photo is rebuilt.
+  window.siteLanguage.onChange(() => {
+    if (galleryView === "location") updateLocationButton(locationTotal);
+    else updateGalleryButton();
+    galleryGrid.querySelectorAll(".gallery-city-meta [data-count]").forEach(span => { span.textContent = cityMeta(span); });
+  });
+
+  lightboxClose.addEventListener("click", closeLightbox);
   lightboxPrev.addEventListener("click", () => moveLightboxByArrow(-1, lightboxPrev));
   lightboxNext.addEventListener("click", () => moveLightboxByArrow(1, lightboxNext));
   lightbox.addEventListener("click", handleLightboxClick);
   lightbox.addEventListener("mousemove", updateLightboxNavHint);
   lightbox.addEventListener("mouseleave", clearLightboxNavHint);
-  lightboxImg.addEventListener("touchstart", startLightboxSwipe, { passive: true });
-  lightboxImg.addEventListener("touchend", finishLightboxSwipe, { passive: false });
+  lightbox.addEventListener("touchstart", startLightboxSwipe, { passive: true });
+  lightbox.addEventListener("touchend", finishLightboxSwipe, { passive: false });
   document.addEventListener("keydown", event => {
     if (!lightbox.classList.contains("active") || lightboxClosing) return;
     if (event.key === "Escape") closeLightbox();
     if (event.key === "ArrowLeft") moveLightbox(-1);
     if (event.key === "ArrowRight") moveLightbox(1);
+    if (event.key === "Tab") keepFocusIn(event, [lightboxClose, lightboxPrev, lightboxNext]);
   });
 }
 
@@ -1107,18 +1156,20 @@ function initPublicationFigures() {
   viewer.hidden = true;
   viewer.setAttribute("role", "dialog");
   viewer.setAttribute("aria-modal", "true");
-  viewer.setAttribute("aria-label", "Paper figure");
+  viewer.dataset.i18nAriaLabel = "figure.label";
   viewer.innerHTML = `
-    <button class="fig-viewer-close" type="button" aria-label="Close figure">
-      <i class="fas fa-times" aria-hidden="true"></i>
+    <button class="viewer-button viewer-glass fig-viewer-close" type="button" data-i18n-aria-label="figure.close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg>
     </button>
     <figure class="fig-viewer-frame">
       <img alt="">
       <figcaption><a class="fig-viewer-link" href=""></a></figcaption>
     </figure>
   `;
+  window.siteLanguage.apply(viewer);
   document.body.appendChild(viewer);
 
+  const viewerClose = viewer.querySelector(".fig-viewer-close");
   const viewerImage = viewer.querySelector("img");
   const viewerLink = viewer.querySelector(".fig-viewer-link");
   let lastTrigger = null;
@@ -1130,9 +1181,10 @@ function initPublicationFigures() {
     viewerImage.src = image.src;
     viewerImage.alt = image.alt;
     viewerLink.href = thumb.href;
-    viewerLink.textContent = title ? title.textContent : "View paper";
+    viewerLink.textContent = title ? title.textContent : window.siteLanguage.t("figure.paper");
     viewer.hidden = false;
     document.body.style.overflow = "hidden";
+    viewerClose.focus({ preventScroll: true });
   }
 
   function closeViewer() {
@@ -1159,6 +1211,7 @@ function initPublicationFigures() {
 
   document.addEventListener("keydown", event => {
     if (event.key === "Escape") closeViewer();
+    if (event.key === "Tab" && !viewer.hidden) keepFocusIn(event, [viewerClose, viewerLink]);
   });
 }
 
@@ -1173,11 +1226,16 @@ function loadVisitorMap() {
   script.async = true;
   script.src = "https://mapmyvisitors.com/map.js?cl=4c778e&w=a&t=tt&d=JaY55H1cvUyEKvmJh_8DQoXBW_Owoc6JErSgoPA1uhg&co=fcfeff&ct=808080&cmo=3acc3a&cmn=ff5353";
 
+  let unavailable = false;
   function showFallback() {
     if (!fallback) return;
-    fallback.textContent = "Visitor map temporarily unavailable";
+    unavailable = true;
+    fallback.textContent = window.siteLanguage.t("map.unavailable");
     fallback.style.display = "";
   }
+  window.siteLanguage.onChange(() => {
+    if (unavailable) fallback.textContent = window.siteLanguage.t("map.unavailable");
+  });
 
   const observer = new MutationObserver(() => {
     if (!mount.querySelector("#mapmyvisitors-widget")) return;

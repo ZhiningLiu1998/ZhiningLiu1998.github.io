@@ -766,7 +766,7 @@
 :root[data-style] .award-copy p { color: var(--p-muted); }
 :root[data-style] .award-selectivity { border-left: 0; }
 :root[data-style] .award-selectivity strong { color: var(--p-gold); }
-:root[data-style] .award-selectivity span,
+:root[data-style] .award-selectivity > span,
 :root[data-style] .awards-note { color: var(--p-muted); }
 
 /* Gallery */
@@ -859,6 +859,13 @@
   padding: 0 var(--p-gutter) calc(40px * var(--p-space));
 }
 
+:root[data-style] .photo-credit {
+  color: color-mix(in srgb, var(--p-muted) 82%, transparent);
+  font-size: 12.5px;
+  line-height: 1.5;
+  margin-top: 4px;
+}
+
 :root[data-style] footer > .container {
   max-width: calc(var(--p-container) - 2 * var(--p-gutter));
   padding: calc(26px * var(--p-space)) 24px;
@@ -915,7 +922,7 @@
 
   /* Award figures stay on one line; the description wraps. */
   :root[data-style] .award-selectivity strong { flex: none; white-space: nowrap; }
-  :root[data-style] .award-selectivity span { min-width: 0; }
+  :root[data-style] .award-selectivity > span { min-width: 0; }
   :root[data-style] .award-item { padding-block: calc(12px * var(--p-space)); }
 }
 
@@ -1069,6 +1076,10 @@
   width: 36px;
 }
 .site-control svg { fill: none; height: 18px; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.65; width: 18px; }
+/* The language button names the other language: EN, or the character for Chinese. */
+.language-mark { display: block; font: 650 12.5px/1 var(--p-font); letter-spacing: 0.02em; }
+.language-toggle:lang(en) .language-mark { text-box: trim-both cap alphabetic; }
+.language-toggle:lang(zh) .language-mark { font-size: 15px; font-weight: 550; letter-spacing: 0; }
 .site-control[hidden] { display: none; }
 @media (hover: hover) and (pointer: fine) {
   .site-control:hover { background: var(--p-chip-hover-bg); box-shadow: inset 0 1px 0 var(--p-control-rim), 0 4px 12px rgba(0, 0, 0, 0.1); }
@@ -1512,6 +1523,14 @@
   :root[data-style][data-layout="wide"] .gallery-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 
+/* Chinese: CJK fonts after the Latin ones, and no slanted (synthetic italic) Chinese. */
+:root[data-style][lang|="zh"] {
+  --p-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+  --p-font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+  --p-font-quote: "Crimson Pro", "Songti SC", "Noto Serif CJK SC", STSong, serif;
+}
+:root[data-style][lang|="zh"] :is(.hero-quote, .bio-highlight, .pub-note) { font-style: normal; }
+
 /* Light appearance */
 :root[data-style][data-theme="light"] {
   --p-canvas: #d4d6d8;
@@ -1823,4 +1842,36 @@
   top: 0;
   width: 100%;
   will-change: transform;
+}
+
+/*
+ * Behind the cards the photos are more blurred than between them. collage.js
+ * lays a card region under each section panel and the footer: a copy of the
+ * fixed backdrop with the stronger texture, clipped to the panel's rounded box.
+ * The host sits at the document origin, so the regions scroll with their
+ * panels. The research cards, outside the panels, blur the backdrop
+ * themselves: 10.4px over its 6px is about the regions' 12px.
+ */
+/* As wide as the window and clipped across, so a region never widens the page
+   (a phone turned and back would keep the wider layout). */
+.card-regions {
+  height: 0;
+  left: 0;
+  overflow-x: clip;
+  overflow-y: visible;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: -1;
+}
+.card-region {
+  background: var(--p-canvas);
+  clip-path: inset(0 round var(--region-radius, 0px));
+  position: absolute;
+}
+.card-region[hidden] { display: none; }
+:root[data-style] .interest-card::before {
+  -webkit-backdrop-filter: blur(10.4px);
+  backdrop-filter: blur(10.4px);
 }

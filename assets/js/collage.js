@@ -1,8 +1,9 @@
 /*
- * Collage design: light/dark appearance, the baked photo background and its
- * settings, card pointer feedback, keyboard focus around the sticky
- * navigation and visitor map scaling. Loaded in <head>, after
- * images/background/data.js, so the appearance applies before the first paint.
+ * Collage design: light/dark appearance and the language toggle, the baked
+ * photo background and its settings, card pointer feedback, keyboard focus
+ * around the sticky navigation and visitor map scaling. Loaded in <head>, after
+ * images/background/data.js and i18n.js, so the appearance applies before the
+ * first paint.
  */
 (() => {
   const root = document.documentElement;
@@ -11,8 +12,13 @@
   const finePointer = matchMedia("(hover: hover) and (pointer: fine)");
   const THEME_KEY = "homepage-appearance";
   const BACKGROUND_KEY = "homepage-collage-tuning";
-  const BLUR_LEVELS = background?.blurLevels?.length ? background.blurLevels : [8];
-  const DEFAULTS = { compact: 60, glass: 30, blur: 8, tilt: -12, speed: 0.65 };
+  const BLUR_LEVELS = background?.blurLevels?.length ? background.blurLevels : [6];
+  // blur is the background between the cards; behind the section panels it is
+  // at least CARD_BLUR (see the card regions below).
+  const DEFAULTS = { compact: 60, glass: 30, blur: 6, tilt: -12, speed: 0.65 };
+  const CARD_BLUR = 12;
+  // Saved tuning from before version 2 kept the old default blur, 8.
+  const SETTINGS_VERSION = 2;
   const RANGES = {
     compact: { min: 0, max: 100, step: 1 },
     glass: { min: 0, max: 100, step: 1 },
@@ -59,6 +65,7 @@
     try { saved = JSON.parse(read(BACKGROUND_KEY)); } catch {}
   }
   const nearestBlur = value => BLUR_LEVELS.reduce((best, level) => (Math.abs(level - value) < Math.abs(best - value) ? level : best));
+  if (saved && saved.version !== SETTINGS_VERSION && saved.blur === 8) saved.blur = DEFAULTS.blur;
   const settings = { ...DEFAULTS, blur: nearestBlur(DEFAULTS.blur) };
   if (typeof saved?.blur === "number" && Number.isFinite(saved.blur)) settings.blur = nearestBlur(saved.blur);
   Object.entries(RANGES).forEach(([key, range]) => {
@@ -77,17 +84,24 @@
   applyPageSettings();
 
   function saveSettings() {
-    store(BACKGROUND_KEY, JSON.stringify(motionChoice === null ? settings : { ...settings, motion: motionChoice }));
+    const values = { ...settings, version: SETTINGS_VERSION };
+    if (motionChoice !== null) values.motion = motionChoice;
+    store(BACKGROUND_KEY, JSON.stringify(values));
   }
 
-  // Background texture. Only the texture in use is loaded; it replaces the
-  // previous one once decoded, so a change of blur or layout never flashes.
-  let planes = [];
-  let textures = [];
-  let drifts = [];
+  // Background textures: two baked blur levels with one geometry and one drift.
+  // The fixed backdrop shows settings.blur; behind each section panel a card
+  // region (created below) shows the stronger cardBlur(). Only the textures in
+  // use are loaded, once each; a texture replaces the previous one only once
+  // decoded, so a change of blur or layout never flashes.
+  const cardBlur = () => nearestBlur(Math.max(CARD_BLUR, settings.blur));
+  const regionsWanted = () => cardBlur() !== settings.blur;
+  // One layer per plane: the backdrop's, then one per card region.
+  // { plane, texture, drift, panel, region, near, width }
+  const layers = [];
+  const art = { open: { shown: null, pending: null }, card: { shown: null, pending: null } };
   let period = 0;
-  let shown = null;
-  let pending = null;
+  let cardReady = false;
 
   function coverSize() {
     const width = Math.min(innerWidth, bandWidth());
@@ -102,61 +116,109 @@
 
   const displayScale = layout => (layout.displayCell || 210) / (layout.cell || 128);
 
-  function requestTexture() {
-    const layouts = background?.layouts;
-    if (!layouts?.desktop || !layouts.mobile) return;
-    const mobile = layouts.mobile;
-    const layout = coverSize().width <= mobile.width * displayScale(mobile) ? mobile : layouts.desktop;
-    const url = layout.files?.[String(settings.blur)];
-    if (!url || url === pending?.url || (!pending && url === shown?.url)) return;
+  function loadTexture(state, layout, level) {
+    const url = layout.files?.[String(level)];
+    if (!url || url === state.pending?.url || (!state.pending && url === state.shown?.url)) return;
     const request = { url, layout };
-    pending = request;
+    state.pending = request;
     const image = new Image();
     image.decoding = "async";
     image.fetchPriority = "low";
     image.src = url;
     image.decode().then(() => {
-      if (pending !== request) return;
-      pending = null;
-      shown = request;
+      if (state.pending !== request) return;
+      state.pending = null;
+      state.shown = request;
       applyTexture();
     }, () => {
-      if (pending === request) pending = null;
+      if (state.pending === request) state.pending = null;
     });
   }
 
-  function sizePlane() {
-    if (!planes.length) return;
-    const size = coverSize();
-    planes.forEach((plane, index) => {
-      plane.style.width = `${size.width}px`;
-      plane.style.height = `${size.height}px`;
-      plane.style.transform = `translate(-50%, -50%) rotate(${settings.tilt}deg)`;
-      textures[index].style.height = `${size.height + period}px`;
-    });
+  function requestTexture() {
+    const layouts = background?.layouts;
+    if (!layouts?.desktop || !layouts.mobile) return;
+    const mobile = layouts.mobile;
+    const layout = coverSize().width <= mobile.width * displayScale(mobile) ? mobile : layouts.desktop;
+    loadTexture(art.open, layout, settings.blur);
+    if (regionsWanted()) loadTexture(art.card, layout, cardBlur());
   }
+
+  // Every plane has the backdrop's height and centre, so the photos line up;
+  // a card region's plane only needs the width that covers its panel's column,
+  // kept to the same parity as the backdrop's so both centres fall on the same
+  // pixel. The panel width is the cached one, read while the panel is laid out.
+  function sizePlane(layer) {
+    const size = coverSize();
+    let width = size.width;
+    if (layer.panel) {
+      const angle = Math.abs(settings.tilt) * Math.PI / 180;
+      const column = Math.ceil(layer.width * Math.cos(angle) + innerHeight * Math.sin(angle)) + 2;
+      if (column < width) width = column + ((width - column) % 2);
+    }
+    layer.plane.style.width = `${width}px`;
+    layer.plane.style.height = `${size.height}px`;
+    layer.plane.style.transform = `translate(-50%, -50%) rotate(${settings.tilt}deg)`;
+    layer.texture.style.height = `${size.height + period}px`;
+  }
+  const sizePlanes = () => layers.forEach(sizePlane);
 
   function applyTexture() {
-    if (!shown || !textures.length) return;
-    const { layout, url } = shown;
-    const scale = displayScale(layout);
-    const height = layout.height * scale;
-    textures.forEach(texture => {
-      texture.style.backgroundImage = `url("${url}")`;
-      texture.style.backgroundSize = `${layout.width * scale}px ${height}px`;
+    const open = art.open.shown;
+    if (!open || !layers.length) return;
+    const card = art.card.shown;
+    const scale = displayScale(open.layout);
+    const height = open.layout.height * scale;
+    const size = `${open.layout.width * scale}px ${height}px`;
+    // Both textures must share the backdrop's geometry, or the regions wait.
+    cardReady = Boolean(regionsWanted() && card && card.layout === open.layout);
+    layers.forEach(layer => {
+      const url = layer.panel ? (cardReady ? card.url : null) : open.url;
+      if (!url) return;
+      layer.texture.style.backgroundImage = `url("${url}")`;
+      layer.texture.style.backgroundSize = size;
     });
     if (height !== period) {
       period = height;
-      drifts.forEach(drift => drift.cancel());
-      drifts = textures.map(texture => texture.animate(
-        [{ transform: "translate3d(0, 0, 0)" }, { transform: `translate3d(0, ${-period}px, 0)` }],
-        { duration: (period / DRIFT_SPEED) * 1000, iterations: Infinity },
-      ));
-      drifts.forEach(drift => { drift.playbackRate = settings.speed; });
-      updateMotion();
+      layers.forEach(layer => {
+        layer.drift?.cancel();
+        layer.drift = layer.texture.animate(
+          [{ transform: "translate3d(0, 0, 0)" }, { transform: `translate3d(0, ${-period}px, 0)` }],
+          { duration: (period / DRIFT_SPEED) * 1000, iterations: Infinity },
+        );
+        layer.drift.playbackRate = settings.speed;
+      });
     }
-    sizePlane();
-    planes.forEach(plane => plane.classList.add("is-ready"));
+    sizePlanes();
+    layers.forEach(layer => layer.plane.classList.add("is-ready"));
+    updateMotion();
+  }
+
+  // A region's drift copies the backdrop's: same playback rate and start
+  // time, so both planes stay aligned; a region away from the window pauses.
+  function followDrift(layer) {
+    const lead = layers[0]?.drift;
+    const drift = layer.drift;
+    if (!lead || !drift) return;
+    const shown = layer.near && cardReady;
+    layer.region.hidden = !shown;
+    drift.playbackRate = lead.playbackRate;
+    drift.currentTime = lead.currentTime;
+    if (!shown || lead.playState !== "running") {
+      drift.pause();
+      return;
+    }
+    drift.play();
+    if (lead.startTime !== null) drift.startTime = lead.startTime;
+    else whenReady(lead, () => { if (drift.playState === "running" && lead.startTime !== null) drift.startTime = lead.startTime; });
+  }
+
+  // Runs once the backdrop's drift is ready, unless that drift was replaced in the
+  // meantime: a cancelled drift (new texture size) rejects its ready promise.
+  function whenReady(lead, callback) {
+    lead.ready.then(() => {
+      if (layers[0]?.drift === lead) callback();
+    }, () => {});
   }
 
   const motionAllowed = () => motionChoice ?? !reducedMotion.matches;
@@ -165,10 +227,12 @@
 
   function updateMotion() {
     const running = motionAllowed() && !document.hidden && !overlayOpen();
-    drifts.forEach(drift => {
-      if (running) drift.play();
-      else drift.pause();
-    });
+    const lead = layers[0]?.drift;
+    if (lead) {
+      if (running) lead.play();
+      else lead.pause();
+    }
+    layers.slice(1).forEach(followDrift);
     if (!motionToggle) return;
     const label = motionAllowed() ? "Pause background" : "Play background";
     motionToggle.setAttribute("aria-label", label);
@@ -179,14 +243,70 @@
   requestTexture();
 
   document.addEventListener("DOMContentLoaded", () => {
+    const PLANE = '<div class="backdrop-plane"><div class="backdrop-texture"></div></div>';
     const backdrop = document.createElement("div");
     backdrop.className = "backdrop";
     backdrop.setAttribute("aria-hidden", "true");
-    backdrop.innerHTML = '<div class="backdrop-plane"><div class="backdrop-texture"></div></div>';
+    backdrop.innerHTML = PLANE;
     document.body.prepend(backdrop);
-    planes = [backdrop.firstElementChild];
-    textures = planes.map(plane => plane.firstElementChild);
-    sizePlane();
+    const backdropPlane = backdrop.firstElementChild;
+    layers.push({ plane: backdropPlane, texture: backdropPlane.firstElementChild, drift: null, panel: null });
+
+    // Card regions: behind each section panel and the footer, a copy of the
+    // fixed backdrop with the stronger texture, clipped to the panel's rounded
+    // box. The host sits at the document origin and each region in document
+    // coordinates, so a region scrolls with its panel while its backdrop stays
+    // fixed; scrolling runs no script. Panel boxes are read again only when a
+    // size changes (layout, language, filters, the gallery, fonts, the window).
+    // The research cards, outside the panels, blur their own backdrop (collage.css).
+    const regionHost = document.createElement("div");
+    regionHost.className = "card-regions";
+    regionHost.setAttribute("aria-hidden", "true");
+    backdrop.after(regionHost);
+    const panels = Array.from(document.querySelectorAll("main > section, footer > .container"));
+    const regionLayers = new Map();
+    panels.forEach(panel => {
+      const region = document.createElement("div");
+      region.className = "card-region";
+      region.hidden = true;
+      region.innerHTML = `<div class="backdrop">${PLANE}</div>`;
+      regionHost.append(region);
+      const plane = region.querySelector(".backdrop-plane");
+      const layer = { plane, texture: plane.firstElementChild, drift: null, panel, region, near: false, width: 0 };
+      layers.push(layer);
+      regionLayers.set(panel, layer);
+    });
+
+    function placeRegions() {
+      const origin = regionHost.getBoundingClientRect();
+      const boxes = panels.map(panel => ({ box: panel.getBoundingClientRect(), radius: getComputedStyle(panel).borderTopLeftRadius }));
+      panels.forEach((panel, index) => {
+        const { box, radius } = boxes[index];
+        const layer = regionLayers.get(panel);
+        const style = layer.region.style;
+        style.left = `${box.left - origin.left}px`;
+        style.top = `${box.top - origin.top}px`;
+        style.width = `${box.width}px`;
+        style.height = `${box.height}px`;
+        style.setProperty("--region-radius", radius);
+        if (layer.width !== box.width) {
+          layer.width = box.width;
+          sizePlane(layer);
+        }
+      });
+    }
+    const regionSizes = new ResizeObserver(placeRegions);
+    [document.querySelector("nav"), document.querySelector("main"), ...panels].forEach(element => element && regionSizes.observe(element));
+    const regionView = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        const layer = regionLayers.get(entry.target);
+        layer.near = entry.isIntersecting;
+        followDrift(layer);
+      });
+    }, { rootMargin: "256px 0px" });
+    panels.forEach(panel => regionView.observe(panel));
+
+    sizePlanes();
     applyTexture();
 
     const lightbox = document.getElementById("lightbox");
@@ -198,16 +318,19 @@
     const controls = document.createElement("div");
     controls.className = "site-appearance";
     controls.innerHTML = `
+      <button class="site-control language-toggle" type="button"><span class="language-mark"></span></button>
       <button class="site-control theme-toggle" type="button">
         <svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.6"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
         <svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 14.3A8.7 8.7 0 0 1 9.7 3.6a8.7 8.7 0 1 0 10.7 10.7Z"/></svg>
       </button>`;
     navInner.append(controls);
     const themeToggle = controls.querySelector(".theme-toggle");
+    const languageToggle = controls.querySelector(".language-toggle");
+    const { t } = window.siteLanguage;
 
     function updateThemeButton() {
       const dark = root.dataset.theme === "dark";
-      const label = dark ? "Switch to light appearance" : "Switch to dark appearance";
+      const label = t(dark ? "theme.light" : "theme.dark");
       themeToggle.setAttribute("aria-label", label);
       themeToggle.setAttribute("aria-pressed", String(dark));
       themeToggle.title = label;
@@ -233,6 +356,41 @@
       applyTheme(root.dataset.theme === "dark" ? "light" : "dark", true);
     });
     updateThemeButton();
+
+    // The language button names the other language, in that language.
+    const otherLanguage = () => (window.siteLanguage.current === "en" ? "zh" : "en");
+    function updateLanguageButton() {
+      const target = otherLanguage();
+      const label = t("language.switchTo", null, target);
+      languageToggle.lang = t("language.code", null, target);
+      languageToggle.setAttribute("aria-label", label);
+      languageToggle.title = label;
+      languageToggle.firstElementChild.textContent = t("language.mark", null, target);
+    }
+    languageToggle.addEventListener("click", () => {
+      keepReadingPosition(() => window.siteLanguage.set(otherLanguage(), true));
+    });
+    updateLanguageButton();
+
+    // A change that reflows the page (language, layout) keeps the content just
+    // below the navigation where it was.
+    function keepReadingPosition(change) {
+      const line = nav.getBoundingClientRect().bottom + 8;
+      const main = document.querySelector("main");
+      const footer = document.querySelector("footer");
+      let anchor = document.elementFromPoint(innerWidth / 2, line);
+      // Copy in one language is hidden by a switch; anchor what holds both.
+      anchor = anchor?.closest("[data-lang]")?.parentElement ?? anchor;
+      // Between two blocks, the next block is the anchor.
+      if (!anchor || anchor === main || !(main?.contains(anchor) || footer?.contains(anchor))) {
+        anchor = Array.from(document.querySelectorAll("main > *, footer")).find(element => element.getBoundingClientRect().bottom > line) ?? null;
+      }
+      const before = anchor?.getBoundingClientRect().top;
+      change();
+      if (!anchor) return;
+      const shift = anchor.getBoundingClientRect().top - before;
+      if (Math.abs(shift) >= 1) window.scrollBy({ top: shift, behavior: "instant" });
+    }
 
     reducedMotion.addEventListener("change", updateMotion);
     document.addEventListener("visibilitychange", updateMotion);
@@ -309,9 +467,14 @@
           panel.querySelector(`#background-${key}-value`).value = formatValue(key);
         });
         applyPageSettings();
-        sizePlane();
+        sizePlanes();
         requestTexture();
-        drifts.forEach(drift => drift.updatePlaybackRate(settings.speed));
+        applyTexture();
+        const lead = layers[0]?.drift;
+        if (lead && lead.playbackRate !== settings.speed) {
+          lead.updatePlaybackRate(settings.speed);
+          whenReady(lead, () => layers.slice(1).forEach(followDrift));
+        }
         if (remember) saveSettings();
       }
 
@@ -321,10 +484,12 @@
         layoutButtons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.layoutChoice === root.dataset.layout)));
       }
       layoutButtons.forEach(button => button.addEventListener("click", () => {
-        root.dataset.layout = button.dataset.layoutChoice;
-        applyLayout();
-        updateLayoutButtons();
-        sizePlane();
+        keepReadingPosition(() => {
+          root.dataset.layout = button.dataset.layoutChoice;
+          applyLayout();
+          updateLayoutButtons();
+        });
+        sizePlanes();
         requestTexture();
       }));
       updateLayoutButtons();
@@ -412,7 +577,7 @@
     }
     new ResizeObserver(updateNavOffset).observe(nav);
     window.addEventListener("resize", () => {
-      sizePlane();
+      sizePlanes();
       requestTexture();
       positionPanel();
     }, { passive: true });
@@ -510,6 +675,13 @@
     new MutationObserver(placeLens).observe(navLinks, { attributes: true, attributeFilter: ["class"], subtree: true });
     new ResizeObserver(placeLens).observe(navLinks);
     placeLens();
+
+    // A language switch changes the labels' widths but not always the row's.
+    window.siteLanguage.onChange(() => {
+      updateLanguageButton();
+      updateThemeButton();
+      placeLens();
+    });
 
     // Keyboard focus in the page: the sticky navigation can cover the focused
     // element, and the browser does not account for it. Scroll just enough to
