@@ -1097,7 +1097,8 @@
 .motion-toggle:not([data-state="paused"]) .motion-play,
 .motion-toggle[data-state="paused"] .motion-pause { display: none; }
 
-/* Language menu (collage.js): each language in its own name, the current one checked. */
+/* Language menu (collage.js): each language in its own name after its country's
+   ball, the current one checked. */
 .language-menu {
   background: var(--p-pop-solid);
   border: 1px solid var(--p-pop-border);
@@ -1129,16 +1130,17 @@
   cursor: pointer;
   display: flex;
   font: inherit;
-  gap: 16px;
-  justify-content: space-between;
+  gap: 10px;
   min-height: 36px;
   padding: 0 10px 0 12px;
   text-align: start;
 }
+.language-options button > span { flex: 1 1 auto; }
 .language-options button[aria-checked="true"] { color: var(--p-ink); font-weight: 650; }
-.language-options svg { fill: none; flex: 0 0 auto; height: 16px; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2; visibility: hidden; width: 16px; }
-.language-options button[aria-checked="true"]:not([data-state]) svg { visibility: visible; }
-.language-options button[data-state] svg { display: none; }
+.language-ball { flex: 0 0 auto; height: 20px; width: 20px; }
+.language-check { fill: none; flex: 0 0 auto; height: 16px; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2; visibility: hidden; width: 16px; }
+.language-options button[aria-checked="true"]:not([data-state]) .language-check { visibility: visible; }
+.language-options button[data-state] .language-check { display: none; }
 /* Loading: a turning ring in the check's place; a failed load: "!" there. */
 .language-options button[data-state]::after {
   border: 2px solid currentColor;

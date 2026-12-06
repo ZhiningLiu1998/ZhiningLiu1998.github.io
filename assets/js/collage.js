@@ -319,7 +319,7 @@
     controls.className = "site-appearance";
     controls.innerHTML = `
       <button class="site-control language-toggle" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="languageMenu" data-i18n-aria-label="language.label" data-i18n-title="language.label">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c-2.3 2.4-3.4 5.2-3.4 8.5s1.1 6.1 3.4 8.5c2.3-2.4 3.4-5.2 3.4-8.5S14.3 5.9 12 3.5Z"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2.5v2M2.8 5.5h9.4M10.6 5.5c-.9 3.7-3.3 6.4-7.4 7.8M4.4 7.8c1.6 2.5 4 4.3 7.4 5.4M12.4 21.2l4.6-11 4.6 11M14 17.4h6"/></svg>
       </button>
       <button class="site-control theme-toggle" type="button">
         <svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.6"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -359,10 +359,27 @@
     });
     updateThemeButton();
 
-    // The language menu names each language in that language and checks the
-    // current one. A language's file loads on its first choice (pointing at it
-    // or focusing it starts the load); the menu stays open until the language
-    // shows, or says it could not load. Closing the menu drops the choice.
+    // A ball in the colours of each language's country: its flag, drawn in a
+    // 24-unit square and shown as a circle, with eyes. The name labels the item.
+    const FLAGS = {
+      en: '<path fill="#B22234" d="M0 0h24v24H0z"/><path fill="#fff" d="M0 3.43h24v3.43H0zm0 6.86h24v3.43H0zm0 6.86h24v3.43H0z"/><path fill="#3C3B6E" d="M0 0h10.8v13.71H0z"/><g fill="#fff"><circle cx="6.2" cy="4.7" r="0.62"/><circle cx="9" cy="4.7" r="0.62"/><circle cx="4.6" cy="7.2" r="0.62"/><circle cx="7.4" cy="7.2" r="0.62"/><circle cx="10" cy="7.2" r="0.62"/><circle cx="6.2" cy="9.7" r="0.62"/><circle cx="9" cy="9.7" r="0.62"/></g>',
+      zh: '<path fill="#DE2910" d="M0 0h24v24H0z"/><path fill="#FFDE00" d="M6.6 4.5L7.21 6.37L9.17 6.37L7.58 7.52L8.19 9.38L6.6 8.23L5.01 9.38L5.62 7.52L4.03 6.37L5.99 6.37ZM9.65 5.37L10.08 4.87L9.75 4.31L10.35 4.57L10.78 4.08L10.72 4.73L11.32 4.98L10.68 5.13L10.63 5.78L10.29 5.22ZM11.06 6.56L11.65 6.27L11.56 5.63L12.01 6.1L12.6 5.81L12.3 6.39L12.75 6.86L12.11 6.74L11.8 7.32L11.71 6.67ZM11.09 8.48L11.74 8.46L11.92 7.83L12.15 8.44L12.8 8.42L12.29 8.82L12.51 9.44L11.97 9.07L11.45 9.48L11.63 8.85ZM9.72 9.7L10.33 9.93L10.74 9.42L10.71 10.07L11.32 10.3L10.69 10.47L10.66 11.13L10.3 10.58L9.67 10.75L10.08 10.24Z"/>',
+      "zh-TW": '<path fill="#FE0000" d="M0 0h24v24H0z"/><path fill="#000095" d="M0 0h12v12H0z"/><path fill="#fff" d="M7.6 4.5L8.14 5.57L9.15 4.92L9.08 6.12L10.28 6.05L9.63 7.06L10.7 7.6L9.63 8.14L10.28 9.15L9.08 9.08L9.15 10.28L8.14 9.63L7.6 10.7L7.06 9.63L6.05 10.28L6.12 9.08L4.92 9.15L5.57 8.14L4.5 7.6L5.57 7.06L4.92 6.05L6.12 6.12L6.05 4.92L7.06 5.57Z"/>',
+      ja: '<path fill="#fff" d="M0 0h24v24H0z"/><circle cx="12" cy="12" r="6.3" fill="#BC002D"/>',
+      ko: '<path fill="#fff" d="M0 0h24v24H0z"/><g transform="translate(12 12) rotate(33.69)"><circle r="4.6" fill="#0047A0"/><path fill="#CD2E3A" d="M-4.6 0A4.6 4.6 0 0 1 4.6 0A2.3 2.3 0 0 0 0 0A2.3 2.3 0 0 1 -4.6 0Z"/></g><g fill="#000"><path transform="rotate(303.69 12 12) translate(12 12)" d="M-1.8 -6.72h3.6v0.62h-3.6zM-1.8 -7.76h3.6v0.62h-3.6zM-1.8 -8.8h3.6v0.62h-3.6z"/><path transform="rotate(56.31 12 12) translate(12 12)" d="M-1.8 -6.72h1.5v0.62h-1.5zM0.3 -6.72h1.5v0.62h-1.5zM-1.8 -7.76h3.6v0.62h-3.6zM-1.8 -8.8h1.5v0.62h-1.5zM0.3 -8.8h1.5v0.62h-1.5z"/><path transform="rotate(123.69 12 12) translate(12 12)" d="M-1.8 -6.72h1.5v0.62h-1.5zM0.3 -6.72h1.5v0.62h-1.5zM-1.8 -7.76h1.5v0.62h-1.5zM0.3 -7.76h1.5v0.62h-1.5zM-1.8 -8.8h1.5v0.62h-1.5zM0.3 -8.8h1.5v0.62h-1.5z"/><path transform="rotate(236.31 12 12) translate(12 12)" d="M-1.8 -6.72h3.6v0.62h-3.6zM-1.8 -7.76h1.5v0.62h-1.5zM0.3 -7.76h1.5v0.62h-1.5zM-1.8 -8.8h3.6v0.62h-3.6z"/></g>',
+      fr: '<path fill="#0055A4" d="M0 0h8v24H0z"/><path fill="#fff" d="M8 0h8v24H8z"/><path fill="#EF4135" d="M16 0h8v24h-8z"/>',
+      de: '<path fill="#000" d="M0 0h24v8H0z"/><path fill="#DD0000" d="M0 8h24v8H0z"/><path fill="#FFCE00" d="M0 16h24v8H0z"/>',
+      es: '<path fill="#AA151B" d="M0 0h24v24H0z"/><path fill="#F1BF00" d="M0 6h24v12H0z"/>',
+      pt: '<path fill="#009C3B" d="M0 0h24v24H0z"/><path fill="#FFDF00" d="M12 3.6 21.8 12 12 20.4 2.2 12z"/><circle cx="12" cy="12" r="4.7" fill="#002776"/><path fill="none" stroke="#fff" stroke-width="0.85" d="M7.4 12.6Q12 9.2 16.7 12.2"/>',
+      ru: '<path fill="#fff" d="M0 0h24v8H0z"/><path fill="#0039A6" d="M0 8h24v8H0z"/><path fill="#D52B1E" d="M0 16h24v8H0z"/>',
+    };
+    const ball = code => code in FLAGS ? `<svg class="language-ball" viewBox="0 0 24 24" aria-hidden="true"><clipPath id="language-ball-${code}"><circle cx="12" cy="12" r="11"/></clipPath><g clip-path="url(#language-ball-${code})">${FLAGS[code]}</g><circle cx="12" cy="12" r="11" fill="none" stroke="#17161a" stroke-width="1.3"/><g fill="#fff" stroke="#17161a" stroke-width="0.9"><ellipse cx="10.6" cy="12" rx="2.05" ry="2.55"/><ellipse cx="15.9" cy="12" rx="2.05" ry="2.55"/></g></svg>` : "";
+
+    // The language menu names each language in that language, after its ball,
+    // and checks the current one. A language's file loads on its first choice
+    // (pointing at it or focusing it starts the load); the menu stays open
+    // until the language shows, or says it could not load. Closing the menu
+    // drops the choice.
     const menu = document.createElement("div");
     menu.className = "language-menu";
     menu.hidden = true;
@@ -370,8 +387,9 @@
       <div class="language-options" id="languageMenu" role="menu" data-i18n-aria-label="language.label">
         ${window.siteLanguage.languages.map(entry => `
           <button type="button" role="menuitemradio" tabindex="-1" lang="${entry.lang}" data-language="${entry.code}">
+            ${ball(entry.code)}
             <span>${entry.name}</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5.5 12.5 4.2 4.2 8.8-9.4"/></svg>
+            <svg class="language-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5.5 12.5 4.2 4.2 8.8-9.4"/></svg>
           </button>`).join("")}
       </div>
       <p class="language-status" role="status"></p>`;

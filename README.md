@@ -29,7 +29,7 @@ date. They also need Node.js and run without network access.
 
 ## Languages
 
-The page is in English by default. The globe button next to the appearance
+The page is in English by default. The language button next to the appearance
 toggle lists the languages, each in its own name, and remembers the choice;
 `?lang=<code>` in the address picks one for a link. The codes, names and files
 are in the `siteLanguages` block in the `<head>` of `index.html`, and
