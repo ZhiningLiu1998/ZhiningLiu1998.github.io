@@ -1137,7 +1137,7 @@
 }
 .language-options button > span { flex: 1 1 auto; }
 .language-options button[aria-checked="true"] { color: var(--p-ink); font-weight: 650; }
-.language-ball { flex: 0 0 auto; height: 20px; width: 20px; }
+.language-ball { flex: 0 0 auto; height: 24px; overflow: visible; width: 24px; }
 .language-check { fill: none; flex: 0 0 auto; height: 16px; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2; visibility: hidden; width: 16px; }
 .language-options button[aria-checked="true"]:not([data-state]) .language-check { visibility: visible; }
 .language-options button[data-state] .language-check { display: none; }
@@ -1164,6 +1164,32 @@
 @media (pointer: coarse) {
   .language-options button { min-height: 44px; }
 }
+/* The balls greet in turn as the menu opens, each blinks once a moment later,
+   and a ball hops when its language is pointed at or focused. All of it stops
+   while the background is paused or the page is out of view (collage.js). */
+@media (prefers-reduced-motion: no-preference) {
+  .language-ball { animation: language-hello 620ms calc(60ms + var(--ball) * 40ms); transform-origin: 50% 95%; }
+  .language-ball-body { transform-origin: 12px 22.9px; }
+  .language-ball-body.is-hopping { animation: language-hop 640ms; }
+  .language-ball-eyes { animation: language-blink 260ms calc(1.3s + var(--blink) * 270ms); transform-origin: 15px 11.2px; }
+  :root[data-motion="paused"] :is(.language-ball, .language-ball-body, .language-ball-eyes) { animation-play-state: paused; }
+}
+@keyframes language-hello {
+  16% { transform: translateY(0) rotate(0deg) scale(1.08, 0.9); }
+  38% { transform: translateY(-3px) rotate(-6deg) scale(0.95, 1.06); }
+  58% { transform: translateY(0) rotate(3deg) scale(1.07, 0.93); }
+  78% { transform: translateY(0) rotate(-1deg) scale(0.98, 1.02); }
+}
+@keyframes language-hop {
+  18%, 28% { transform: translateY(0) scale(1.1, 0.86); }
+  40% { animation-timing-function: ease-out; transform: translateY(-3px) scale(0.92, 1.1); }
+  52% { animation-timing-function: ease-in; transform: translateY(-4.4px) scale(1, 1); }
+  64% { animation-timing-function: ease-in; transform: translateY(-1.4px) scale(0.95, 1.07); }
+  72% { transform: translateY(0) scale(1.13, 0.85); }
+  84% { transform: translateY(0) scale(0.97, 1.03); }
+  92% { transform: translateY(0) scale(1.01, 0.99); }
+}
+@keyframes language-blink { 30%, 45% { transform: scaleY(0.1); } }
 @media (prefers-reduced-motion: reduce) {
   .language-menu { transition: none; }
   .language-options button[data-state="loading"]::after { animation: none; }

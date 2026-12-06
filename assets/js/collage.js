@@ -227,6 +227,7 @@
 
   function updateMotion() {
     const running = motionAllowed() && !document.hidden && !overlayOpen();
+    root.dataset.motion = running ? "running" : "paused";
     const lead = layers[0]?.drift;
     if (lead) {
       if (running) lead.play();
@@ -360,7 +361,8 @@
     updateThemeButton();
 
     // A ball in the colours of each language's country: its flag, drawn in a
-    // 24-unit square and shown as a circle, with eyes. The name labels the item.
+    // 24-unit square and fitted to a soft round body, a little different from
+    // ball to ball, with eyes. The name labels the item.
     const FLAGS = {
       en: '<path fill="#B22234" d="M0 0h24v24H0z"/><path fill="#fff" d="M0 3.43h24v3.43H0zm0 6.86h24v3.43H0zm0 6.86h24v3.43H0z"/><path fill="#3C3B6E" d="M0 0h10.8v13.71H0z"/><g fill="#fff"><circle cx="6.2" cy="4.7" r="0.62"/><circle cx="9" cy="4.7" r="0.62"/><circle cx="4.6" cy="7.2" r="0.62"/><circle cx="7.4" cy="7.2" r="0.62"/><circle cx="10" cy="7.2" r="0.62"/><circle cx="6.2" cy="9.7" r="0.62"/><circle cx="9" cy="9.7" r="0.62"/></g>',
       zh: '<path fill="#DE2910" d="M0 0h24v24H0z"/><path fill="#FFDE00" d="M6.6 4.5L7.21 6.37L9.17 6.37L7.58 7.52L8.19 9.38L6.6 8.23L5.01 9.38L5.62 7.52L4.03 6.37L5.99 6.37ZM9.65 5.37L10.08 4.87L9.75 4.31L10.35 4.57L10.78 4.08L10.72 4.73L11.32 4.98L10.68 5.13L10.63 5.78L10.29 5.22ZM11.06 6.56L11.65 6.27L11.56 5.63L12.01 6.1L12.6 5.81L12.3 6.39L12.75 6.86L12.11 6.74L11.8 7.32L11.71 6.67ZM11.09 8.48L11.74 8.46L11.92 7.83L12.15 8.44L12.8 8.42L12.29 8.82L12.51 9.44L11.97 9.07L11.45 9.48L11.63 8.85ZM9.72 9.7L10.33 9.93L10.74 9.42L10.71 10.07L11.32 10.3L10.69 10.47L10.66 11.13L10.3 10.58L9.67 10.75L10.08 10.24Z"/>',
@@ -373,7 +375,23 @@
       pt: '<path fill="#009C3B" d="M0 0h24v24H0z"/><path fill="#FFDF00" d="M12 3.6 21.8 12 12 20.4 2.2 12z"/><circle cx="12" cy="12" r="4.7" fill="#002776"/><path fill="none" stroke="#fff" stroke-width="0.85" d="M7.4 12.6Q12 9.2 16.7 12.2"/>',
       ru: '<path fill="#fff" d="M0 0h24v8H0z"/><path fill="#0039A6" d="M0 8h24v8H0z"/><path fill="#D52B1E" d="M0 16h24v8H0z"/>',
     };
-    const ball = code => code in FLAGS ? `<svg class="language-ball" viewBox="0 0 24 24" aria-hidden="true"><clipPath id="language-ball-${code}"><circle cx="12" cy="12" r="11"/></clipPath><g clip-path="url(#language-ball-${code})">${FLAGS[code]}</g><circle cx="12" cy="12" r="11" fill="none" stroke="#17161a" stroke-width="1.3"/><g fill="#fff" stroke="#17161a" stroke-width="0.9"><ellipse cx="10.6" cy="12" rx="2.05" ry="2.55"/><ellipse cx="15.9" cy="12" rx="2.05" ry="2.55"/></g></svg>` : "";
+    const SHAPES = [
+      "M23.1 13.2C23.2 15.2 22.2 18.1 21.1 19.7C20 21.2 18.6 21.7 16.4 22.2C14.1 22.7 9.7 23.1 7.4 22.7C5.2 22.3 3.7 21.4 2.7 19.8C1.6 18.3 1.3 15.3 1.4 13.2C1.4 11 2 8.7 3.1 7.2C4.3 5.6 6.3 4.3 8.4 3.8C10.4 3.3 13.4 3.5 15.5 4.1C17.6 4.6 19.6 5.7 20.9 7.2C22.1 8.7 23.1 11.1 23.1 13.2Z",
+      "M22.2 16.1C21.9 18.1 21.3 19.8 19.9 20.9C18.6 22.1 16.5 22.9 14.1 23.1C11.7 23.3 7.6 22.7 5.6 21.9C3.6 21.1 2.7 20 2 18.1C1.3 16.3 0.9 12.9 1.4 10.9C1.8 8.8 3.2 7.1 4.7 5.9C6.3 4.6 8.5 3.8 10.7 3.6C12.9 3.3 15.9 3.5 17.8 4.4C19.7 5.3 21.3 6.9 22 8.9C22.7 10.8 22.6 14.1 22.2 16.1Z",
+      "M22.3 18.3C21.6 20.1 20.5 21.3 18.5 22C16.5 22.8 12.4 22.9 10 22.7C7.6 22.6 5.4 22.1 4 21C2.5 19.9 1.7 18.2 1.4 16.2C1.2 14.2 1.5 11 2.3 9C3.1 7.1 4.4 5.5 6.3 4.5C8.1 3.5 11.2 2.9 13.4 3.2C15.5 3.4 17.8 4.6 19.2 5.9C20.7 7.2 21.8 8.9 22.3 11C22.8 13 22.9 16.4 22.3 18.3Z",
+      "M21.1 19.7C20 21.2 18.7 22 16.5 22.5C14.2 23 9.7 23.1 7.4 22.6C5.2 22.1 4 21.2 3 19.6C1.9 18 1.3 15.2 1.3 13.1C1.3 11 1.7 8.5 2.9 7C4.1 5.5 6.3 4.3 8.4 3.9C10.5 3.4 13.4 3.6 15.5 4.2C17.6 4.7 19.7 5.7 20.9 7.2C22.2 8.7 23 11.2 23 13.2C23 15.3 22.2 18.1 21.1 19.7Z",
+      "M20 21C18.6 22.1 16.4 22.7 14 22.8C11.6 22.9 7.7 22.5 5.6 21.8C3.6 21 2.4 20.1 1.7 18.3C1 16.4 0.8 12.9 1.3 10.8C1.8 8.8 3.3 7.2 4.9 6C6.4 4.8 8.6 3.8 10.7 3.6C12.9 3.3 16 3.5 17.8 4.4C19.7 5.3 21.2 7 21.9 8.9C22.7 10.9 22.7 14.2 22.4 16.2C22.1 18.2 21.4 19.9 20 21Z",
+      "M18.3 21.8C16.3 22.6 12.3 23 9.9 22.9C7.5 22.8 5.2 22.3 3.8 21.2C2.4 20 1.8 18.1 1.6 16.1C1.4 14.1 1.6 11 2.4 9C3.2 7.1 4.4 5.4 6.3 4.4C8.1 3.5 11.2 3 13.4 3.3C15.5 3.5 17.8 4.6 19.3 5.9C20.8 7.2 22.1 8.9 22.5 10.9C23 13 22.8 16.4 22.1 18.2C21.4 20 20.3 21 18.3 21.8Z",
+      "M16.6 22.8C14.3 23.3 9.7 23.1 7.4 22.6C5.2 22 4.2 21 3.1 19.5C2.1 17.9 1.3 15.2 1.2 13.1C1.2 11 1.7 8.5 2.9 7C4.1 5.5 6.3 4.4 8.5 3.9C10.6 3.4 13.5 3.4 15.6 4C17.7 4.5 19.7 5.6 20.9 7.2C22.1 8.7 22.6 11.2 22.6 13.3C22.7 15.4 22.1 18.1 21.1 19.7C20.1 21.3 18.9 22.3 16.6 22.8Z",
+      "M13.9 22.6C11.5 22.7 7.7 22.5 5.7 21.7C3.6 21 2.4 20.1 1.6 18.3C0.9 16.5 0.8 12.9 1.4 10.8C1.9 8.8 3.2 7.1 4.8 5.9C6.3 4.6 8.6 3.6 10.7 3.4C12.9 3.2 15.8 3.7 17.7 4.6C19.5 5.6 20.9 7.1 21.8 9C22.6 11 23 14.3 22.7 16.3C22.5 18.3 21.6 20.1 20.1 21.2C18.6 22.2 16.3 22.5 13.9 22.6Z",
+      "M9.9 23C7.5 22.9 5.2 22.3 3.8 21.2C2.4 20 1.8 18.1 1.6 16.1C1.3 14.1 1.4 10.9 2.2 8.9C3 7 4.5 5.4 6.4 4.5C8.2 3.6 11.2 3.4 13.4 3.6C15.5 3.8 17.9 4.5 19.4 5.8C21 7 22.4 8.8 22.8 10.9C23.2 12.9 22.7 16.3 21.9 18.1C21.2 19.9 20.2 20.8 18.2 21.6C16.2 22.5 12.3 23.1 9.9 23Z",
+      "M7.5 22.5C5.2 22 4 21.1 3 19.6C1.9 18 1.1 15.1 1.2 13.1C1.2 11 2 8.7 3.2 7.2C4.4 5.6 6.4 4.5 8.5 3.9C10.6 3.3 13.7 3.1 15.7 3.7C17.8 4.2 19.8 5.6 20.9 7.2C22 8.8 22.3 11.2 22.4 13.3C22.4 15.4 22.1 18.1 21.1 19.7C20.2 21.3 18.9 22.4 16.6 22.9C14.3 23.3 9.7 23.1 7.5 22.5Z",
+    ];
+    const ball = (code, index) => {
+      if (!(code in FLAGS)) return "";
+      const shape = SHAPES[index % SHAPES.length];
+      return `<svg class="language-ball" viewBox="0 0 24 24" aria-hidden="true" style="--ball: ${index}; --blink: ${index * 7 % 10}"><clipPath id="language-ball-${code}"><path d="${shape}"/></clipPath><g class="language-ball-body"><g clip-path="url(#language-ball-${code})"><g transform="matrix(.896 0 0 .8125 1.25 3.4)">${FLAGS[code]}</g><path fill-opacity=".16" fill-rule="evenodd" d="M0 0H24V24H0ZM.2 11.5a10.3 9.4 0 1 0 20.6 0a10.3 9.4 0 1 0-20.6 0Z"/></g><path d="${shape}" fill="none" stroke="#17161a" stroke-width="1.3"/><g class="language-ball-eyes" fill="#fff" stroke="#17161a" stroke-width=".85"><ellipse cx="12.6" cy="11.4" rx="2.6" ry="3.1"/><ellipse cx="17.4" cy="10.9" rx="2" ry="3" transform="rotate(8 17.4 10.9)"/></g></g></svg>`;
+    };
 
     // The language menu names each language in that language, after its ball,
     // and checks the current one. A language's file loads on its first choice
@@ -385,9 +403,9 @@
     menu.hidden = true;
     menu.innerHTML = `
       <div class="language-options" id="languageMenu" role="menu" data-i18n-aria-label="language.label">
-        ${window.siteLanguage.languages.map(entry => `
+        ${window.siteLanguage.languages.map((entry, index) => `
           <button type="button" role="menuitemradio" tabindex="-1" lang="${entry.lang}" data-language="${entry.code}">
-            ${ball(entry.code)}
+            ${ball(entry.code, index)}
             <span>${entry.name}</span>
             <svg class="language-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5.5 12.5 4.2 4.2 8.8-9.4"/></svg>
           </button>`).join("")}
@@ -456,6 +474,7 @@
       showLanguageState(null);
       if (menu.hidden) return;
       menu.hidden = true;
+      menu.querySelectorAll(".is-hopping").forEach(body => body.classList.remove("is-hopping"));
       languageToggle.setAttribute("aria-expanded", "false");
       if (restoreFocus) languageToggle.focus({ preventScroll: true });
     }
@@ -512,11 +531,18 @@
       });
     }
 
+    // Pointing at a language or focusing it also makes its ball hop once.
     languageItems.forEach(item => {
-      const prefetch = () => window.siteLanguage.load(item.dataset.language).catch(() => {});
-      item.addEventListener("pointerenter", prefetch);
-      item.addEventListener("focus", prefetch);
+      const point = () => {
+        window.siteLanguage.load(item.dataset.language).catch(() => {});
+        item.querySelector(".language-ball-body")?.classList.add("is-hopping");
+      };
+      item.addEventListener("pointerenter", point);
+      item.addEventListener("focus", point);
       item.addEventListener("click", () => chooseLanguage(item));
+    });
+    menu.addEventListener("animationend", event => {
+      if (event.animationName === "language-hop") event.target.classList.remove("is-hopping");
     });
 
     // Keys follow the menu button pattern: Enter, Space and the arrows open
