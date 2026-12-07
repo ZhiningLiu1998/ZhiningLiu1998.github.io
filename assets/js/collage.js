@@ -362,7 +362,7 @@
 
     // A ball in the colours of each language's country: its flag, drawn in a
     // 24-unit square and fitted to a soft round body, a little different from
-    // ball to ball, with eyes. The name labels the item.
+    // ball to ball, with round eyes of its own. The name labels the item.
     const FLAGS = {
       en: '<path fill="#B22234" d="M0 0h24v24H0z"/><path fill="#fff" d="M0 3.43h24v3.43H0zm0 6.86h24v3.43H0zm0 6.86h24v3.43H0z"/><path fill="#3C3B6E" d="M0 0h10.8v13.71H0z"/><g fill="#fff"><circle cx="6.2" cy="4.7" r="0.62"/><circle cx="9" cy="4.7" r="0.62"/><circle cx="4.6" cy="7.2" r="0.62"/><circle cx="7.4" cy="7.2" r="0.62"/><circle cx="10" cy="7.2" r="0.62"/><circle cx="6.2" cy="9.7" r="0.62"/><circle cx="9" cy="9.7" r="0.62"/></g>',
       zh: '<path fill="#DE2910" d="M0 0h24v24H0z"/><path fill="#FFDE00" d="M6.6 4.5L7.21 6.37L9.17 6.37L7.58 7.52L8.19 9.38L6.6 8.23L5.01 9.38L5.62 7.52L4.03 6.37L5.99 6.37ZM9.65 5.37L10.08 4.87L9.75 4.31L10.35 4.57L10.78 4.08L10.72 4.73L11.32 4.98L10.68 5.13L10.63 5.78L10.29 5.22ZM11.06 6.56L11.65 6.27L11.56 5.63L12.01 6.1L12.6 5.81L12.3 6.39L12.75 6.86L12.11 6.74L11.8 7.32L11.71 6.67ZM11.09 8.48L11.74 8.46L11.92 7.83L12.15 8.44L12.8 8.42L12.29 8.82L12.51 9.44L11.97 9.07L11.45 9.48L11.63 8.85ZM9.72 9.7L10.33 9.93L10.74 9.42L10.71 10.07L11.32 10.3L10.69 10.47L10.66 11.13L10.3 10.58L9.67 10.75L10.08 10.24Z"/>',
@@ -387,10 +387,26 @@
       "M9.9 23C7.5 22.9 5.2 22.3 3.8 21.2C2.4 20 1.8 18.1 1.6 16.1C1.3 14.1 1.4 10.9 2.2 8.9C3 7 4.5 5.4 6.4 4.5C8.2 3.6 11.2 3.4 13.4 3.6C15.5 3.8 17.9 4.5 19.4 5.8C21 7 22.4 8.8 22.8 10.9C23.2 12.9 22.7 16.3 21.9 18.1C21.2 19.9 20.2 20.8 18.2 21.6C16.2 22.5 12.3 23.1 9.9 23Z",
       "M7.5 22.5C5.2 22 4 21.1 3 19.6C1.9 18 1.1 15.1 1.2 13.1C1.2 11 2 8.7 3.2 7.2C4.4 5.6 6.4 4.5 8.5 3.9C10.6 3.3 13.7 3.1 15.7 3.7C17.8 4.2 19.8 5.6 20.9 7.2C22 8.8 22.3 11.2 22.4 13.3C22.4 15.4 22.1 18.1 21.1 19.7C20.2 21.3 18.9 22.4 16.6 22.9C14.3 23.3 9.7 23.1 7.5 22.5Z",
     ];
+    // Each language's look: where its eyes sit (toward the name, half way or
+    // at the reader, higher or lower), their size, tilt and spacing; the two
+    // never touch. [cx, cy, rx, ry, tilt] of the near and the far eye.
+    const EYES = {
+      en: [[11.79, 11.3, 2.6, 2.85, 0], [18.23, 11, 2.18, 2.74, 8]],
+      zh: [[11.14, 10.45, 2.6, 2.85, -8], [17.58, 9.65, 2.18, 2.74, 0]],
+      "zh-TW": [[11.64, 11.3, 2.6, 2.85, 10], [18.11, 11.9, 2.18, 2.74, 18]],
+      ja: [[8.07, 11.3, 2.85, 3.1, 0], [15.93, 11, 2.71, 3.04, 2]],
+      ko: [[10.88, 11.3, 2.4, 2.65, 0], [17.09, 11, 2.11, 2.57, 6]],
+      fr: [[8.32, 10.45, 2.6, 2.85, 0], [15.68, 10.15, 2.47, 2.79, 2]],
+      de: [[9.41, 10.45, 2.6, 2.85, -8], [15.96, 9.65, 2.29, 2.76, -2]],
+      es: [[9.43, 11.3, 2.85, 3.1, 0], [16.49, 11, 2.51, 3.01, 6]],
+      pt: [[12.24, 12.1, 2.6, 2.85, 0], [18.73, 11.8, 2.18, 2.74, 8]],
+      ru: [[8.62, 11.3, 2.6, 2.85, 0], [15.38, 11, 2.47, 2.79, 2]],
+    };
     const ball = (code, index) => {
       if (!(code in FLAGS)) return "";
       const shape = SHAPES[index % SHAPES.length];
-      return `<svg class="language-ball" viewBox="0 0 24 24" aria-hidden="true" style="--ball: ${index}; --blink: ${index * 7 % 10}"><clipPath id="language-ball-${code}"><path d="${shape}"/></clipPath><g class="language-ball-body"><g clip-path="url(#language-ball-${code})"><g transform="matrix(.896 0 0 .8125 1.25 3.4)">${FLAGS[code]}</g><path fill-opacity=".16" fill-rule="evenodd" d="M0 0H24V24H0ZM.2 11.5a10.3 9.4 0 1 0 20.6 0a10.3 9.4 0 1 0-20.6 0Z"/></g><path d="${shape}" fill="none" stroke="#17161a" stroke-width="1.3"/><g class="language-ball-eyes" fill="#fff" stroke="#17161a" stroke-width=".85"><ellipse cx="12.6" cy="11.4" rx="2.6" ry="3.1"/><ellipse cx="17.4" cy="10.9" rx="2" ry="3" transform="rotate(8 17.4 10.9)"/></g></g></svg>`;
+      const eyes = EYES[code].map(([cx, cy, rx, ry, tilt]) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}"${tilt ? ` transform="rotate(${tilt} ${cx} ${cy})"` : ""}/>`).join("");
+      return `<svg class="language-ball" viewBox="0 0 24 24" aria-hidden="true" style="--ball: ${index}; --blink: ${index * 7 % 10}"><clipPath id="language-ball-${code}"><path d="${shape}"/></clipPath><g class="language-ball-body"><g clip-path="url(#language-ball-${code})"><g transform="matrix(.896 0 0 .8125 1.25 3.4)">${FLAGS[code]}</g><path fill-opacity=".16" fill-rule="evenodd" d="M0 0H24V24H0ZM.2 11.5a10.3 9.4 0 1 0 20.6 0a10.3 9.4 0 1 0-20.6 0Z"/></g><path d="${shape}" fill="none" stroke="#17161a" stroke-width="1.3"/><g class="language-ball-eyes" fill="#fff" stroke="#17161a" stroke-width=".8">${eyes}</g></g></svg>`;
     };
 
     // The language menu names each language in that language, after its ball,
@@ -531,11 +547,13 @@
       });
     }
 
-    // Pointing at a language or focusing it also makes its ball hop once.
+    // Pointing at a language or focusing it also makes its ball hop once; a
+    // ball still greeting (its own animation pending or playing) only greets.
     languageItems.forEach(item => {
+      const ball = item.querySelector(".language-ball");
       const point = () => {
         window.siteLanguage.load(item.dataset.language).catch(() => {});
-        item.querySelector(".language-ball-body")?.classList.add("is-hopping");
+        if (ball && !ball.getAnimations().length) ball.querySelector(".language-ball-body").classList.add("is-hopping");
       };
       item.addEventListener("pointerenter", point);
       item.addEventListener("focus", point);

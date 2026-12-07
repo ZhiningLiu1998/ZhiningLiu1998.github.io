@@ -1157,6 +1157,8 @@
 @keyframes language-turn { to { transform: rotate(1turn); } }
 @media (hover: hover) and (pointer: fine) {
   .language-options button:hover { background: var(--p-hover); }
+  /* The light theme's shared hover is white, which the light menu hides. */
+  :root[data-theme="light"] .language-options button:hover { background: rgba(21, 23, 28, 0.06); }
 }
 .language-options button:focus-visible { outline: 2px solid var(--p-focus); outline-offset: -2px; }
 .language-status { color: var(--p-muted); font-size: 12px; font-weight: 500; line-height: 1.4; margin: 4px 10px 5px 12px; min-width: calc(100% - 22px); width: 0; }
@@ -1165,13 +1167,14 @@
   .language-options button { min-height: 44px; }
 }
 /* The balls greet in turn as the menu opens, each blinks once a moment later,
-   and a ball hops when its language is pointed at or focused. All of it stops
-   while the background is paused or the page is out of view (collage.js). */
+   and a ball that has greeted hops when its language is pointed at or focused.
+   All of it stops while the background is paused or the page is out of view
+   (collage.js). */
 @media (prefers-reduced-motion: no-preference) {
   .language-ball { animation: language-hello 620ms calc(60ms + var(--ball) * 40ms); transform-origin: 50% 95%; }
   .language-ball-body { transform-origin: 12px 22.9px; }
   .language-ball-body.is-hopping { animation: language-hop 640ms; }
-  .language-ball-eyes { animation: language-blink 260ms calc(1.3s + var(--blink) * 270ms); transform-origin: 15px 11.2px; }
+  .language-ball-eyes { animation: language-blink 260ms calc(1.3s + var(--blink) * 270ms); transform-box: fill-box; transform-origin: center; }
   :root[data-motion="paused"] :is(.language-ball, .language-ball-body, .language-ball-eyes) { animation-play-state: paused; }
 }
 @keyframes language-hello {
