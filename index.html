@@ -893,7 +893,7 @@
       <h2 class="section-title"><span data-i18n="fun-facts.fun-facts">Fun Facts</span></h2>
       <div class="fun-facts-grid">
         <div class="fun-fact"><span data-i18n="fun-facts.my-name-in-chinese-zhi-ning"><strong>🌿 My Name</strong><br>In Chinese, "Zhi Ning" has a gently feminine feeling: Zhi (芷) means fragrant herb, and Ning (宁) means peace and tranquility. Because of this name, some friends once expected to meet a cute girl before seeing me in person, and were mildly disappointed when reality arrived.</span></div>
-        <div class="fun-fact" style="position: relative"><a id="gamesEggLink" href="https://zhiningliu1998.github.io/coopa-games/" rel="nofollow" aria-label="Games" aria-haspopup="dialog" style="position: absolute; left: 18px; top: 16px; width: 1.4em; height: 1.65em"></a><span data-i18n="fun-facts.games-i-enjoy-nearly-every-kind"><strong>🎮 Games</strong><br>I enjoy nearly every kind of video game, although I am not necessarily good at them: shooters, strategy, 4X, role playing games, roguelikes, racing games, and more. Some of my favorites include Battlefield, Civilization, Stellaris, GTA, The Witcher, DiRT, Homeworld, Metro, BioShock, and Borderlands.</span></div>
+        <div class="fun-fact" style="position: relative"><a id="gamesEggLink" href="https://zhiningliu1998.github.io/games/" rel="nofollow" aria-label="Games" aria-haspopup="dialog" style="position: absolute; left: 18px; top: 16px; width: 1.4em; height: 1.65em"><span class="egg-hint" aria-hidden="true"><svg class="egg-hint__face" viewBox="0 0 28 28"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="14" cy="14" r="11"/><path d="M9 16.5q5 4.5 10 0"/></g><circle cx="10" cy="11" r="1.7" fill="currentColor"/><circle cx="18" cy="11" r="1.7" fill="currentColor"/></svg><span lang="en">Press start</span><span lang="zh-CN">按下开始</span><span class="egg-hint__point">👇</span></span></a><span data-i18n="fun-facts.games-i-enjoy-nearly-every-kind"><strong>🎮 Games</strong><br>I enjoy nearly every kind of video game, although I am not necessarily good at them: shooters, strategy, 4X, role playing games, roguelikes, racing games, and more. Some of my favorites include Battlefield, Civilization, Stellaris, GTA, The Witcher, DiRT, Homeworld, Metro, BioShock, and Borderlands.</span></div>
         <div class="fun-fact"><span data-i18n="fun-facts.making-things-making-things-look-nice"><strong>🎨 Making Things</strong><br>Making things look nice and organized makes me happy. That's why I make good paper figures, tables, and website. I also have a sleek desktop setup. In another life, I might be a designer or a professional organizer. Unfortunately, the former may soon be replaced by AI, while the latter probably still has some time.</span></div>
       </div>
     </section>
@@ -957,16 +957,74 @@
       padding: 8px 22px;
     }
     #gamesEgg .egg__enter:hover { opacity: 0.86; }
-    .egg [lang|="zh"], html:lang(zh) .egg [lang="en"] { display: none; }
-    html:lang(zh) .egg [lang|="zh"] { display: revert; }
+    .egg-hint {
+      align-items: center;
+      background: var(--p-ink, #17202a);
+      border-radius: 999px;
+      bottom: calc(100% + 9px);
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+      color: var(--p-canvas, #fff);
+      display: flex;
+      font-size: 13px;
+      font-weight: 600;
+      gap: 6px;
+      left: -8px;
+      line-height: 1;
+      opacity: 0;
+      padding: 7px 12px 7px 8px;
+      pointer-events: none;
+      position: absolute;
+      transform: translateY(5px) scale(0.92);
+      transform-origin: 18px 100%;
+      transition: opacity 0.16s ease, transform 0.22s cubic-bezier(0.2, 0.9, 0.3, 1.4), visibility 0s 0.16s;
+      visibility: hidden;
+      white-space: nowrap;
+      z-index: 3;
+    }
+    .egg-hint::after {
+      background: inherit;
+      border-radius: 2px;
+      bottom: -4px;
+      content: "";
+      height: 10px;
+      left: 13px;
+      position: absolute;
+      transform: rotate(45deg);
+      width: 10px;
+    }
+    .egg-hint__face { flex: none; height: 18px; width: 18px; }
+    .egg-hint__point { display: inline-block; font-size: 14px; }
+    #gamesEggLink:focus-visible .egg-hint {
+      opacity: 1;
+      transform: none;
+      transition-delay: 0s;
+      visibility: visible;
+    }
+    #gamesEggLink:focus-visible .egg-hint__face { animation: egg-nod 0.36s ease-in-out 0.2s 4 alternate; }
+    #gamesEggLink:focus-visible .egg-hint__point { animation: egg-point 0.42s ease-in-out 0.2s 6 alternate; }
+    @media (hover: hover) {
+      #gamesEggLink:hover .egg-hint {
+        opacity: 1;
+        transform: none;
+        transition-delay: 0s;
+        visibility: visible;
+      }
+      #gamesEggLink:hover .egg-hint__face { animation: egg-nod 0.36s ease-in-out 0.2s 4 alternate; }
+      #gamesEggLink:hover .egg-hint__point { animation: egg-point 0.42s ease-in-out 0.2s 6 alternate; }
+    }
+    :is(.egg, .egg-hint) [lang|="zh"], html:lang(zh) :is(.egg, .egg-hint) [lang="en"] { display: none; }
+    html:lang(zh) :is(.egg, .egg-hint) [lang|="zh"] { display: revert; }
     @keyframes egg-in { from { opacity: 0; transform: scale(0.9); } }
     @keyframes egg-peek { from { transform: translateY(100px); } }
     @keyframes egg-wave { to { transform: rotate(-34deg); } }
     @keyframes egg-pop { from { opacity: 0; transform: scale(0.2); } }
     @keyframes egg-bob { to { translate: 0 -5px; } }
     @keyframes egg-tilt { to { rotate: 16deg; } }
+    @keyframes egg-nod { to { transform: rotate(-14deg); } }
+    @keyframes egg-point { to { transform: translateY(3px); } }
     @media (prefers-reduced-motion: reduce) {
-      .egg, .egg * { animation: none !important; }
+      .egg, .egg *, .egg-hint * { animation: none !important; }
+      .egg-hint { transform: none; transition: none; }
     }
   </style>
   <dialog class="egg" id="gamesEgg" aria-labelledby="gamesEggTitle">
@@ -987,7 +1045,7 @@
       </div>
       <p class="egg__title" id="gamesEggTitle"><span lang="en">Psst, you found it!</span><span lang="zh-CN">嘘，被你发现了！</span></p>
       <p class="egg__text"><span lang="en">A secret door. Behind it: a few games I made.</span><span lang="zh-CN">这里有扇暗门，后面是我做的几款游戏。</span></p>
-      <a class="egg__enter" href="https://zhiningliu1998.github.io/coopa-games/" rel="nofollow" autofocus><span lang="en">Sneak in →</span><span lang="zh-CN">溜进去看看 →</span></a>
+      <a class="egg__enter" href="https://zhiningliu1998.github.io/games/" rel="nofollow" autofocus><span lang="en">Sneak in →</span><span lang="zh-CN">溜进去看看 →</span></a>
     </div>
   </dialog>
   <script>
