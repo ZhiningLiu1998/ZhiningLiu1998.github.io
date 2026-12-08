@@ -571,11 +571,28 @@
 :root[data-style] .timeline-content h3 a { color: inherit; }
 :root[data-style] .timeline-content h3 a:hover { color: var(--p-link-hover); }
 :root[data-style] .timeline-date { color: var(--p-muted); font-weight: 600; }
+/* Kept on one line: a date range, a venue button with the punctuation
+   around it. */
+:root[data-style] .nowrap { white-space: nowrap; }
 :root[data-style] .timeline-entry + .timeline-entry::before { background: var(--p-line); }
 :root[data-style] .timeline-detail strong { color: var(--p-ink); }
 /* A word longer than the column (a Russian or German compound on a phone)
    breaks instead of widening the page. */
 :root[data-style] .timeline-content { overflow-wrap: anywhere; }
+/* Phones: the logo sits beside the name and the details below take the full
+   width, so a longer language does not wrap in a narrow column beside it. */
+@media (max-width: 560px) {
+  :root[data-style] .timeline-item {
+    gap: 0 12px;
+    grid-template-columns: 48px minmax(0, 1fr);
+  }
+  :root[data-style] .timeline-content { display: contents; }
+  :root[data-style] .timeline-logo { height: 48px; width: 48px; }
+  :root[data-style] .timeline-logo img { max-height: 100%; max-width: 100%; }
+  :root[data-style] .timeline-content > h3 { margin-bottom: 0; }
+  :root[data-style] .timeline-content > :not(h3) { grid-column: 1 / -1; }
+  :root[data-style] .timeline-content > h3 + * { margin-top: 8px; }
+}
 
 /*
  * News: the list scrolls on the section panel itself, without a card of its
@@ -933,6 +950,32 @@
   :root[data-style] .award-selectivity strong { flex: none; white-space: nowrap; }
   :root[data-style] .award-selectivity > span { min-width: 0; }
   :root[data-style] .award-item { padding-block: calc(12px * var(--p-space)); }
+
+  /* The gallery's buttons stack, as wide as the longer one, instead of
+     squeezing side by side into tall ovals. */
+  :root[data-style] .gallery-actions.visible { display: grid; gap: 8px; justify-content: center; }
+}
+
+/* On a phone, upright or on its side, the publication filters scroll in one
+   row, as the navigation links do, instead of wrapping into rows that push
+   the papers a screen down in longer languages. The row reaches a little past
+   the text on both sides and fades there; padding gives focus rings and the
+   active filter's shadow room and lets the last filter clear the fade. */
+@media (pointer: coarse) and (max-width: 560px), (pointer: coarse) and (max-height: 500px) {
+  :root[data-style] .pub-filter {
+    --filter-bleed: 12px;
+    --filter-fade: 28px;
+    flex-wrap: nowrap;
+    margin: -4px calc(-1 * var(--filter-bleed)) calc(20px * var(--p-space) - 8px);
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--filter-bleed), #000 calc(100% - var(--filter-fade)), transparent);
+    mask-image: linear-gradient(to right, transparent, #000 var(--filter-bleed), #000 calc(100% - var(--filter-fade)), transparent);
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    padding: 4px var(--filter-fade) 8px var(--filter-bleed);
+    scrollbar-width: none;
+  }
+  :root[data-style] .pub-filter::-webkit-scrollbar { display: none; }
+  :root[data-style] .pub-filter .filter-btn { flex: none; white-space: nowrap; }
 }
 
 /* Dark appearance */
@@ -1034,6 +1077,9 @@
   padding: 9px;
 }
 :root[data-style][data-theme="dark"] .timeline-logo img { max-height: 100%; max-width: 100%; }
+@media (max-width: 560px) {
+  :root[data-style][data-theme="dark"] .timeline-logo { border-radius: 12px; padding: 6px; }
+}
 
 :root[data-style] {
   --p-light-wash: rgba(255, 255, 255, 0.72);
