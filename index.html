@@ -893,11 +893,118 @@
       <h2 class="section-title"><span data-i18n="fun-facts.fun-facts">Fun Facts</span></h2>
       <div class="fun-facts-grid">
         <div class="fun-fact"><span data-i18n="fun-facts.my-name-in-chinese-zhi-ning"><strong>🌿 My Name</strong><br>In Chinese, "Zhi Ning" has a gently feminine feeling: Zhi (芷) means fragrant herb, and Ning (宁) means peace and tranquility. Because of this name, some friends once expected to meet a cute girl before seeing me in person, and were mildly disappointed when reality arrived.</span></div>
-        <div class="fun-fact" style="position: relative"><a href="https://zhiningliu1998.github.io/coopa-games/" rel="nofollow" aria-label="Games" style="position: absolute; left: 18px; top: 16px; width: 1.4em; height: 1.65em"></a><span data-i18n="fun-facts.games-i-enjoy-nearly-every-kind"><strong>🎮 Games</strong><br>I enjoy nearly every kind of video game, although I am not necessarily good at them: shooters, strategy, 4X, role playing games, roguelikes, racing games, and more. Some of my favorites include Battlefield, Civilization, Stellaris, GTA, The Witcher, DiRT, Homeworld, Metro, BioShock, and Borderlands.</span></div>
+        <div class="fun-fact" style="position: relative"><a id="gamesEggLink" href="https://zhiningliu1998.github.io/coopa-games/" rel="nofollow" aria-label="Games" aria-haspopup="dialog" style="position: absolute; left: 18px; top: 16px; width: 1.4em; height: 1.65em"></a><span data-i18n="fun-facts.games-i-enjoy-nearly-every-kind"><strong>🎮 Games</strong><br>I enjoy nearly every kind of video game, although I am not necessarily good at them: shooters, strategy, 4X, role playing games, roguelikes, racing games, and more. Some of my favorites include Battlefield, Civilization, Stellaris, GTA, The Witcher, DiRT, Homeworld, Metro, BioShock, and Borderlands.</span></div>
         <div class="fun-fact"><span data-i18n="fun-facts.making-things-making-things-look-nice"><strong>🎨 Making Things</strong><br>Making things look nice and organized makes me happy. That's why I make good paper figures, tables, and website. I also have a sleek desktop setup. In another life, I might be a designer or a professional organizer. Unfortunately, the former may soon be replaced by AI, while the latter probably still has some time.</span></div>
       </div>
     </section>
   </main>
+
+  <style>
+    .egg {
+      background: var(--p-canvas, #fff);
+      border: 1px solid var(--p-line, #dfe7ef);
+      border-radius: 14px;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.32);
+      color: var(--p-text, #2f3a45);
+      margin: auto;
+      max-width: calc(100vw - 32px);
+      overflow: visible;
+      width: 340px;
+    }
+    .egg[open] { animation: egg-in 0.32s cubic-bezier(0.2, 0.9, 0.3, 1.2) backwards; }
+    .egg::backdrop { background: rgba(10, 14, 20, 0.5); }
+    .egg__inner { padding: 22px 26px 26px; text-align: center; }
+    .egg__close {
+      background: none;
+      border: 0;
+      border-radius: 50%;
+      color: var(--p-muted, #687789);
+      cursor: pointer;
+      font: inherit;
+      font-size: 22px;
+      height: 34px;
+      line-height: 1;
+      position: absolute;
+      right: 8px;
+      top: 8px;
+      width: 34px;
+    }
+    .egg__close:hover { color: var(--p-ink, #17202a); }
+    .egg__scene {
+      border-bottom: 3px solid var(--p-ink, #17202a);
+      color: var(--p-ink, #17202a);
+      height: 112px;
+      margin: 0 auto 16px;
+      overflow: hidden;
+      position: relative;
+      width: 170px;
+    }
+    .egg__figure { bottom: -20px; height: 124px; left: 7px; position: absolute; width: 156px; }
+    .egg__body { animation: egg-peek 0.7s cubic-bezier(0.3, 1.5, 0.5, 1) 0.15s backwards; }
+    .egg__arm { animation: egg-wave 0.34s ease-in-out 0.9s 6 alternate; transform-box: view-box; transform-origin: 60px 52px; }
+    .egg__emoji { font-size: 26px; line-height: 1; position: absolute; }
+    .egg__emoji--pad { animation: egg-pop 0.45s ease-out 1s backwards, egg-bob 0.8s ease-in-out 1.45s 4 alternate; left: 2px; top: 50px; }
+    .egg__emoji--party { animation: egg-pop 0.45s ease-out 1.2s backwards, egg-tilt 0.5s ease-in-out 1.65s 4 alternate; right: 2px; top: 8px; }
+    .egg__title { color: var(--p-ink, #17202a); font-size: 20px; font-weight: 700; line-height: 1.3; }
+    .egg__text { font-size: 15px; line-height: 1.6; margin: 6px 0 18px; }
+    #gamesEgg .egg__enter {
+      background: var(--p-ink, #17202a);
+      border-radius: 999px;
+      color: var(--p-canvas, #fff);
+      display: inline-block;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 8px 22px;
+    }
+    #gamesEgg .egg__enter:hover { opacity: 0.86; }
+    .egg [lang|="zh"], html:lang(zh) .egg [lang="en"] { display: none; }
+    html:lang(zh) .egg [lang|="zh"] { display: revert; }
+    @keyframes egg-in { from { opacity: 0; transform: scale(0.9); } }
+    @keyframes egg-peek { from { transform: translateY(100px); } }
+    @keyframes egg-wave { to { transform: rotate(-34deg); } }
+    @keyframes egg-pop { from { opacity: 0; transform: scale(0.2); } }
+    @keyframes egg-bob { to { translate: 0 -5px; } }
+    @keyframes egg-tilt { to { rotate: 16deg; } }
+    @media (prefers-reduced-motion: reduce) {
+      .egg, .egg * { animation: none !important; }
+    }
+  </style>
+  <dialog class="egg" id="gamesEgg" aria-labelledby="gamesEggTitle">
+    <div class="egg__inner">
+      <button class="egg__close" type="button" aria-label="Close">×</button>
+      <div class="egg__scene" aria-hidden="true">
+        <span class="egg__emoji egg__emoji--pad">🎮</span>
+        <span class="egg__emoji egg__emoji--party">🎉</span>
+        <svg class="egg__figure" viewBox="0 0 120 96" aria-hidden="true">
+          <g class="egg__body" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="60" cy="30" r="13"/>
+            <path d="M54.5 33.5q5.5 5 11 0"/>
+            <path d="M60 43v29M60 72 49 94M60 72l11 22M60 52 43 63"/>
+            <path class="egg__arm" d="M60 52 79 37"/>
+            <g fill="currentColor" stroke="none"><circle cx="55" cy="27" r="1.9"/><circle cx="65" cy="27" r="1.9"/></g>
+          </g>
+        </svg>
+      </div>
+      <p class="egg__title" id="gamesEggTitle"><span lang="en">Psst, you found it!</span><span lang="zh-CN">嘘，被你发现了！</span></p>
+      <p class="egg__text"><span lang="en">A secret door. Behind it: a few games I made.</span><span lang="zh-CN">这里有扇暗门，后面是我做的几款游戏。</span></p>
+      <a class="egg__enter" href="https://zhiningliu1998.github.io/coopa-games/" rel="nofollow" autofocus><span lang="en">Sneak in →</span><span lang="zh-CN">溜进去看看 →</span></a>
+    </div>
+  </dialog>
+  <script>
+    (() => {
+      const link = document.getElementById("gamesEggLink");
+      const egg = document.getElementById("gamesEgg");
+      if (!link || !egg || !egg.showModal) return;
+      link.addEventListener("click", event => {
+        if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        egg.showModal();
+      });
+      egg.addEventListener("click", event => {
+        if (event.target === egg || event.target.closest(".egg__close")) egg.close();
+      });
+    })();
+  </script>
 
   <button class="back-to-top" id="backToTop" aria-label="Back to top" data-i18n-aria-label="aria.back-to-top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
 
