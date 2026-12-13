@@ -58,3 +58,13 @@ are in the `siteLanguages` block in the `<head>` of `index.html`, and
 With `data-preview` on `<html>`, the page adds a background tuning panel and a
 play/pause button, which save their own settings. Without it, the page uses the
 fixed defaults in `assets/js/collage.js` and ignores saved tuning settings.
+
+## Emoji
+
+Emoji show as images from [Twemoji](https://github.com/jdecked/twemoji)
+17.0.3, so they look the same on systems without an emoji font. The SVGs in
+`assets/emoji/` are unchanged copies from `assets/svg/` of tag `v17.0.3`, only
+those the page uses, named by code point without U+FE0F. Twemoji graphics are
+copyright 2014-2021 Twitter and 2022-present Jason Sofonia & Justine De Caires,
+licensed under CC-BY 4.0 (`assets/emoji/LICENSE-GRAPHICS`). Write an emoji as
+`<img class="emoji" src="assets/emoji/1f389.svg" alt="🎉">`.

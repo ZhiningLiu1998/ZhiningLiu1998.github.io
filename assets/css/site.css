@@ -217,6 +217,14 @@ h1 {
   white-space: nowrap;
 }
 
+/* A line may end before the logo: Firefox finds no break before a no-wrap
+   link that follows Chinese or Japanese punctuation such as "、". */
+.collaboration-note a:has(.inline-logo)::before {
+  content: " ";
+  font-size: 0;
+  white-space: normal;
+}
+
 .collaboration-emphasis {
   font-weight: 600;
 }
@@ -236,6 +244,13 @@ h1 {
 .inline-logo-seal {
   height: 1.15em;
   vertical-align: -0.24em;
+}
+
+/* Twemoji (assets/emoji/) in place of emoji characters, whose fonts vary. */
+.emoji {
+  height: 1.1em;
+  vertical-align: -0.2em;
+  width: 1.1em;
 }
 
 .collaboration-contact {
