@@ -1,0 +1,38 @@
+{
+  "id": "sewing-machine",
+  "uid": "58de43d2ae934e12a116ae6af412ab50",
+  "file": "models/sewing-machine/model.glb",
+  "size": [
+    0.41988622899055483,
+    0.3203447321553661,
+    0.1506577469479035
+  ],
+  "min": [
+    -0.20993549846076967,
+    -0.000006383171150758926,
+    -0.07531693222982633
+  ],
+  "max": [
+    0.20995073052978516,
+    0.3203383489842153,
+    0.07534081471807716
+  ],
+  "frontYaw": 0,
+  "triangles": 2870,
+  "sourceTriangles": 2870,
+  "source": "harbor/assets/models/58de43d2ae934e12a116ae6af412ab50/source.glb",
+  "sourceBytes": 762504,
+  "bytes": 74960,
+  "origin": [
+    -0.1275,
+    0.377,
+    0.0075
+  ],
+  "scale": 0.0614,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

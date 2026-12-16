@@ -1,0 +1,40 @@
+{
+  "id": "house-gassho",
+  "uid": "f94da738aefc4674ab2062df5c01cd43",
+  "placementId": "gassho",
+  "file": "models/house-gassho/model.glb",
+  "size": [
+    10.157683345196224,
+    10.999797008151694,
+    11.501323854977924
+  ],
+  "min": [
+    -5.078841672598112,
+    0.00009040343698885067,
+    -5.7506619274688475
+  ],
+  "max": [
+    5.078841672598112,
+    10.999887411588682,
+    5.750661927509077
+  ],
+  "frontYaw": 1.5707963267948966,
+  "triangles": 31838,
+  "sourceTriangles": 31838,
+  "source": "country/assets/models/f94da738aefc4674ab2062df5c01cd43/source.glb",
+  "sourceBytes": 121247132,
+  "bytes": 14717172,
+  "origin": [
+    -0.00005811822120449506,
+    -196.90158416355445,
+    -1.8389342250940786
+  ],
+  "scale": 0.00944,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Thatched roof alpha blending changed to alpha testing",
+    "Original window triangles separated for timed warm interior lighting; paper material corrected"
+  ]
+}

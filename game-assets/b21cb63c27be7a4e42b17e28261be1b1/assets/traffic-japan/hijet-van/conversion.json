@@ -1,0 +1,23 @@
+{
+  "id": "hijet-van",
+  "source": "tokyo/sources/models/hijet-van/source.glb",
+  "sourceBytes": 13866756,
+  "outputBytes": 3071984,
+  "triangles": 43508,
+  "textures": 17,
+  "meshSplits": [],
+  "transformations": [
+    "source geometry retained",
+    "source node poses corrected and specified background nodes excluded",
+    "moving parts separated with their original UVs",
+    "textures capped at 1024 and encoded WebP quality 92",
+    "meshopt compression"
+  ],
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ]
+}

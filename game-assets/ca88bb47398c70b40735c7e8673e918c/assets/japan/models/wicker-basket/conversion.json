@@ -1,0 +1,39 @@
+{
+  "id": "wicker-basket",
+  "uid": "wicker_basket_01",
+  "file": "models/wicker-basket/model.glb",
+  "size": [
+    0.3829997032880783,
+    0.11741178684434789,
+    0.29393272312342617
+  ],
+  "min": [
+    -0.19115770709514618,
+    0.00008136289317659667,
+    -0.14636478034585462
+  ],
+  "max": [
+    0.19184199619293213,
+    0.11749314973752448,
+    0.14756794277757154
+  ],
+  "frontYaw": 0,
+  "triangles": 2476,
+  "sourceTriangles": 22276,
+  "source": "harbor/assets/polyhaven/wicker_basket_01/wicker_basket_01.gltf",
+  "sourceBytes": 2792,
+  "bytes": 99880,
+  "origin": [
+    -0.0005,
+    -0.001,
+    -0.0005
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

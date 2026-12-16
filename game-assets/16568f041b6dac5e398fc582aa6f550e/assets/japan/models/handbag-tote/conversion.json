@@ -1,0 +1,37 @@
+{
+  "id": "handbag-tote",
+  "uid": "c79e728aab9042aea6865889a130ab5f",
+  "file": "models/handbag-tote/model.glb",
+  "size": [
+    0.39887448540185594,
+    0.433769878924492,
+    0.124132832124982
+  ],
+  "min": [
+    -0.1994672579272921,
+    -0.000004018753007761777,
+    -0.06208545340216337
+  ],
+  "max": [
+    0.19940722747456383,
+    0.4337658601714842,
+    0.062047378722818625
+  ],
+  "frontYaw": 0,
+  "triangles": 36660,
+  "sourceTriangles": 36660,
+  "source": "tokyo/sources/models/handbag-tote/source.glb",
+  "sourceBytes": 17632348,
+  "bytes": 520244,
+  "origin": [
+    0.084,
+    -2.816,
+    1.839
+  ],
+  "scale": 0.069,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

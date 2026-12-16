@@ -1,0 +1,38 @@
+{
+  "id": "public-phone",
+  "uid": "ef8e005698264e48a7ba28e5738e6d7f",
+  "file": "models/public-phone/model.glb",
+  "size": [
+    0.5998072895587727,
+    1.6688360494626566,
+    0.488253582885645
+  ],
+  "min": [
+    -0.2999036376680314,
+    6.192824031359123e-13,
+    -0.24412681540039824
+  ],
+  "max": [
+    0.2999036518907413,
+    1.668836049463276,
+    0.24412676748524678
+  ],
+  "frontYaw": 0,
+  "triangles": 15632,
+  "sourceTriangles": 15632,
+  "source": "tokyo/sources/models/public-phone/source.glb",
+  "sourceBytes": 32749284,
+  "bytes": 2294544,
+  "origin": [
+    -0.023397751403008454,
+    -0.00702681242532055,
+    0.00510588536498463
+  ],
+  "scale": 1.08,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Two source company labels replaced by adjacent panel paint; author attribution retained"
+  ]
+}

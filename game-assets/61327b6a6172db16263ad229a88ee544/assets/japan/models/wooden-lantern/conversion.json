@@ -1,0 +1,39 @@
+{
+  "id": "wooden-lantern",
+  "uid": "wooden_lantern_01",
+  "file": "models/wooden-lantern/model.glb",
+  "size": [
+    0.22102178383685556,
+    0.5296491321619107,
+    0.23370716107610906
+  ],
+  "min": [
+    -0.11049592370200856,
+    -0.0003751046592369578,
+    -0.11653464414203292
+  ],
+  "max": [
+    0.110525860134847,
+    0.5292740275026737,
+    0.11717251693407613
+  ],
+  "frontYaw": 0,
+  "triangles": 2877,
+  "sourceTriangles": 8321,
+  "source": "harbor/assets/polyhaven/wooden_lantern_01/wooden_lantern_01.gltf",
+  "sourceBytes": 9540,
+  "bytes": 123192,
+  "origin": [
+    0,
+    -0.011,
+    0.0065
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

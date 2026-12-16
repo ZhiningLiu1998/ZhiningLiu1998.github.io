@@ -1,0 +1,38 @@
+{
+  "id": "crane-mobile",
+  "uid": "d4d582ebd707426f93f1f5a9cdd0ce03",
+  "file": "models/crane-mobile/model.glb",
+  "size": [
+    7.242365678348392,
+    28.73528942315872,
+    33.18403903404828
+  ],
+  "min": [
+    -3.8908490380881773,
+    -0.08383006632305223,
+    -6.697948327935963
+  ],
+  "max": [
+    3.351516640260215,
+    28.651459356835666,
+    26.486090706112318
+  ],
+  "frontYaw": 0,
+  "triangles": 98548,
+  "sourceTriangles": 255362,
+  "source": "harbor/assets/models/d4d582ebd707426f93f1f5a9cdd0ce03/source.glb",
+  "sourceBytes": 41702544,
+  "bytes": 5383336,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification"
+  ]
+}

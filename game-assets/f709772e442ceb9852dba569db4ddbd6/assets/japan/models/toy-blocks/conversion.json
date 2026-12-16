@@ -1,0 +1,39 @@
+{
+  "id": "toy-blocks",
+  "uid": "54c915680fc74bc38bf7fcc5872f58c8",
+  "file": "models/toy-blocks/model.glb",
+  "size": [
+    0.7749889150398777,
+    0.09896422014610079,
+    0.448564814752664
+  ],
+  "min": [
+    -0.3874230295496814,
+    -0.00010473100751601586,
+    -0.22446985395520466
+  ],
+  "max": [
+    0.3875658854901963,
+    0.09885948913858478,
+    0.22409496079745936
+  ],
+  "frontYaw": 0,
+  "triangles": 2340,
+  "sourceTriangles": 4600,
+  "source": "harbor/assets/models/54c915680fc74bc38bf7fcc5872f58c8/source.glb",
+  "sourceBytes": 2082640,
+  "bytes": 41276,
+  "origin": [
+    0.0415,
+    0,
+    -0.0005
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

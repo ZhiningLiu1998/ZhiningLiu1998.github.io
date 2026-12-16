@@ -1,0 +1,38 @@
+{
+  "id": "suitcase-leather",
+  "uid": "24deeb105683487eb54250a441029013",
+  "file": "models/suitcase-leather/model.glb",
+  "size": [
+    0.744147681885893,
+    0.28787931676083833,
+    0.8757106309392465
+  ],
+  "min": [
+    -0.3701588754442167,
+    -0.00021567157361605804,
+    -0.4378879713874615
+  ],
+  "max": [
+    0.3739888064416763,
+    0.28766364518722226,
+    0.437822659551785
+  ],
+  "frontYaw": 0,
+  "triangles": 11533,
+  "sourceTriangles": 11533,
+  "source": "tokyo/sources/models/suitcase-leather/source.glb",
+  "sourceBytes": 194598716,
+  "bytes": 8081796,
+  "origin": [
+    -0.02,
+    -0.105,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Ground plane and the five book/photo meshes removed; suitcase and straps retained"
+  ]
+}

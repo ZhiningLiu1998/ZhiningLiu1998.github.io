@@ -1,0 +1,37 @@
+{
+  "id": "torii-ryobu-lake",
+  "uid": "f4758ba5820e4398b5b60c70c2798881",
+  "file": "models/torii-ryobu-lake/model.glb",
+  "size": [
+    3.192567782446256,
+    7.999505624282538,
+    10.193264662293055
+  ],
+  "min": [
+    -1.5962465003466138,
+    -0.00005806729508384123,
+    -5.096632331146528
+  ],
+  "max": [
+    1.5963212820996424,
+    7.9994475569874535,
+    5.096632331146528
+  ],
+  "frontYaw": 1.5707963267948966,
+  "triangles": 31432,
+  "sourceTriangles": 31432,
+  "source": "country/assets/models/f4758ba5820e4398b5b60c70c2798881/source.glb",
+  "sourceBytes": 44338884,
+  "bytes": 10559644,
+  "origin": [
+    0.00703620892956508,
+    0.019202562072689784,
+    0.000013463441054462066
+  ],
+  "scale": 1.621403,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

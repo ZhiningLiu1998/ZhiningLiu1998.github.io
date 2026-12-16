@@ -1,0 +1,39 @@
+{
+  "id": "upright-piano",
+  "uid": "535d2c6465d243c4a17dd87650fa2c88",
+  "file": "models/upright-piano/model.glb",
+  "size": [
+    1.098437156916101,
+    1.0915188579740938,
+    1.5054417299724308
+  ],
+  "min": [
+    -0.549490210649475,
+    0.00032112703644326945,
+    -0.7527319220907582
+  ],
+  "max": [
+    0.548946946266626,
+    1.091839985010537,
+    0.7527098078816724
+  ],
+  "frontYaw": 0,
+  "triangles": 7853,
+  "sourceTriangles": 10772,
+  "source": "harbor/assets/models/535d2c6465d243c4a17dd87650fa2c88/source.glb",
+  "sourceBytes": 9924732,
+  "bytes": 505264,
+  "origin": [
+    -0.6755,
+    -0.002,
+    0
+  ],
+  "scale": 0.8,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

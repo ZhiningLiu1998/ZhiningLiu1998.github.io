@@ -1,0 +1,39 @@
+{
+  "id": "teddy-bear",
+  "uid": "1a3efae7e1cd40c3a30c0e091d40c547",
+  "file": "models/teddy-bear/model.glb",
+  "size": [
+    0.37792088249473393,
+    0.45308746828143776,
+    0.29460986667737354
+  ],
+  "min": [
+    -0.18896044124736697,
+    -7.663727438766976e-8,
+    -0.14730482341590595
+  ],
+  "max": [
+    0.18896044124736697,
+    0.45308739164416334,
+    0.1473050432614676
+  ],
+  "frontYaw": 0,
+  "triangles": 3799,
+  "sourceTriangles": 5552,
+  "source": "harbor/assets/models/1a3efae7e1cd40c3a30c0e091d40c547/source.glb",
+  "sourceBytes": 4254456,
+  "bytes": 98252,
+  "origin": [
+    0,
+    0.237,
+    14.5245
+  ],
+  "scale": 0.0047,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

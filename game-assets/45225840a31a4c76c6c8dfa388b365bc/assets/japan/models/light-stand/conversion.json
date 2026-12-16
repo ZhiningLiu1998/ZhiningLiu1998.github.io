@@ -1,0 +1,38 @@
+{
+  "id": "light-stand",
+  "uid": "40d0bbf037ba4f98a9a7f6034fe8d3f1",
+  "file": "models/light-stand/model.glb",
+  "size": [
+    0.41550004445133465,
+    1.4213368213419224,
+    0.3625049641021856
+  ],
+  "min": [
+    -0.2078707424222691,
+    -0.00011245726023800806,
+    -0.18127783497808705
+  ],
+  "max": [
+    0.20762930202906554,
+    1.4212243640816844,
+    0.1812271291240985
+  ],
+  "frontYaw": 0,
+  "triangles": 2714,
+  "sourceTriangles": 2714,
+  "source": "harbor/assets/models/40d0bbf037ba4f98a9a7f6034fe8d3f1/source.glb",
+  "sourceBytes": 2241996,
+  "bytes": 85296,
+  "origin": [
+    0,
+    0,
+    -0.0715
+  ],
+  "scale": 0.8,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

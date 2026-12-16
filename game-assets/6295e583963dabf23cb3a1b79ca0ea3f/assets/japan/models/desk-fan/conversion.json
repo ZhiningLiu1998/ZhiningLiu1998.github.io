@@ -1,0 +1,37 @@
+{
+  "id": "desk-fan",
+  "uid": "a493a55c1e4c4e7fa4e7b5ee729ea9de",
+  "file": "models/desk-fan/model.glb",
+  "size": [
+    0.42350025530937163,
+    0.47793466404399465,
+    0.2563901321793741
+  ],
+  "min": [
+    -0.21175014454286942,
+    -5.770731198451173e-9,
+    -0.12830673024911088
+  ],
+  "max": [
+    0.21175011076650221,
+    0.4779346582732634,
+    0.12808340193026324
+  ],
+  "frontYaw": 0,
+  "triangles": 20408,
+  "sourceTriangles": 20408,
+  "source": "tokyo/sources/models/desk-fan/source.glb",
+  "sourceBytes": 4902284,
+  "bytes": 603560,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "scale": 0.006,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

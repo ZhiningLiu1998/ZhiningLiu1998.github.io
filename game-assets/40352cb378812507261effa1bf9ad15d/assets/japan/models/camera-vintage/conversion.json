@@ -1,0 +1,39 @@
+{
+  "id": "camera-vintage",
+  "uid": "c9f7688b9b0d4e2ea8e660c2b08de980",
+  "file": "models/camera-vintage/model.glb",
+  "size": [
+    0.14015099879761783,
+    0.0957894141200363,
+    0.10873925337979329
+  ],
+  "min": [
+    -0.07007549939880892,
+    0.00045983977596082,
+    -0.054390793642880526
+  ],
+  "max": [
+    0.07007549939880892,
+    0.09624925389599713,
+    0.054348459736912755
+  ],
+  "frontYaw": 0,
+  "triangles": 1424,
+  "sourceTriangles": 3212,
+  "source": "harbor/assets/models/c9f7688b9b0d4e2ea8e660c2b08de980/source.glb",
+  "sourceBytes": 2419692,
+  "bytes": 63780,
+  "origin": [
+    0,
+    0.255,
+    0.712
+  ],
+  "scale": 0.044,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

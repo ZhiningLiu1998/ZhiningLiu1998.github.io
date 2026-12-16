@@ -1,0 +1,17 @@
+{
+  "id": "impreza-wrx-gc8",
+  "source": "jdm/models/impreza-wrx-gc8/source.glb",
+  "sourceBytes": 22601984,
+  "outputBytes": 3765004,
+  "triangles": 609033,
+  "textures": 7,
+  "meshSplits": [],
+  "transformations": "uniform source geometry retained; source node poses corrected; shadow card excluded when specified; moving parts split without changing UVs or triangles when required; textures capped at 2048 and encoded WebP quality 92; meshopt compression",
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ]
+}

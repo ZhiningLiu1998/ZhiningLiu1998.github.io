@@ -1,0 +1,39 @@
+{
+  "id": "spinning-wheel",
+  "uid": "spinning_wheel_01",
+  "file": "models/spinning-wheel/model.glb",
+  "size": [
+    0.48940031805677153,
+    0.9657170698999411,
+    1.0231723487377167
+  ],
+  "min": [
+    -0.24461348892769683,
+    0.0000808048313259424,
+    -0.5104109704494476
+  ],
+  "max": [
+    0.2447868291290747,
+    0.965797874731267,
+    0.5127613782882691
+  ],
+  "frontYaw": 0,
+  "triangles": 7559,
+  "sourceTriangles": 52023,
+  "source": "harbor/assets/polyhaven/spinning_wheel_01/spinning_wheel_01.gltf",
+  "sourceBytes": 2737,
+  "bytes": 358456,
+  "origin": [
+    0.0245,
+    0,
+    0.0375
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

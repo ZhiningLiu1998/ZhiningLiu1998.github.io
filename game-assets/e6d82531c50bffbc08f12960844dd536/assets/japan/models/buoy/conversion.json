@@ -1,0 +1,37 @@
+{
+  "id": "buoy",
+  "uid": "62f7c151f4c048508b8cf5526f8588f9",
+  "file": "models/buoy/model.glb",
+  "size": [
+    1.999993804485048,
+    5.335824774381308,
+    1.999993804485048
+  ],
+  "min": [
+    -0.999996902242524,
+    -1.0410549114744754,
+    -0.999996902242524
+  ],
+  "max": [
+    0.999996902242524,
+    4.294769862906833,
+    0.999996902242524
+  ],
+  "frontYaw": 0,
+  "triangles": 11029,
+  "sourceTriangles": 11029,
+  "source": "harbor/assets/models/62f7c151f4c048508b8cf5526f8588f9/source.glb",
+  "sourceBytes": 34515804,
+  "bytes": 2276032,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

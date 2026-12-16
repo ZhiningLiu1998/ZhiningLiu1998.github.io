@@ -1,0 +1,38 @@
+{
+  "id": "round-spectacles",
+  "file": "models/round-spectacles/model.glb",
+  "size": [
+    0.15744444727897644,
+    0.04626705474560576,
+    0.1487955015377686
+  ],
+  "min": [
+    -0.07875654846429825,
+    -0.023143522326673653,
+    -0.1480506983232491
+  ],
+  "max": [
+    0.07868789881467819,
+    0.023123532418932106,
+    0.0007448032145195016
+  ],
+  "frontYaw": 0,
+  "triangles": 1232,
+  "sourceTriangles": 11810,
+  "source": "harbor/assets/polyhaven/round_spectacles/round_spectacles.gltf",
+  "sourceBytes": 5976,
+  "bytes": 412264,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Native source origin and PBR material channels retained; placement from harbor/shop-fit.json revision 1"
+  ]
+}

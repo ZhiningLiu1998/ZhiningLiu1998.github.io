@@ -1,0 +1,46 @@
+{
+  "id": "pine-sapling-c",
+  "uid": "pine_sapling_small",
+  "file": "models/pine-sapling-c/model.glb",
+  "size": [
+    0.5127734753954811,
+    0.9613255789154209,
+    0.5800166843213559
+  ],
+  "min": [
+    -0.25638673769774056,
+    0,
+    -0.29000834216067795
+  ],
+  "max": [
+    0.25638673769774056,
+    0.9613255789154209,
+    0.29000834216067795
+  ],
+  "frontYaw": 0,
+  "triangles": 133403,
+  "sourceTriangles": 133403,
+  "source": "country/assets/polyhaven/pine_sapling_small/pine_sapling_small.gltf",
+  "sourceBytes": 11442,
+  "bytes": 1941488,
+  "origin": [
+    2.0253604650497437,
+    0.000687308085616678,
+    -0.030709832906723022
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Original foliage masks merged into albedo alpha",
+    "Original public model selected by named node and normalized to its bottom centre; source and file checks retained in country/assets/polyhaven/pine_sapling_small/source.json",
+    "Full source needle geometry retained for near trees; no leaf-component sampling",
+    "Separate source foliage alpha restored; transparent RGB extended eight pixels; RGBA PNG retained for clean mip edges",
+    "Byte-identical repeated images shared through relative local files; geometry, material channels and image pixels preserved"
+  ],
+  "sharedImages": {
+    "report": "09-neon-rain/development/japan-rebuild-20261215/qa/r35b-image-reuse/report.json",
+    "geometryAndImagePixelsPreserved": true
+  }
+}

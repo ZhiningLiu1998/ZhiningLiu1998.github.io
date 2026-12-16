@@ -1,0 +1,43 @@
+{
+  "id": "pass-rock-moss-08",
+  "uid": "rock_moss_set_02",
+  "file": "models/pass-rock-moss-08/model.glb",
+  "size": [
+    1.202345609664917,
+    0.5251983004588139,
+    0.9785134547848243
+  ],
+  "min": [
+    -0.6011728048324585,
+    -0.000024667520237608986,
+    -0.48925672739241216
+  ],
+  "max": [
+    0.6011728048324585,
+    0.5251736329385763,
+    0.48925672739241216
+  ],
+  "frontYaw": 0,
+  "triangles": 1200,
+  "sourceTriangles": 8000,
+  "source": "country/assets/polyhaven/rock_moss_set_02/rock_moss_set_02.gltf",
+  "sourceNode": "rock_moss_set_02_rock08",
+  "sourceBytes": 11608,
+  "bytes": 14660,
+  "origin": [
+    -0.8977102637290955,
+    -0.011003829538822174,
+    0.7781950384378433
+  ],
+  "scale": 1,
+  "sharedImages": [
+    "assets/japan/models/_images/7bbf19e78e93f478096067a0d978923ef6d60ccbe96a34641e0c0cbbb9d9175a.webp",
+    "assets/japan/models/_images/70eef98cf4fa43dd7677723eedd5866c6ee67dbd56fbb62b7604e26fd18659b6.webp",
+    "assets/japan/models/_images/9104f7aea45527091165fd85f43ca8cd0d2107f5794a260145d96687551ad2b7.webp"
+  ],
+  "modifications": [
+    "Selected scan node; footprint-centred metre pivot at its lowest point",
+    "UV-preserving meshopt simplification to at most 1200 triangles",
+    "Original PBR material retained; reuse the three existing encoded WebP images byte for byte through local relative URIs"
+  ]
+}

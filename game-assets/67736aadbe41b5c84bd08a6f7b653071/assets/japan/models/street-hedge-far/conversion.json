@@ -1,0 +1,47 @@
+{
+  "id": "street-hedge-far",
+  "uid": "617f53a453ff4eb3be95d0e5bbe6a882",
+  "file": "models/street-hedge-far/model.glb",
+  "size": [
+    0.7055856410230371,
+    0.7625590998508978,
+    4.240769624710083
+  ],
+  "min": [
+    -0.3454783411604749,
+    0.018832528608090204,
+    -2.120882034301758
+  ],
+  "max": [
+    0.36010729986256224,
+    0.7813916284589879,
+    2.119887590408325
+  ],
+  "frontYaw": 0,
+  "triangles": 295,
+  "sourceTriangles": 152208,
+  "source": "tokyo/sources/models/hedge-clipped/source.glb",
+  "sourceBytes": 15201056,
+  "bytes": 14216,
+  "origin": [
+    848.1,
+    -16.2,
+    -368.1
+  ],
+  "scale": 0.0066,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Only clipped hedge selected; iron fence, lamps, base and columns excluded",
+    "Body widened by 1.6; licensed Hedge 01 surface projected by triangle geometric normals at 0.8 m per tile; colour darkened and desaturated",
+    "Byte-identical encoded images shared through relative local URIs; texture resolution, geometry, materials and animation unchanged."
+  ],
+  "widthScale": 1.6,
+  "sharedImages": [
+    "assets/japan/models/_images/8525c38f2c3333961c8a8440591f67de47224d256207ae4280e08e28865dc33a.webp",
+    "assets/japan/models/_images/f2c1429eeb095a91e88e25dd7ef94662d0141ab1894adb9a5a644067712ef4e8.webp",
+    "assets/japan/models/_images/215ac60c7197a46e9d982731b444539e24b92011fa9d6b813819e105419c2b7d.webp"
+  ]
+}

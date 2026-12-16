@@ -1,0 +1,39 @@
+{
+  "id": "tea-set",
+  "uid": "tea_set_01",
+  "file": "models/tea-set/model.glb",
+  "size": [
+    0.9182794927917692,
+    0.16466346310989818,
+    0.4838469848036766
+  ],
+  "min": [
+    -0.45910702392089103,
+    0.00017183640817045216,
+    -0.24158326107263564
+  ],
+  "max": [
+    0.4591724688708782,
+    0.16483529951806863,
+    0.24226372373104096
+  ],
+  "frontYaw": 0,
+  "triangles": 5690,
+  "sourceTriangles": 40296,
+  "source": "harbor/assets/polyhaven/tea_set_01/tea_set_01.gltf",
+  "sourceBytes": 15836,
+  "bytes": 166908,
+  "origin": [
+    0.0185,
+    -0.001,
+    -0.042
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

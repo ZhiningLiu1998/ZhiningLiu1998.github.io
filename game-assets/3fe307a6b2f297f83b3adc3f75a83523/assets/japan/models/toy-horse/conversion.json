@@ -1,0 +1,39 @@
+{
+  "id": "toy-horse",
+  "uid": "01ab92577b98406889778e4223973152",
+  "file": "models/toy-horse/model.glb",
+  "size": [
+    0.074197237612536,
+    0.24765415783200467,
+    0.22875908538892648
+  ],
+  "min": [
+    -0.037098618806268,
+    -0.002319345825023425,
+    -0.11421642510856517
+  ],
+  "max": [
+    0.037098618806268,
+    0.24533481200698126,
+    0.11454266028036131
+  ],
+  "frontYaw": 0,
+  "triangles": 1902,
+  "sourceTriangles": 3034,
+  "source": "harbor/assets/models/01ab92577b98406889778e4223973152/source.glb",
+  "sourceBytes": 3205336,
+  "bytes": 125224,
+  "origin": [
+    0,
+    0,
+    -0.0035
+  ],
+  "scale": 5,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

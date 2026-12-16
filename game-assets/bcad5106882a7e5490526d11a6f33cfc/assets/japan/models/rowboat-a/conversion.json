@@ -1,0 +1,37 @@
+{
+  "id": "rowboat-a",
+  "uid": "627ba38e06aa4536b90706a8626c74d4",
+  "file": "models/rowboat-a/model.glb",
+  "size": [
+    3.7709736914451737,
+    0.7570660624871155,
+    3.9002357145818083
+  ],
+  "min": [
+    -1.8854868389420847,
+    0.00005008530874101025,
+    -1.9501178572890363
+  ],
+  "max": [
+    1.8854868525030888,
+    0.7571161477958566,
+    1.9501178572927722
+  ],
+  "frontYaw": 0,
+  "triangles": 8770,
+  "sourceTriangles": 8770,
+  "source": "country/assets/models/627ba38e06aa4536b90706a8626c74d4/source.glb",
+  "sourceBytes": 12740860,
+  "bytes": 2298780,
+  "origin": [
+    0.27887736622327,
+    0.2109300717981739,
+    1.4653700387585928
+  ],
+  "scale": 0.008013,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

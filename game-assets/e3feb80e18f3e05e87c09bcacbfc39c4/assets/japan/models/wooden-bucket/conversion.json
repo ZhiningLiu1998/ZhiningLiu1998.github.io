@@ -1,0 +1,39 @@
+{
+  "id": "wooden-bucket",
+  "uid": "wooden_bucket_01",
+  "file": "models/wooden-bucket/model.glb",
+  "size": [
+    0.3663212060928345,
+    0.5498703610284228,
+    0.3406037596670946
+  ],
+  "min": [
+    -0.1833177889585495,
+    0.00013674795627593994,
+    -0.17047722230279064
+  ],
+  "max": [
+    0.18300341713428497,
+    0.5500071089846987,
+    0.17012653736430397
+  ],
+  "frontYaw": 0,
+  "triangles": 1899,
+  "sourceTriangles": 5116,
+  "source": "harbor/assets/polyhaven/wooden_bucket_01/wooden_bucket_01.gltf",
+  "sourceBytes": 4248,
+  "bytes": 86036,
+  "origin": [
+    -0.0005,
+    0,
+    0.001
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "wine-barrel",
+  "uid": "wine_barrel_01",
+  "file": "models/wine-barrel/model.glb",
+  "size": [
+    0.7419444831009113,
+    0.8695337772369385,
+    0.756054998685651
+  ],
+  "min": [
+    -0.3709707216320139,
+    0.0005468597412109366,
+    -0.3779723756609064
+  ],
+  "max": [
+    0.37097376146889743,
+    0.8700806369781494,
+    0.37808262302474455
+  ],
+  "frontYaw": 0,
+  "triangles": 3879,
+  "sourceTriangles": 10820,
+  "source": "harbor/assets/polyhaven/wine_barrel_01/wine_barrel_01.gltf",
+  "sourceBytes": 6673,
+  "bytes": 233216,
+  "origin": [
+    0,
+    0.001,
+    0.007
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

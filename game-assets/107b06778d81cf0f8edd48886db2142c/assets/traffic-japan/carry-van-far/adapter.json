@@ -1,0 +1,149 @@
+{
+  "id": "carry-van",
+  "length": 3.25927,
+  "rotation": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "anchorOrigin": "source",
+  "eye": [
+    0.8,
+    1.1,
+    0.25
+  ],
+  "hasCockpit": false,
+  "glassNodes": [],
+  "paintMaterials": [
+    "S_Boya"
+  ],
+  "wheels": [
+    {
+      "front": true,
+      "nodes": [
+        51,
+        52,
+        55,
+        58,
+        61
+      ],
+      "center": [
+        0.907384,
+        0.29189,
+        -0.5808509999999999
+      ],
+      "radius": 0.29189,
+      "fit": {
+        "radius": 0.2715
+      }
+    },
+    {
+      "front": true,
+      "nodes": [
+        5,
+        6,
+        9,
+        12,
+        15
+      ],
+      "center": [
+        0.910818,
+        0.29189,
+        0.583477
+      ],
+      "radius": 0.29189,
+      "fit": {
+        "radius": 0.2715
+      }
+    },
+    {
+      "front": false,
+      "nodes": [
+        47,
+        48,
+        41,
+        38,
+        44
+      ],
+      "center": [
+        -0.905364,
+        0.295223,
+        -0.590345
+      ],
+      "radius": 0.29189,
+      "fit": {
+        "radius": 0.2715
+      }
+    },
+    {
+      "front": false,
+      "nodes": [
+        25,
+        26,
+        32,
+        35,
+        29
+      ],
+      "center": [
+        -0.913141,
+        0.295223,
+        0.588022
+      ],
+      "radius": 0.29189,
+      "fit": {
+        "radius": 0.2715
+      }
+    }
+  ],
+  "lamps": [
+    {
+      "nodes": [
+        70
+      ],
+      "kind": "head",
+      "color": 16772558,
+      "intensity": 1.6
+    },
+    {
+      "nodes": [
+        64
+      ],
+      "kind": "brake",
+      "color": 16777215,
+      "intensity": 0.8
+    }
+  ],
+  "headlamps": [
+    [
+      1.54732,
+      0.91102,
+      -0.48580999999999996
+    ],
+    [
+      1.55136,
+      0.91102,
+      0.4646
+    ]
+  ],
+  "excludeNodes": [],
+  "plates": [
+    {
+      "center": [
+        1.62812,
+        0.61812,
+        0
+      ],
+      "front": true
+    },
+    {
+      "center": [
+        -1.5150000000000001,
+        0.946875,
+        0
+      ],
+      "front": false
+    }
+  ],
+  "nodeMatrices": {}
+}

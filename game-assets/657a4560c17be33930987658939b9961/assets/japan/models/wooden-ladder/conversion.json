@@ -1,0 +1,39 @@
+{
+  "id": "wooden-ladder",
+  "uid": "wooden_ladder",
+  "file": "models/wooden-ladder/model.glb",
+  "size": [
+    0.9591776880615674,
+    1.334923267364502,
+    0.5000004046865607
+  ],
+  "min": [
+    -0.4793745688975674,
+    0,
+    -0.2500001501892162
+  ],
+  "max": [
+    0.479803119164,
+    1.334923267364502,
+    0.25000025449734453
+  ],
+  "frontYaw": 0,
+  "triangles": 2848,
+  "sourceTriangles": 8492,
+  "source": "harbor/assets/polyhaven/wooden_ladder/wooden_ladder.gltf",
+  "sourceBytes": 4390,
+  "bytes": 94892,
+  "origin": [
+    -0.0055,
+    0,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

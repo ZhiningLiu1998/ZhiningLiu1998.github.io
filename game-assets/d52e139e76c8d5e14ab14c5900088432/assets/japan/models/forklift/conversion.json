@@ -1,0 +1,37 @@
+{
+  "id": "forklift",
+  "uid": "bdb03db7036e436286f4e2fd34c02a89",
+  "file": "models/forklift/model.glb",
+  "size": [
+    1.2236947158921918,
+    2.2687346378290743,
+    3.6863842266119633
+  ],
+  "min": [
+    -0.6118470699669344,
+    0.006009991961090755,
+    -1.660063934407873
+  ],
+  "max": [
+    0.6118476459252574,
+    2.274744629790165,
+    2.0263202922040904
+  ],
+  "frontYaw": 0,
+  "triangles": 11100,
+  "sourceTriangles": 11100,
+  "source": "harbor/assets/models/bdb03db7036e436286f4e2fd34c02a89/source.glb",
+  "sourceBytes": 32274976,
+  "bytes": 2343828,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "id": "ford-sierra-rs500-cosworth-1987",
+  "displayName": "Ford Sierra RS Cosworth (RS500 look)",
+  "identity": "Not a factory RS500. The model is a left-hand-drive three-door Sierra RS Cosworth (1986–1987) carrying the RS500 exterior parts and badges: lower tailgate spoiler under the whale tail, RS500 front bumper with intake panels where the fog lamps sat, RS500 badges on the front wings and tailgate. All 500 factory RS500s were right-hand drive for the United Kingdom; left-hand-drive RS Cosworths dressed as RS500s were built by European tuners (research/specs/Ford_Sierra_RS_Cosworth.wikitext). The plates read LM01 KXO, a United Kingdom format issued from 2001, yellow at both ends. Name it as an RS Cosworth with the RS500 look, not as an RS500. The id keeps the first hand-over path and can be renamed by the root.",
+  "frame": "loader frame: nose +X, up +Y, right +Z, metres, origin = bbox centre on the ground; selectors are glTF node and material indices of the source file",
+  "length": 4.46,
+  "scale": 0.96734,
+  "scaleNote": "the author's units are near metres (4.611 long). At the factory length the wheelbase is 3.5% short; at scale 1.0 the wheelbase is 2.603 m (−0.2%) but the car is 3.4% long and 3.2% tall. This adapter keeps the factory length.",
+  "rotation": [
+    0,
+    1.5707963267948966,
+    0
+  ],
+  "excludeNodes": [],
+  "hasCockpit": true,
+  "wheels": [
+    {
+      "name": "FR",
+      "front": true,
+      "nodes": [
+        86
+      ],
+      "center": [
+        1.3231,
+        0.2912,
+        0.7296
+      ],
+      "radius": 0.2912,
+      "tyreWidth": 0.2004
+    },
+    {
+      "name": "FL",
+      "front": true,
+      "nodes": [
+        83
+      ],
+      "center": [
+        1.323,
+        0.2912,
+        -0.7296
+      ],
+      "radius": 0.2912,
+      "tyreWidth": 0.2004
+    },
+    {
+      "name": "RR",
+      "front": false,
+      "nodes": [
+        91
+      ],
+      "center": [
+        -1.1946,
+        0.2912,
+        0.7296
+      ],
+      "radius": 0.2912,
+      "tyreWidth": 0.2004
+    },
+    {
+      "name": "RL",
+      "front": false,
+      "nodes": [
+        89
+      ],
+      "center": [
+        -1.1947,
+        0.2912,
+        -0.7296
+      ],
+      "radius": 0.2912,
+      "tyreWidth": 0.2004
+    }
+  ],
+  "wheelNote": "one node per wheel, tyre and lattice rim in one mesh (1,416 triangles; spokes are in the texture and normal map). Each front wheel node also holds a 54-triangle stub axle (mesh nodes 88, 85) reaching inboard to |z| 0.441: it spins and steers with the wheel. The rear axle beam is node 99 (body). No brake parts. Centres are the tyre centres, not the node box centres.",
+  "paintMaterials": [],
+  "paintNote": "material 0 \"Exterior1\" is one 4096 set for the black body, bumpers, badges and trim; the colour is baked. Offer in black only (one of the three factory RS Cosworth colours).",
+  "glassNodes": [
+    24,
+    54,
+    68,
+    76
+  ],
+  "glassNote": "material 2 \"Glass\" (alpha blend, 1024 set) is shared by the windows (24 tailgate, 54 windscreen and rear quarters, 68 and 76 doors) and the lamp lenses (10, 14, 30).",
+  "eye": [
+    -0.1,
+    1.07,
+    -0.36
+  ],
+  "eyeNote": "left-hand drive (steering wheel node 51 spans x 0.337..0.485, y 0.643..0.966, z −0.533..−0.187; front seats x −0.436..0.165, top y 1.126). Estimated seated eye, not checked in a frame. The RS500 itself was built right-hand drive only; the three-door RS Cosworth it is based on was also sold left-hand drive.",
+  "interiorNodes": {
+    "dashboard": [
+      39,
+      93,
+      95,
+      97
+    ],
+    "steeringWheel": [
+      51
+    ],
+    "frontSeats": [
+      41
+    ],
+    "rearSeat": [
+      43
+    ],
+    "shifter": [
+      47
+    ],
+    "console": [
+      49
+    ],
+    "doorCards": [
+      69,
+      77
+    ],
+    "floor": [
+      45
+    ],
+    "innerShell": [
+      55
+    ],
+    "belts": [
+      65
+    ],
+    "mirror": [
+      59
+    ],
+    "parcelShelf": [
+      61
+    ]
+  },
+  "headlamps": [
+    [
+      2.09,
+      0.607,
+      -0.45
+    ],
+    [
+      2.09,
+      0.607,
+      0.45
+    ]
+  ],
+  "lampNote": "no material has an emissive map: lamps need emissive regions on the lens parts listed here. Front lens spans |z| 0.230–0.670; the bumper corner lens is amber. The dark rectangles inboard of the bumper indicators are the RS500-style intake panels that replace the fog lamps, not lamps.",
+  "plateNote": "front plate is a separate part (node 7, listed); the rear plate is painted into the body texture. Both read LM01 KXO in a UK format with a flag band. Badges in the texture: Ford ovals, SIERRA RS / RS500 COSWORTH on the tailgate, RS500 on the front wings.",
+  "lampRegions": [
+    {
+      "node": 30,
+      "min": [
+        1.9128,
+        0.514,
+        -0.6697
+      ],
+      "max": [
+        2.0923,
+        0.7001,
+        -0.2304
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16772558,
+        "intensity": 2.8
+      }
+    },
+    {
+      "node": 30,
+      "min": [
+        1.9128,
+        0.5139,
+        0.2302
+      ],
+      "max": [
+        2.0923,
+        0.6999,
+        0.6696
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16772558,
+        "intensity": 2.8
+      }
+    },
+    {
+      "node": 30,
+      "min": [
+        1.7928,
+        0.5764,
+        0.4902
+      ],
+      "max": [
+        1.8999,
+        0.6525,
+        0.5636
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16772558,
+        "intensity": 2.8
+      }
+    },
+    {
+      "node": 30,
+      "min": [
+        1.7928,
+        0.5765,
+        -0.5637
+      ],
+      "max": [
+        1.8999,
+        0.6526,
+        -0.4903
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16772558,
+        "intensity": 2.8
+      }
+    },
+    {
+      "node": 30,
+      "min": [
+        1.8892,
+        0.5905,
+        0.2622
+      ],
+      "max": [
+        1.9669,
+        0.6492,
+        0.3221
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16772558,
+        "intensity": 2.8
+      }
+    },
+    {
+      "node": 30,
+      "min": [
+        1.8892,
+        0.5905,
+        -0.3222
+      ],
+      "max": [
+        1.9669,
+        0.6492,
+        -0.2623
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16772558,
+        "intensity": 2.8
+      }
+    },
+    {
+      "node": 10,
+      "min": [
+        1.9415,
+        0.3623,
+        0.6501
+      ],
+      "max": [
+        2.0423,
+        0.4831,
+        0.7576
+      ],
+      "lamp": {
+        "kind": "indicator",
+        "color": 16753459,
+        "intensity": 0.3
+      }
+    },
+    {
+      "node": 10,
+      "min": [
+        1.9415,
+        0.3625,
+        -0.7578
+      ],
+      "max": [
+        2.0423,
+        0.4832,
+        -0.6503
+      ],
+      "lamp": {
+        "kind": "indicator",
+        "color": 16753459,
+        "intensity": 0.3
+      }
+    },
+    {
+      "node": 10,
+      "min": [
+        1.9792,
+        0.4118,
+        0.6737
+      ],
+      "max": [
+        2.0023,
+        0.4381,
+        0.6971
+      ],
+      "lamp": {
+        "kind": "indicator",
+        "color": 16753459,
+        "intensity": 0.3
+      }
+    },
+    {
+      "node": 10,
+      "min": [
+        1.9792,
+        0.412,
+        -0.6972
+      ],
+      "max": [
+        2.0022,
+        0.4383,
+        -0.6739
+      ],
+      "lamp": {
+        "kind": "indicator",
+        "color": 16753459,
+        "intensity": 0.3
+      }
+    },
+    {
+      "node": 14,
+      "min": [
+        -2.1224,
+        0.5746,
+        -0.7989
+      ],
+      "max": [
+        -1.8666,
+        0.7357,
+        -0.3924
+      ],
+      "lamp": {
+        "kind": "brake",
+        "color": 16720913,
+        "intensity": 0.55
+      }
+    },
+    {
+      "node": 14,
+      "min": [
+        -2.1224,
+        0.5745,
+        0.3925
+      ],
+      "max": [
+        -1.8665,
+        0.7356,
+        0.7989
+      ],
+      "lamp": {
+        "kind": "brake",
+        "color": 16720913,
+        "intensity": 0.55
+      }
+    }
+  ],
+  "roughnessFloor": {
+    "materials": [
+      0,
+      1,
+      2
+    ],
+    "paint": 0.14,
+    "metal": 0.06
+  },
+  "nodeMatrices": {}
+}

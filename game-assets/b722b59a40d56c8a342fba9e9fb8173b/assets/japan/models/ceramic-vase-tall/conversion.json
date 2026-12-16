@@ -1,0 +1,39 @@
+{
+  "id": "ceramic-vase-tall",
+  "uid": "ceramic_vase_03",
+  "file": "models/ceramic-vase-tall/model.glb",
+  "size": [
+    0.11177774943418216,
+    0.41427683697656903,
+    0.11182832188048197
+  ],
+  "min": [
+    -0.05589023072275972,
+    0.000024558439690736122,
+    -0.055773274186443456
+  ],
+  "max": [
+    0.05588751871142244,
+    0.41430139541625977,
+    0.05605504769403852
+  ],
+  "frontYaw": 0,
+  "triangles": 1140,
+  "sourceTriangles": 11136,
+  "source": "harbor/assets/polyhaven/ceramic_vase_03/ceramic_vase_03.gltf",
+  "sourceBytes": 2690,
+  "bytes": 49836,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

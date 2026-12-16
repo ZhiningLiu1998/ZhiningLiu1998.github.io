@@ -1,0 +1,144 @@
+{
+  "id": "rx7-fd3s-stock",
+  "source": "jdm/models/rx7-fd3s-stock/source.glb",
+  "sourceBytes": 32272900,
+  "outputBytes": 8236432,
+  "triangles": 629054,
+  "textures": 22,
+  "meshSplits": [
+    {
+      "sourceNode": 32,
+      "name": "wheel_32_0",
+      "triangles": 1872,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 32,
+      "name": "wheel_32_1",
+      "triangles": 1872,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 32,
+      "name": "wheel_32_2",
+      "triangles": 1872,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 32,
+      "name": "wheel_32_3",
+      "triangles": 1872,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 7,
+      "name": "wheel_7_0",
+      "triangles": 20345,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 7,
+      "name": "wheel_7_2",
+      "triangles": 61817,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 7,
+      "name": "wheel_7_3",
+      "triangles": 32313,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 7,
+      "name": "wheel_7_fixed_3",
+      "triangles": 2398,
+      "wheelIndex": 3,
+      "fixed": true
+    },
+    {
+      "sourceNode": 8,
+      "name": "wheel_8_0",
+      "triangles": 41757,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 8,
+      "name": "wheel_8_1",
+      "triangles": 58955,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 8,
+      "name": "wheel_8_2",
+      "triangles": 285,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 8,
+      "name": "wheel_8_3",
+      "triangles": 3613,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 8,
+      "name": "wheel_8_fixed_0",
+      "triangles": 2434,
+      "wheelIndex": 0,
+      "fixed": true
+    },
+    {
+      "sourceNode": 8,
+      "name": "wheel_8_fixed_2",
+      "triangles": 2434,
+      "wheelIndex": 2,
+      "fixed": true
+    },
+    {
+      "sourceNode": 9,
+      "name": "wheel_9_1",
+      "triangles": 3147,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 9,
+      "name": "wheel_9_3",
+      "triangles": 26176,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 9,
+      "name": "wheel_9_fixed_1",
+      "triangles": 2434,
+      "wheelIndex": 1,
+      "fixed": true
+    },
+    {
+      "sourceNode": 9,
+      "name": "wheel_9_fixed_3",
+      "triangles": 36,
+      "wheelIndex": 3,
+      "fixed": true
+    }
+  ],
+  "transformations": "uniform source geometry retained; source node poses corrected; shadow card excluded when specified; moving parts split without changing UVs or triangles when required; textures capped at 2048 and encoded WebP quality 92; meshopt compression",
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ]
+}

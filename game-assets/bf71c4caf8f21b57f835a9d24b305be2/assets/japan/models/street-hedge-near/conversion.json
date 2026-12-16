@@ -1,0 +1,41 @@
+{
+  "id": "street-hedge-near",
+  "uid": "617f53a453ff4eb3be95d0e5bbe6a882",
+  "file": "models/street-hedge-near/model.glb",
+  "size": [
+    0.7691182096701342,
+    0.7837896338589766,
+    4.240770319406678
+  ],
+  "min": [
+    -0.38506203086619584,
+    0.011855262044595971,
+    -2.120882330299157
+  ],
+  "max": [
+    0.3840561788039384,
+    0.7956448959035726,
+    2.119887989107521
+  ],
+  "frontYaw": 0,
+  "triangles": 30278,
+  "sourceTriangles": 152208,
+  "source": "tokyo/sources/models/hedge-clipped/source.glb",
+  "sourceBytes": 15201056,
+  "bytes": 3631876,
+  "origin": [
+    848.1,
+    -16.2,
+    -368.1
+  ],
+  "scale": 0.0066,
+  "modifications": [
+    "Metre scale and documented pivot; width multiplied by 1.6",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Only clipped hedge selected; iron fence, lamps, base and columns excluded",
+    "Original scan UV and 4096-pixel colour retained; linear colour multiplied by (0.48, 0.53, 0.44)"
+  ],
+  "widthScale": 1.6
+}

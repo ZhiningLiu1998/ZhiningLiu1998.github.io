@@ -1,0 +1,41 @@
+{
+  "id": "arcade-upright-black",
+  "uid": "fef44e4cc0834a1582e1f79fe0c39799",
+  "file": "models/arcade-upright-black/model.glb",
+  "size": [
+    0.6781879760222407,
+    1.7919672131538391,
+    1.0376533067531646
+  ],
+  "min": [
+    -0.33909398801112034,
+    0,
+    -0.5188266533765823
+  ],
+  "max": [
+    0.33909398801112034,
+    1.7919672131538391,
+    0.5188266533765823
+  ],
+  "frontYaw": 0,
+  "triangles": 5920,
+  "sourceTriangles": 5920,
+  "source": "tokyo/sources/models/arcade-upright/source.glb",
+  "sourceBytes": 999348,
+  "bytes": 199264,
+  "origin": [
+    0.06368152052164078,
+    -0.5000000596046448,
+    -0.02974964678287506
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "Original geometry retained; display UVs and glass material adapted; supplied black body artwork applied",
+    "Textures resized and WebP encoded",
+    "Original fictional title, US price and synthwave screen replaced with six original game screens, Japanese type labels and a 100-yen label",
+    "Display UVs aligned by physical panel bounds; six variants share one 3-by-2 emissive atlas",
+    "Front glass uses alpha blending instead of a transmission render pass",
+    "Body and trim recolored using the supplied black artwork; original joystick, buttons and geometry retained"
+  ]
+}

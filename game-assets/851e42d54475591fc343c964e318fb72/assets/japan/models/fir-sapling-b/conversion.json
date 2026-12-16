@@ -1,0 +1,46 @@
+{
+  "id": "fir-sapling-b",
+  "uid": "fir_sapling",
+  "file": "models/fir-sapling-b/model.glb",
+  "size": [
+    0.6398941458990459,
+    0.9515935136005282,
+    0.8175392621042046
+  ],
+  "min": [
+    -0.31994707294952296,
+    0,
+    -0.4087696310521023
+  ],
+  "max": [
+    0.31994707294952296,
+    0.9515935136005282,
+    0.4087696310521023
+  ],
+  "frontYaw": 0,
+  "triangles": 150876,
+  "sourceTriangles": 150876,
+  "source": "country/assets/polyhaven/fir_sapling/fir_sapling.gltf",
+  "sourceBytes": 10979,
+  "bytes": 2906076,
+  "origin": [
+    0.9941954910755157,
+    -9.949319064617157e-06,
+    -0.02160245180130005
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Original foliage masks merged into albedo alpha",
+    "Original public model selected by named node and normalized to its bottom centre; source and file checks retained in country/assets/polyhaven/fir_sapling/source.json",
+    "Full source needle geometry retained for near trees; no leaf-component sampling",
+    "Separate source foliage alpha restored; transparent RGB extended eight pixels; RGBA PNG retained for clean mip edges",
+    "Byte-identical repeated images shared through relative local files; geometry, material channels and image pixels preserved"
+  ],
+  "sharedImages": {
+    "report": "09-neon-rain/development/japan-rebuild-20261215/qa/r35b-image-reuse/report.json",
+    "geometryAndImagePixelsPreserved": true
+  }
+}

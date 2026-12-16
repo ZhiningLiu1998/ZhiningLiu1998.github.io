@@ -1,0 +1,39 @@
+{
+  "id": "watering-can",
+  "uid": "watering_can_metal_01",
+  "file": "models/watering-can/model.glb",
+  "size": [
+    0.19051085422097752,
+    0.19652596990208016,
+    0.45205801725387573
+  ],
+  "min": [
+    -0.09575542711048876,
+    0.000054321810356972033,
+    -0.22604952001571654
+  ],
+  "max": [
+    0.09475542711048876,
+    0.19658029171243713,
+    0.2260084972381592
+  ],
+  "frontYaw": 0,
+  "triangles": 2373,
+  "sourceTriangles": 11837,
+  "source": "harbor/assets/polyhaven/watering_can_metal_01/watering_can_metal_01.gltf",
+  "sourceBytes": 3183,
+  "bytes": 96728,
+  "origin": [
+    0.0005,
+    -0.001,
+    0.0515
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

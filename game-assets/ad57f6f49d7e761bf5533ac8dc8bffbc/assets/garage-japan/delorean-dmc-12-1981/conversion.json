@@ -1,0 +1,185 @@
+{
+  "id": "delorean-dmc-12-1981",
+  "source": "imports/sources/texverse/6b18d3a8859749379987380bf2ac34ab/source.glb",
+  "sourceBytes": 81284404,
+  "outputBytes": 6796896,
+  "triangles": 414994,
+  "textures": 12,
+  "meshSplits": [],
+  "materialRegions": [],
+  "simplification": [],
+  "textureReport": [
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "transformations": [
+    "source geometry retained",
+    "source node poses corrected and specified background nodes excluded",
+    "moving parts separated with their original UVs",
+    "colour and scalar textures capped at 2048 and encoded WebP quality 92",
+    "meshopt compression",
+    "recorded material corrections applied",
+    "complete wheel assemblies fitted to recorded tyre diameters, widths and axle tracks at runtime"
+  ],
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "toy-train",
+  "uid": "a8673b586f58497bb52515a94b61ee9d",
+  "file": "models/toy-train/model.glb",
+  "size": [
+    0.45805490483220856,
+    0.17159386504478105,
+    0.1698203748263311
+  ],
+  "min": [
+    -0.22852244880745293,
+    0.0005009142165158485,
+    -0.08491019557894876
+  ],
+  "max": [
+    0.22953245602475564,
+    0.1720947792612969,
+    0.08491017924738237
+  ],
+  "frontYaw": 0,
+  "triangles": 2849,
+  "sourceTriangles": 7356,
+  "source": "harbor/assets/models/a8673b586f58497bb52515a94b61ee9d/source.glb",
+  "sourceBytes": 4331220,
+  "bytes": 113032,
+  "origin": [
+    0.0055,
+    -0.003,
+    0
+  ],
+  "scale": 3,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "yarn-basket",
+  "uid": "82c2b2f3eae54d0a9ba38c56074fd81a",
+  "file": "models/yarn-basket/model.glb",
+  "size": [
+    0.2779886701172729,
+    0.19459465654760666,
+    0.282611608505249
+  ],
+  "min": [
+    -0.1386151607665489,
+    0.000006780488012489427,
+    -0.14124471664428712
+  ],
+  "max": [
+    0.139373509350724,
+    0.19460143703561916,
+    0.1413668918609619
+  ],
+  "frontYaw": 0,
+  "triangles": 3450,
+  "sourceTriangles": 25000,
+  "source": "harbor/assets/models/82c2b2f3eae54d0a9ba38c56074fd81a/source.glb",
+  "sourceBytes": 4628828,
+  "bytes": 149160,
+  "origin": [
+    -0.004,
+    0,
+    0.0075
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

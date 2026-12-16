@@ -1,0 +1,39 @@
+{
+  "id": "maneki-neko",
+  "uid": "8b23ea2a94ef43b3ad2f136c6f523d22",
+  "file": "models/maneki-neko/model.glb",
+  "size": [
+    0.2615668164724928,
+    0.3020957976579667,
+    0.19543524639892507
+  ],
+  "min": [
+    -0.13078716011021643,
+    -0.00008669950962067463,
+    -0.09775752381229363
+  ],
+  "max": [
+    0.13077965636227637,
+    0.302009098148346,
+    0.09767772258663142
+  ],
+  "frontYaw": 0,
+  "triangles": 3799,
+  "sourceTriangles": 11374,
+  "source": "harbor/assets/models/8b23ea2a94ef43b3ad2f136c6f523d22/source.glb",
+  "sourceBytes": 402368,
+  "bytes": 53488,
+  "origin": [
+    0.02,
+    -0.032,
+    0.0065
+  ],
+  "scale": 0.3,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

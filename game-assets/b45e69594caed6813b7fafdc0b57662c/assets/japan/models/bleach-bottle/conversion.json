@@ -1,0 +1,39 @@
+{
+  "id": "bleach-bottle",
+  "uid": "bleach_bottle",
+  "file": "models/bleach-bottle/model.glb",
+  "size": [
+    0.08839602089962895,
+    0.29361099004745483,
+    0.06075266312209674
+  ],
+  "min": [
+    -0.04419803838949171,
+    0,
+    -0.030376330629725796
+  ],
+  "max": [
+    0.044197982510137235,
+    0.29361099004745483,
+    0.030376332492370945
+  ],
+  "frontYaw": 0,
+  "triangles": 759,
+  "sourceTriangles": 4052,
+  "source": "harbor/assets/polyhaven/bleach_bottle/bleach_bottle.gltf",
+  "sourceBytes": 2784,
+  "bytes": 36900,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

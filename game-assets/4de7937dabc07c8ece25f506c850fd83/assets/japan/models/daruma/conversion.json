@@ -1,0 +1,38 @@
+{
+  "id": "daruma",
+  "uid": "deb599b14ece4825a46045be9dce3589",
+  "file": "models/daruma/model.glb",
+  "size": [
+    0.304388083210821,
+    0.29847993493184255,
+    0.30026352670403456
+  ],
+  "min": [
+    -0.1521940416054105,
+    0.00008223406622132057,
+    -0.15019253591420756
+  ],
+  "max": [
+    0.1521940416054105,
+    0.29856216899806387,
+    0.15007099078982702
+  ],
+  "frontYaw": 0,
+  "triangles": 1440,
+  "sourceTriangles": 1440,
+  "source": "harbor/assets/models/deb599b14ece4825a46045be9dce3589/source.glb",
+  "sourceBytes": 2344100,
+  "bytes": 48752,
+  "origin": [
+    0,
+    2.932,
+    -0.0825
+  ],
+  "scale": 0.3,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

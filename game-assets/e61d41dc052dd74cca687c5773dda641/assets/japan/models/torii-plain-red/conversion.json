@@ -1,0 +1,37 @@
+{
+  "id": "torii-plain-red",
+  "uid": "2027a248de1b4b70985ff97e708fb50d",
+  "file": "models/torii-plain-red/model.glb",
+  "size": [
+    0.3736568571241577,
+    3.6000057445169755,
+    4.960945801210339
+  ],
+  "min": [
+    -0.18682842856207882,
+    0.00010692336319761964,
+    -2.480472900587749
+  ],
+  "max": [
+    0.18682842856207887,
+    3.600112667880173,
+    2.4804729006225896
+  ],
+  "frontYaw": 1.5707963267948966,
+  "triangles": 1252,
+  "sourceTriangles": 1252,
+  "source": "country/assets/models/2027a248de1b4b70985ff97e708fb50d/source.glb",
+  "sourceBytes": 5646528,
+  "bytes": 955380,
+  "origin": [
+    -380.47673511505127,
+    5.10699162634279,
+    -2.8136111147477436
+  ],
+  "scale": 0.006751,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

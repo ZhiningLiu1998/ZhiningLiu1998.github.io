@@ -1,0 +1,39 @@
+{
+  "id": "wooden-crate",
+  "uid": "wooden_crate_01",
+  "file": "models/wooden-crate/model.glb",
+  "size": [
+    0.8244960308074951,
+    0.34946573122548363,
+    0.4069513323236677
+  ],
+  "min": [
+    -0.41224801540374756,
+    0.00006470069565714387,
+    -0.20392019527798758
+  ],
+  "max": [
+    0.41224801540374756,
+    0.34953043192114075,
+    0.20303113704568013
+  ],
+  "frontYaw": 0,
+  "triangles": 2430,
+  "sourceTriangles": 6576,
+  "source": "harbor/assets/polyhaven/wooden_crate_01/wooden_crate_01.gltf",
+  "sourceBytes": 5612,
+  "bytes": 198772,
+  "origin": [
+    0,
+    -0.008,
+    0.0085
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

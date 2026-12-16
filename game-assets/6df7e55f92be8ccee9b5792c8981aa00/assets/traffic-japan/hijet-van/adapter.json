@@ -1,0 +1,127 @@
+{
+  "id": "hijet-van",
+  "length": 3.361,
+  "rotation": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "anchorOrigin": "source",
+  "eye": [
+    0.8,
+    1.1,
+    0.25
+  ],
+  "hasCockpit": false,
+  "glassNodes": [],
+  "paintMaterials": [],
+  "wheels": [
+    {
+      "front": true,
+      "nodes": [
+        62
+      ],
+      "center": [
+        0.9132,
+        0.2631,
+        -0.5542
+      ],
+      "radius": 0.2633
+    },
+    {
+      "front": true,
+      "nodes": [
+        64
+      ],
+      "center": [
+        0.9077,
+        0.2631,
+        0.5631
+      ],
+      "radius": 0.2633
+    },
+    {
+      "front": false,
+      "nodes": [
+        60
+      ],
+      "center": [
+        -0.9077,
+        0.2631,
+        -0.5631
+      ],
+      "radius": 0.2633
+    },
+    {
+      "front": false,
+      "nodes": [
+        66
+      ],
+      "center": [
+        -0.9132,
+        0.2631,
+        0.5542
+      ],
+      "radius": 0.2633
+    }
+  ],
+  "lamps": [
+    {
+      "nodes": [
+        28
+      ],
+      "kind": "head",
+      "color": 16777215,
+      "intensity": 1.8
+    },
+    {
+      "nodes": [
+        32
+      ],
+      "kind": "brake",
+      "color": 16777215,
+      "intensity": 0.8
+    },
+    {
+      "nodes": [
+        22
+      ],
+      "kind": "reverse",
+      "color": 16777215,
+      "intensity": 1
+    }
+  ],
+  "headlamps": [
+    [
+      1.63,
+      0.72,
+      0.49
+    ],
+    [
+      1.63,
+      0.72,
+      -0.49
+    ]
+  ],
+  "plates": [
+    {
+      "center": [
+        1.735,
+        0.46,
+        0
+      ],
+      "front": true
+    },
+    {
+      "center": [
+        -1.645,
+        0.47,
+        0
+      ],
+      "front": false
+    }
+  ],
+  "nodeMatrices": {},
+  "excludeNodes": []
+}

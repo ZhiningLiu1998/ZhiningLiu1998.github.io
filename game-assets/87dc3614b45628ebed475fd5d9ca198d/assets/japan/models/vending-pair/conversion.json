@@ -1,0 +1,38 @@
+{
+  "id": "vending-pair",
+  "uid": "2b3638c2c2a64633a3e11d473152c909",
+  "file": "models/vending-pair/model.glb",
+  "size": [
+    0.758078084998624,
+    1.8301002870383913,
+    2.093814999358176
+  ],
+  "min": [
+    -0.37903904249913933,
+    1.722844089613318e-12,
+    -1.0469074996796892
+  ],
+  "max": [
+    0.3790390424994846,
+    1.8301002870401142,
+    1.0469074996784868
+  ],
+  "frontYaw": 1.5707963267948966,
+  "triangles": 14006,
+  "sourceTriangles": 14006,
+  "source": "country/assets/models/2b3638c2c2a64633a3e11d473152c909/source.glb",
+  "sourceBytes": 5648836,
+  "bytes": 1312912,
+  "origin": [
+    0.033638466222011304,
+    -1.0056709440056937e-7,
+    -0.0017849014144095676
+  ],
+  "scale": 0.771826,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Two photographic advertising panels and parody can design replaced with plain colour artwork; original UVs, normals and material maps retained"
+  ]
+}

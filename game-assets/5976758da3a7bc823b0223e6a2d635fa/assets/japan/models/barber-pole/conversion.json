@@ -1,0 +1,38 @@
+{
+  "id": "barber-pole",
+  "file": "models/barber-pole/model.glb",
+  "size": [
+    0.2641839047021423,
+    1.7500445815339685,
+    0.2641839047021423
+  ],
+  "min": [
+    -0.13209195235107116,
+    -0.016952498567131102,
+    -0.13209195235107116
+  ],
+  "max": [
+    0.13209195235107116,
+    1.7330920829668373,
+    0.13209195235107116
+  ],
+  "frontYaw": 0,
+  "triangles": 6890,
+  "sourceTriangles": 11958,
+  "source": "harbor/assets/models/8a6f2cd6944c44f8897948ea53e50130/source.glb",
+  "sourceBytes": 863500,
+  "bytes": 172384,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "scale": 0.2387,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Native source origin and PBR material channels retained; placement from harbor/shop-fit.json revision 1"
+  ]
+}

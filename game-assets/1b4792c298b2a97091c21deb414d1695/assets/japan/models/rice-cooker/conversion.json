@@ -1,0 +1,38 @@
+{
+  "id": "rice-cooker",
+  "uid": "0dcc5c7c67d547f28deba21d20d45e9b",
+  "file": "models/rice-cooker/model.glb",
+  "size": [
+    0.2814184522311734,
+    0.3800718542370962,
+    0.4319420772301905
+  ],
+  "min": [
+    -0.14068706704630546,
+    0.000050371092484829266,
+    -0.2686349785652644
+  ],
+  "max": [
+    0.14073138518486794,
+    0.38012222532958106,
+    0.16330709866492607
+  ],
+  "frontYaw": 0,
+  "triangles": 50514,
+  "sourceTriangles": 98192,
+  "source": "tokyo/sources/models/rice-cooker/source.glb",
+  "sourceBytes": 9164636,
+  "bytes": 1383044,
+  "origin": [
+    0,
+    0,
+    0.08
+  ],
+  "scale": 0.155,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification"
+  ]
+}

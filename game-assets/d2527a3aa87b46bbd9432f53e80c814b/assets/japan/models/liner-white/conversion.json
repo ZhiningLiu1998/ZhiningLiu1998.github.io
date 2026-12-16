@@ -1,0 +1,46 @@
+{
+  "id": "liner-white",
+  "uid": "8c9d2b1d4e304d8da6c48e9ef883351c",
+  "file": "models/liner-white/model.glb",
+  "size": [
+    180.27936172485352,
+    43.72586658087897,
+    38.852666644637935
+  ],
+  "min": [
+    -90.1491860961914,
+    -6.459389041816465,
+    -19.444059475735664
+  ],
+  "max": [
+    90.13017562866212,
+    37.26647753906251,
+    19.40860716890227
+  ],
+  "frontYaw": 1.5707963267948966,
+  "triangles": 237197,
+  "sourceTriangles": 1748708,
+  "source": "harbor/assets/models/8c9d2b1d4e304d8da6c48e9ef883351c/source.glb",
+  "sourceBytes": 60372592,
+  "bytes": 3318128,
+  "origin": [
+    -0.1,
+    1.92,
+    0
+  ],
+  "scale": 14.4,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Byte-identical encoded images shared through relative local URIs; texture resolution, geometry, materials and animation unchanged."
+  ],
+  "sharedImages": [
+    "assets/japan/models/_images/c083f6d0287261f6c8dd85d97d17da64facbe7b4e21669aa047ef627d531ff2d.webp",
+    "assets/japan/models/_images/7a65290322775e17335e39807604c789c753f9ecfe43ab4a6f29e3b47c4258e1.webp",
+    "assets/japan/models/_images/450bb07d10b9874518a4ca662af335eed7dd98ecc71bc0f5625c1ff8d019b44e.webp",
+    "assets/japan/models/_images/2b5a8619f7d888eb396838c596be10748d71228ca33cb4cbef1bd8ddbfb5513d.webp",
+    "assets/japan/models/_images/27253e8f95f63955e3c6cdf00320720f5a32362a77cd855979aa39fa59617c29.webp"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ukulele",
+  "uid": "Ukulele_01",
+  "file": "models/ukulele/model.glb",
+  "size": [
+    0.17762696705129866,
+    0.5269626826047897,
+    0.05069082844234435
+  ],
+  "min": [
+    -0.0889266764713681,
+    0.000049248337745666504,
+    -0.02551130920637115
+  ],
+  "max": [
+    0.08870029057993056,
+    0.5270119309425354,
+    0.0251795192359732
+  ],
+  "frontYaw": 0,
+  "triangles": 2804,
+  "sourceTriangles": 8912,
+  "source": "harbor/assets/polyhaven/Ukulele_01/Ukulele_01.gltf",
+  "sourceBytes": 2665,
+  "bytes": 96324,
+  "origin": [
+    0,
+    0,
+    0.0035
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "tool-chest",
+  "uid": "metal_tool_chest",
+  "file": "models/tool-chest/model.glb",
+  "size": [
+    0.6840804219245911,
+    0.6518487865688929,
+    0.40716805224240005
+  ],
+  "min": [
+    -0.3422824327498674,
+    -0.00020191353240797683,
+    -0.20393731371537918
+  ],
+  "max": [
+    0.34179798917472365,
+    0.6516468730364849,
+    0.20323073852702084
+  ],
+  "frontYaw": 0,
+  "triangles": 3916,
+  "sourceTriangles": 13360,
+  "source": "harbor/assets/polyhaven/metal_tool_chest/metal_tool_chest.gltf",
+  "sourceBytes": 12256,
+  "bytes": 116540,
+  "origin": [
+    -0.0265,
+    0.001,
+    0.0065
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

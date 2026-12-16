@@ -1,0 +1,38 @@
+{
+  "id": "wall-shelf-white",
+  "uid": "Shelf_01",
+  "file": "models/wall-shelf-white/model.glb",
+  "size": [
+    1.0034273811432535,
+    2.080310344696045,
+    0.25699930647693076
+  ],
+  "min": [
+    -0.5017136905716267,
+    0,
+    -0.12851023897056177
+  ],
+  "max": [
+    0.5017136905716267,
+    2.080310344696045,
+    0.128489067506369
+  ],
+  "frontYaw": 0,
+  "triangles": 182,
+  "sourceTriangles": 182,
+  "source": "harbor/assets/polyhaven/Shelf_01/Shelf_01.gltf",
+  "sourceBytes": 2617,
+  "bytes": 160712,
+  "origin": [
+    0,
+    0,
+    0.1285
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "book-row",
+  "uid": "book_encyclopedia_set_01",
+  "file": "models/book-row/model.glb",
+  "size": [
+    0.5513030654373894,
+    0.23741818653931634,
+    0.16307058714703784
+  ],
+  "min": [
+    -0.275817926828165,
+    -1.1795664001112982e-8,
+    -0.08157401197590464
+  ],
+  "max": [
+    0.2754851386092244,
+    0.23741817474365234,
+    0.0814965751711332
+  ],
+  "frontYaw": 0,
+  "triangles": 21647,
+  "sourceTriangles": 67306,
+  "source": "harbor/assets/polyhaven/book_encyclopedia_set_01/book_encyclopedia_set_01.gltf",
+  "sourceBytes": 55011,
+  "bytes": 514120,
+  "origin": [
+    0.2565,
+    0,
+    0.0195
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

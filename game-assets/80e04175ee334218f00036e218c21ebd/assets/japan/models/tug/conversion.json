@@ -1,0 +1,37 @@
+{
+  "id": "tug",
+  "uid": "1bbadbe4ab0a4b2599cd3f450942e6fe",
+  "file": "models/tug/model.glb",
+  "size": [
+    13.507760102716784,
+    23.052688677170416,
+    32.894083646989685
+  ],
+  "min": [
+    -6.747695056183984,
+    -5.6846044028444656,
+    -17.327978217053342
+  ],
+  "max": [
+    6.7600650465328,
+    17.368084274325952,
+    15.566105429936343
+  ],
+  "frontYaw": 0,
+  "triangles": 46880,
+  "sourceTriangles": 46880,
+  "source": "harbor/assets/models/1bbadbe4ab0a4b2599cd3f450942e6fe/source.glb",
+  "sourceBytes": 19956392,
+  "bytes": 1425212,
+  "origin": [
+    0,
+    0.4,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

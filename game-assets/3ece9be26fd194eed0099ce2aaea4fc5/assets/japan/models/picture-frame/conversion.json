@@ -1,0 +1,39 @@
+{
+  "id": "picture-frame",
+  "uid": "hanging_picture_frame_01",
+  "file": "models/picture-frame/model.glb",
+  "size": [
+    0.5939640826176589,
+    0.840999960899353,
+    0.015707631948924345
+  ],
+  "min": [
+    -0.29698204130882944,
+    -0.0004999804496765292,
+    -0.007873850609523338
+  ],
+  "max": [
+    0.29698204130882944,
+    0.8404999804496764,
+    0.007833781339401007
+  ],
+  "frontYaw": 0,
+  "triangles": 2582,
+  "sourceTriangles": 2582,
+  "source": "harbor/assets/polyhaven/hanging_picture_frame_01/hanging_picture_frame_01.gltf",
+  "sourceBytes": 6495,
+  "bytes": 79420,
+  "origin": [
+    0,
+    -0.42,
+    0.008
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained",
+    "Removed source glass and factory placeholder artwork; separate licensed photographic cards fill the frame."
+  ]
+}

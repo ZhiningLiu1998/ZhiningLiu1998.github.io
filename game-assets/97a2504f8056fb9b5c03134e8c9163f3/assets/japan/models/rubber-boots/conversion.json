@@ -1,0 +1,39 @@
+{
+  "id": "rubber-boots",
+  "uid": "rubber_boots",
+  "file": "models/rubber-boots/model.glb",
+  "size": [
+    0.8901820336539539,
+    0.37226663080218714,
+    0.26583809232522
+  ],
+  "min": [
+    -0.44491145649780267,
+    0.00001739415165502578,
+    -0.13254915681690294
+  ],
+  "max": [
+    0.4452705771561512,
+    0.37228402495384216,
+    0.13328893550831705
+  ],
+  "frontYaw": 0,
+  "triangles": 5696,
+  "sourceTriangles": 56128,
+  "source": "harbor/assets/polyhaven/rubber_boots/rubber_boots.gltf",
+  "sourceBytes": 6106,
+  "bytes": 72804,
+  "origin": [
+    0,
+    0,
+    -0.001
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

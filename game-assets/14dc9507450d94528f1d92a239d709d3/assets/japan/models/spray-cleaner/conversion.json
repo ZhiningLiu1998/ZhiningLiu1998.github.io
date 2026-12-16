@@ -1,0 +1,39 @@
+{
+  "id": "spray-cleaner",
+  "uid": "all_purpose_cleaner",
+  "file": "models/spray-cleaner/model.glb",
+  "size": [
+    0.15634172551370976,
+    0.31928010719275335,
+    0.11662537318003066
+  ],
+  "min": [
+    -0.07777854364383875,
+    0.0000850961878313683,
+    -0.05831268659001533
+  ],
+  "max": [
+    0.078563181869871,
+    0.3193652033805847,
+    0.05831268659001533
+  ],
+  "frontYaw": 0,
+  "triangles": 1140,
+  "sourceTriangles": 4624,
+  "source": "harbor/assets/polyhaven/all_purpose_cleaner/all_purpose_cleaner.gltf",
+  "sourceBytes": 3211,
+  "bytes": 42672,
+  "origin": [
+    0.0025,
+    0,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

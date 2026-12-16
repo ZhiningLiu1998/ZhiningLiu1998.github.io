@@ -1,0 +1,37 @@
+{
+  "id": "oxford-shoe",
+  "uid": "690fb7be9a3840e5be51d8f0b496b90d",
+  "file": "models/oxford-shoe/model.glb",
+  "size": [
+    0.10145049428661394,
+    0.10576989751911356,
+    0.29672874695465834
+  ],
+  "min": [
+    -0.050751563470352076,
+    0.000023347582742399425,
+    -0.14838808048722527
+  ],
+  "max": [
+    0.05069893081626187,
+    0.10579324510185596,
+    0.14834066646743307
+  ],
+  "frontYaw": 0,
+  "triangles": 11412,
+  "sourceTriangles": 11412,
+  "source": "tokyo/sources/models/oxford-shoe/source.glb",
+  "sourceBytes": 30653576,
+  "bytes": 567432,
+  "origin": [
+    711.47,
+    46.3,
+    543.99
+  ],
+  "scale": 0.006,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

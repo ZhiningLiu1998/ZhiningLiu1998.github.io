@@ -1,0 +1,39 @@
+{
+  "id": "beer-crate",
+  "uid": "69572b4a03bb40428841c9711e940da5",
+  "file": "models/beer-crate/model.glb",
+  "size": [
+    0.38160093128681183,
+    0.33310743850815383,
+    0.2884337981866045
+  ],
+  "min": [
+    -0.19078783690929413,
+    -0.00012083109795371638,
+    -0.14421689909330224
+  ],
+  "max": [
+    0.1908130943775177,
+    0.33298660741020014,
+    0.14421689909330224
+  ],
+  "frontYaw": 0,
+  "triangles": 3434,
+  "sourceTriangles": 20160,
+  "source": "harbor/assets/models/69572b4a03bb40428841c9711e940da5/source.glb",
+  "sourceBytes": 2077224,
+  "bytes": 146504,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

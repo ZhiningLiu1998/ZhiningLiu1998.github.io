@@ -1,0 +1,38 @@
+{
+  "id": "violin",
+  "uid": "e82feef327b941b69d7165e6bd64ca28",
+  "file": "models/violin/model.glb",
+  "size": [
+    0.270845154047491,
+    0.6100337385473891,
+    0.08386229458894201
+  ],
+  "min": [
+    -0.1355575738755228,
+    -0.00029254610270214396,
+    -0.041920584176878356
+  ],
+  "max": [
+    0.13528758017196818,
+    0.6097411924446869,
+    0.041941710412063654
+  ],
+  "frontYaw": 0,
+  "triangles": 2052,
+  "sourceTriangles": 2052,
+  "source": "harbor/assets/models/e82feef327b941b69d7165e6bd64ca28/source.glb",
+  "sourceBytes": 3569760,
+  "bytes": 241956,
+  "origin": [
+    0.049,
+    -0.013,
+    0.01
+  ],
+  "scale": 0.72,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

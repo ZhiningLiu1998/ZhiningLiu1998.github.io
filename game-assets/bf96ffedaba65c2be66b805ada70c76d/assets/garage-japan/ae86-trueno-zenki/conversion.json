@@ -1,0 +1,444 @@
+{
+  "id": "ae86-trueno-zenki",
+  "source": "jdm/models/ae86-trueno-zenki/source.glb",
+  "sourceBytes": 86923332,
+  "outputBytes": 17240876,
+  "triangles": 706212,
+  "textures": 32,
+  "meshSplits": [],
+  "materialRegions": [],
+  "simplification": [],
+  "textureReport": [
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        512
+      ],
+      "outputSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        512
+      ],
+      "outputSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        512
+      ],
+      "outputSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        512
+      ],
+      "outputSize": [
+        1024,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        512
+      ],
+      "outputSize": [
+        1024,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        512
+      ],
+      "outputSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        512
+      ],
+      "outputSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "ae86-trueno-zenki-lamp-zones",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "transformations": [
+    "source geometry retained",
+    "source node poses corrected and specified background nodes excluded",
+    "moving parts separated with their original UVs",
+    "colour and scalar textures capped at 2048 and encoded WebP quality 92",
+    "meshopt compression",
+    "recorded material corrections applied"
+  ],
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ]
+}

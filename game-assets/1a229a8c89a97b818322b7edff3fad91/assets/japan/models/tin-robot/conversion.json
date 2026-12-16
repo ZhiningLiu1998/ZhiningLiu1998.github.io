@@ -1,0 +1,39 @@
+{
+  "id": "tin-robot",
+  "uid": "0454cbfcca314e6380fc770b69c75227",
+  "file": "models/tin-robot/model.glb",
+  "size": [
+    0.10382809456870809,
+    0.29640394794654157,
+    0.07539358753488434
+  ],
+  "min": [
+    -0.05191791423559068,
+    0.000017747143204236912,
+    -0.03799833826894491
+  ],
+  "max": [
+    0.0519101803331174,
+    0.2964216950897458,
+    0.03739524926593943
+  ],
+  "frontYaw": 0,
+  "triangles": 4199,
+  "sourceTriangles": 10653,
+  "source": "harbor/assets/models/0454cbfcca314e6380fc770b69c75227/source.glb",
+  "sourceBytes": 526928,
+  "bytes": 60852,
+  "origin": [
+    -0.0065,
+    -0.023,
+    0.1675
+  ],
+  "scale": 0.05,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

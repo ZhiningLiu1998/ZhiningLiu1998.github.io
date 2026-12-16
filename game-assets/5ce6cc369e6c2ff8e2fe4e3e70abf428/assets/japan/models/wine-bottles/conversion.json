@@ -1,0 +1,39 @@
+{
+  "id": "wine-bottles",
+  "uid": "wine_bottles_01",
+  "file": "models/wine-bottles/model.glb",
+  "size": [
+    0.6763068728539776,
+    0.33136719511821866,
+    0.08015657718328795
+  ],
+  "min": [
+    -0.3380320235495504,
+    -4.656612873077393e-10,
+    -0.039878856358407946
+  ],
+  "max": [
+    0.3382748493044272,
+    0.3313671946525574,
+    0.040277720824879994
+  ],
+  "frontYaw": 0,
+  "triangles": 2998,
+  "sourceTriangles": 28848,
+  "source": "harbor/assets/polyhaven/wine_bottles_01/wine_bottles_01.gltf",
+  "sourceBytes": 29107,
+  "bytes": 325128,
+  "origin": [
+    0.302,
+    0,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

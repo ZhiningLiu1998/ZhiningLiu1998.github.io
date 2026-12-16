@@ -1,0 +1,39 @@
+{
+  "id": "tulip-barrel",
+  "uid": "e0aee5bb029c46c4a7e0d8576403debb",
+  "file": "models/tulip-barrel/model.glb",
+  "size": [
+    0.4472039716895208,
+    0.6613668519386441,
+    0.4535152901597143
+  ],
+  "min": [
+    -0.2236019858447604,
+    0.00014250751858099764,
+    -0.22675764507985705
+  ],
+  "max": [
+    0.2236019858447604,
+    0.6615093594572251,
+    0.22675764507985727
+  ],
+  "frontYaw": 0,
+  "triangles": 5952,
+  "sourceTriangles": 10652,
+  "source": "harbor/assets/models/e0aee5bb029c46c4a7e0d8576403debb/source.glb",
+  "sourceBytes": 6021448,
+  "bytes": 364268,
+  "origin": [
+    0,
+    -0.01,
+    0
+  ],
+  "scale": 0.6,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

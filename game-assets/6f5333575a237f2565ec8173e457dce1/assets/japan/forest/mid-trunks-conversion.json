@@ -1,0 +1,39 @@
+{
+  "source": "02-aether-castle/public/assets/trees",
+  "license": "CC0-1.0",
+  "change": "Retain cloud foliage; replace its tube trunk with the original reduced bark geometry and original bark textures.",
+  "models": [
+    {
+      "name": "fir_a",
+      "level": "mid",
+      "triangles": 895,
+      "woodTriangles": 655,
+      "file": "fir_a-mid.glb",
+      "bytes": 2057628
+    },
+    {
+      "name": "fir_b",
+      "level": "mid",
+      "triangles": 662,
+      "woodTriangles": 470,
+      "file": "fir_b-mid.glb",
+      "bytes": 1104560
+    },
+    {
+      "name": "pine_a",
+      "level": "mid",
+      "triangles": 2545,
+      "woodTriangles": 2305,
+      "file": "pine_a-mid.glb",
+      "bytes": 2084332
+    },
+    {
+      "name": "pine_c",
+      "level": "mid",
+      "triangles": 2405,
+      "woodTriangles": 2213,
+      "file": "pine_c-mid.glb",
+      "bytes": 1215068
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "cash-register",
+  "file": "models/cash-register/model.glb",
+  "size": [
+    0.600516600278005,
+    0.6211410537362099,
+    0.6241817605279624
+  ],
+  "min": [
+    -0.2251950193777606,
+    0.002179764211177826,
+    -0.173473144949272
+  ],
+  "max": [
+    0.3753215809002444,
+    0.6233208179473877,
+    0.45070861557869035
+  ],
+  "frontYaw": 0,
+  "triangles": 5128,
+  "sourceTriangles": 9927,
+  "source": "harbor/assets/polyhaven/CashRegister_01/CashRegister_01.gltf",
+  "sourceBytes": 6300,
+  "bytes": 601684,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Native source origin and PBR material channels retained; placement from harbor/shop-fit.json revision 1"
+  ]
+}

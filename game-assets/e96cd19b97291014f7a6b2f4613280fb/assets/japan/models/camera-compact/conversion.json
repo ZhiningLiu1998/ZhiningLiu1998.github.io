@@ -1,0 +1,39 @@
+{
+  "id": "camera-compact",
+  "uid": "Camera_01",
+  "file": "models/camera-compact/model.glb",
+  "size": [
+    0.21270118973334975,
+    0.07775346616627371,
+    0.26281458139419556
+  ],
+  "min": [
+    -0.10609113501350258,
+    0.0003481290806562967,
+    -0.13104851412773133
+  ],
+  "max": [
+    0.10661005471984718,
+    0.07810159524693,
+    0.13176606726646423
+  ],
+  "frontYaw": 0,
+  "triangles": 4396,
+  "sourceTriangles": 26987,
+  "source": "harbor/assets/polyhaven/Camera_01/Camera_01.gltf",
+  "sourceBytes": 9886,
+  "bytes": 198320,
+  "origin": [
+    -0.029,
+    0,
+    0.0705
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

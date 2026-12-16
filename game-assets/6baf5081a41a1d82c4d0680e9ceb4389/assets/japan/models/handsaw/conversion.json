@@ -1,0 +1,39 @@
+{
+  "id": "handsaw",
+  "uid": "handsaw_wood",
+  "file": "models/handsaw/model.glb",
+  "size": [
+    0.040317865949956656,
+    0.1665429089168468,
+    0.6327085793018341
+  ],
+  "min": [
+    -0.019775880081995368,
+    0.000058557505420900324,
+    -0.31597617697715763
+  ],
+  "max": [
+    0.02054198586796129,
+    0.1666014664222677,
+    0.3167324023246765
+  ],
+  "frontYaw": 0,
+  "triangles": 1139,
+  "sourceTriangles": 2548,
+  "source": "harbor/assets/polyhaven/handsaw_wood/handsaw_wood.gltf",
+  "sourceBytes": 2762,
+  "bytes": 86580,
+  "origin": [
+    -0.0005,
+    -0.085,
+    0.2295
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

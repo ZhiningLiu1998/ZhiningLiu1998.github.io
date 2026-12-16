@@ -1,0 +1,39 @@
+{
+  "id": "sake-set",
+  "uid": "bccaf8335a534afca80878cd46b1b243",
+  "file": "models/sake-set/model.glb",
+  "size": [
+    0.14485100795476372,
+    0.17954189758300781,
+    0.15804262105088107
+  ],
+  "min": [
+    -0.07242321499998267,
+    0,
+    -0.07902334231830516
+  ],
+  "max": [
+    0.07242779295478105,
+    0.17954189758300781,
+    0.07901927873257591
+  ],
+  "frontYaw": 0,
+  "triangles": 2284,
+  "sourceTriangles": 3480,
+  "source": "harbor/assets/models/bccaf8335a534afca80878cd46b1b243/source.glb",
+  "sourceBytes": 2440616,
+  "bytes": 65528,
+  "origin": [
+    2.845,
+    0,
+    -2.316
+  ],
+  "scale": 0.0072,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

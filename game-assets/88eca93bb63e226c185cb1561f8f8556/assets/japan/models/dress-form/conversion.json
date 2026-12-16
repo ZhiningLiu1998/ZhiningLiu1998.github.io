@@ -1,0 +1,37 @@
+{
+  "id": "dress-form",
+  "uid": "54a9bcdee322446e9902660f74cfdd4f",
+  "file": "models/dress-form/model.glb",
+  "size": [
+    0.5525962650875628,
+    1.731559894627921,
+    0.5525962650875628
+  ],
+  "min": [
+    -0.2762981325437814,
+    0,
+    -0.2762981325437814
+  ],
+  "max": [
+    0.2762981325437814,
+    1.731559894627921,
+    0.2762981325437814
+  ],
+  "frontYaw": 0,
+  "triangles": 5916,
+  "sourceTriangles": 5916,
+  "source": "tokyo/sources/models/dress-form/source.glb",
+  "sourceBytes": 3753304,
+  "bytes": 260276,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

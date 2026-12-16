@@ -1,0 +1,39 @@
+{
+  "id": "rubber-duck",
+  "uid": "rubber_duck_toy",
+  "file": "models/rubber-duck/model.glb",
+  "size": [
+    0.21349073787355027,
+    0.2854630635628881,
+    0.30000218749046326
+  ],
+  "min": [
+    -0.10674536521148484,
+    0.000007123428097277618,
+    -0.15009377086162567
+  ],
+  "max": [
+    0.10674537266206544,
+    0.28547018699098536,
+    0.14990841662883758
+  ],
+  "frontYaw": 0,
+  "triangles": 1898,
+  "sourceTriangles": 4288,
+  "source": "harbor/assets/polyhaven/rubber_duck_toy/rubber_duck_toy.gltf",
+  "sourceBytes": 3180,
+  "bytes": 41104,
+  "origin": [
+    0,
+    0,
+    0.004
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

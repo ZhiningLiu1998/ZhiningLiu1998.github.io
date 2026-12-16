@@ -1,0 +1,144 @@
+{
+  "id": "canter-1975",
+  "length": 4.659,
+  "rotation": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "anchorOrigin": "source",
+  "eye": [
+    1.18,
+    1.42,
+    0.435
+  ],
+  "hasCockpit": false,
+  "glassNodes": [],
+  "paintMaterials": [],
+  "excludeNodes": [],
+  "wheels": [
+    {
+      "front": true,
+      "nodes": [
+        "wheel_90_0",
+        "wheel_102_0",
+        "wheel_118_0",
+        "wheel_104_0"
+      ],
+      "center": [
+        1.234,
+        0.362,
+        -0.719
+      ],
+      "radius": 0.362,
+      "fixedNodes": []
+    },
+    {
+      "front": true,
+      "nodes": [
+        "wheel_90_1",
+        "wheel_102_1",
+        "wheel_118_1",
+        "wheel_104_1"
+      ],
+      "center": [
+        1.234,
+        0.362,
+        0.719
+      ],
+      "radius": 0.362,
+      "fixedNodes": []
+    },
+    {
+      "front": false,
+      "nodes": [
+        "wheel_126_2",
+        "wheel_128_2",
+        "wheel_218_2",
+        "wheel_130_2"
+      ],
+      "center": [
+        -1.234,
+        0.362,
+        -0.618
+      ],
+      "radius": 0.362,
+      "fixedNodes": []
+    },
+    {
+      "front": false,
+      "nodes": [
+        "wheel_126_3",
+        "wheel_128_3",
+        "wheel_218_3",
+        "wheel_130_3"
+      ],
+      "center": [
+        -1.234,
+        0.362,
+        0.618
+      ],
+      "radius": 0.362,
+      "fixedNodes": []
+    }
+  ],
+  "lamps": [
+    {
+      "nodes": [
+        230
+      ],
+      "kind": "head",
+      "color": 16775386,
+      "intensity": 1.8
+    },
+    {
+      "nodes": [
+        80,
+        232
+      ],
+      "kind": "marker",
+      "color": 16777215,
+      "intensity": 0.35
+    },
+    {
+      "nodes": [
+        106
+      ],
+      "kind": "brake",
+      "color": 16777215,
+      "intensity": 0.65
+    }
+  ],
+  "headlamps": [
+    [
+      2.165,
+      0.663,
+      -0.553
+    ],
+    [
+      2.165,
+      0.663,
+      0.553
+    ]
+  ],
+  "plates": [
+    {
+      "center": [
+        2.235,
+        0.445,
+        0
+      ],
+      "front": true
+    },
+    {
+      "center": [
+        -2.365,
+        0.636,
+        0
+      ],
+      "front": false
+    }
+  ],
+  "nodeMatrices": {}
+}

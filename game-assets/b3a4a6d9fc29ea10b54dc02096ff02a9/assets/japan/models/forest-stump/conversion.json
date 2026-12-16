@@ -1,0 +1,39 @@
+{
+  "id": "forest-stump",
+  "uid": "tree_stump_01",
+  "file": "models/forest-stump/model.glb",
+  "size": [
+    1.4254820331843345,
+    0.5709582898099237,
+    1.587491750717163
+  ],
+  "min": [
+    -0.7127292744771465,
+    0.00016565456593969907,
+    -0.7934565246105194
+  ],
+  "max": [
+    0.712752758707188,
+    0.5711239443758633,
+    0.7940352261066437
+  ],
+  "frontYaw": 0,
+  "triangles": 2256,
+  "sourceTriangles": 41046,
+  "source": "country/assets/polyhaven/tree_stump_01/tree_stump_01.gltf",
+  "sourceBytes": 2793,
+  "bytes": 1081496,
+  "origin": [
+    -0.07164418697357178,
+    -0.1929784119129181,
+    0.03471389412879944
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Original public model selected by named node and normalized to its bottom centre; source and file checks retained in country/assets/polyhaven/tree_stump_01/source.json"
+  ]
+}

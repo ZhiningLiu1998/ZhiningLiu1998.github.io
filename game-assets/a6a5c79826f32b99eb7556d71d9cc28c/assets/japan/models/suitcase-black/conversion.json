@@ -1,0 +1,38 @@
+{
+  "id": "suitcase-black",
+  "uid": "dad21b61a3044db0a6088a43f54d25bf",
+  "file": "models/suitcase-black/model.glb",
+  "size": [
+    0.8146601733268755,
+    0.2521812778314643,
+    0.5071622495223169
+  ],
+  "min": [
+    -0.40740790081602557,
+    0.0001581248577969957,
+    -0.23399816489708009
+  ],
+  "max": [
+    0.4072522725108499,
+    0.2523394026892613,
+    0.27316408462523684
+  ],
+  "frontYaw": 0,
+  "triangles": 7792,
+  "sourceTriangles": 7792,
+  "source": "tokyo/sources/models/suitcase-black/source.glb",
+  "sourceBytes": 43482608,
+  "bytes": 525792,
+  "origin": [
+    0.429,
+    0.003,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Only the closed suitcase retained; the separate open duplicate excluded"
+  ]
+}

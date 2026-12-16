@@ -1,0 +1,39 @@
+{
+  "id": "forest-log",
+  "uid": "dead_tree_trunk",
+  "file": "models/forest-log/model.glb",
+  "size": [
+    3.0444847345352173,
+    0.28468584937943375,
+    0.2750228832125078
+  ],
+  "min": [
+    -1.5212015509605408,
+    0.0028547080328397145,
+    -0.13863374863860062
+  ],
+  "max": [
+    1.5232831835746765,
+    0.28754055741227347,
+    0.13638913457390717
+  ],
+  "frontYaw": 0,
+  "triangles": 1424,
+  "sourceTriangles": 101802,
+  "source": "country/assets/polyhaven/dead_tree_trunk/dead_tree_trunk.gltf",
+  "sourceBytes": 2812,
+  "bytes": 820740,
+  "origin": [
+    -0.013593018054962158,
+    -0.02773353084921837,
+    -0.03203912079334259
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Original public model selected by named node and normalized to its bottom centre; source and file checks retained in country/assets/polyhaven/dead_tree_trunk/source.json"
+  ]
+}

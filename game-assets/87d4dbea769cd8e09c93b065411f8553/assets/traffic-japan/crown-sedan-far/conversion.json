@@ -1,0 +1,46 @@
+{
+  "id": "crown-sedan-far",
+  "source": "tokyo/sources/models/crown-sedan/source.glb",
+  "sourceBytes": 5423756,
+  "outputBytes": 969456,
+  "triangles": 12882,
+  "textures": 19,
+  "meshSplits": [
+    {
+      "sourceNode": 203,
+      "name": "wheel_203_0",
+      "triangles": 190,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 203,
+      "name": "wheel_203_1",
+      "triangles": 254,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 203,
+      "name": "wheel_203_2",
+      "triangles": 190,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 203,
+      "name": "wheel_203_3",
+      "triangles": 190,
+      "wheelIndex": 3,
+      "fixed": false
+    }
+  ],
+  "transformations": "uniform source geometry retained; source node poses corrected; shadow card excluded when specified; moving parts split without changing UVs or triangles when required; textures capped at 2048 and encoded WebP quality 92; meshopt compression",
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ]
+}

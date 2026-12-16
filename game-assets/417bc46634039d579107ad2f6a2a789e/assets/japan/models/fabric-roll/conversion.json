@@ -1,0 +1,38 @@
+{
+  "id": "fabric-roll",
+  "uid": "6ed8a7f49e81406287bab1b9e3abd2ad",
+  "file": "models/fabric-roll/model.glb",
+  "size": [
+    0.22995101101438414,
+    1.2000000033424856,
+    0.20085579283542368
+  ],
+  "min": [
+    -0.11497550550719207,
+    -1.741678357092269e-9,
+    -0.10042789642415083
+  ],
+  "max": [
+    0.11497550550719207,
+    1.2000000016008072,
+    0.10042789641127285
+  ],
+  "frontYaw": 0,
+  "triangles": 716,
+  "sourceTriangles": 716,
+  "source": "harbor/assets/models/6ed8a7f49e81406287bab1b9e3abd2ad/source.glb",
+  "sourceBytes": 4003044,
+  "bytes": 48148,
+  "origin": [
+    0,
+    -1,
+    0
+  ],
+  "scale": 0.6,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

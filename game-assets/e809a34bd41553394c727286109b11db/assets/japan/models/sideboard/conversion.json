@@ -1,0 +1,38 @@
+{
+  "id": "sideboard",
+  "uid": "WoodenTable_03",
+  "file": "models/sideboard/model.glb",
+  "size": [
+    1.3268529176712036,
+    0.8300372663479822,
+    0.5752909476177429
+  ],
+  "min": [
+    -0.6632448120117187,
+    0.00002212805838502918,
+    -0.28738385029519
+  ],
+  "max": [
+    0.6636081056594849,
+    0.8300593944063672,
+    0.28790709732255293
+  ],
+  "frontYaw": 0,
+  "triangles": 2298,
+  "sourceTriangles": 2298,
+  "source": "harbor/assets/polyhaven/WoodenTable_03/WoodenTable_03.gltf",
+  "sourceBytes": 9950,
+  "bytes": 184324,
+  "origin": [
+    0.0045,
+    0,
+    0.0065
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

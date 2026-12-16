@@ -1,0 +1,54 @@
+{
+  "id": "guardrail-white",
+  "uid": "233c336af3bb460d82dafa13f730b9c0",
+  "file": "models/guardrail-white/model.glb",
+  "size": [
+    0.26342817878332914,
+    0.7877849433548008,
+    5.194324582633891
+  ],
+  "min": [
+    -0.06742403152389914,
+    -9.310916482263565e-9,
+    -2.5971622230265834
+  ],
+  "max": [
+    0.19600414725943,
+    0.7877849340438843,
+    2.5971623596073075
+  ],
+  "frontYaw": 0,
+  "triangles": 7524,
+  "sourceTriangles": 7524,
+  "source": "country/assets/models/233c336af3bb460d82dafa13f730b9c0/source.glb",
+  "sourceBytes": 17973724,
+  "bytes": 91156,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "guardrail": {
+    "halfPeriod": 2.07
+  },
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "White variant retained; dirt/rust variants and source asphalt foot pads omitted",
+    "Source surfaces clipped at z=-2.07 and z=2.07 metres into a repeatable body and two original round ends; UVs interpolated at each cut",
+    "Primitives merged by material within each part; source normals retained",
+    "Textures stored as immutable local files beside the model"
+  ],
+  "textures": [
+    {
+      "file": "models/_images/d614aa77ffe3b1dc5de9d57491d6308828d6d7d5966784e267d05d5040f4a0bb-0.webp",
+      "bytes": 609880
+    },
+    {
+      "file": "models/_images/f48d0d3fc3d45dca951e15336e546413d145ed62e05868f02fe33f91365f7934-1.webp",
+      "bytes": 61428
+    }
+  ]
+}

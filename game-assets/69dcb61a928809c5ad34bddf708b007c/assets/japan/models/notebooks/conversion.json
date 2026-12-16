@@ -1,0 +1,39 @@
+{
+  "id": "notebooks",
+  "uid": "binder_notebook",
+  "file": "models/notebooks/model.glb",
+  "size": [
+    0.5832321334563714,
+    0.02363644484064469,
+    0.19955918937921524
+  ],
+  "min": [
+    -0.2913119888305664,
+    0.00031794315453136796,
+    -0.09955225884914398
+  ],
+  "max": [
+    0.29192014462580496,
+    0.023954387995176057,
+    0.10000693053007126
+  ],
+  "frontYaw": 0,
+  "triangles": 1477,
+  "sourceTriangles": 18077,
+  "source": "harbor/assets/polyhaven/binder_notebook/binder_notebook.gltf",
+  "sourceBytes": 4309,
+  "bytes": 63756,
+  "origin": [
+    0.135,
+    -0.002,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

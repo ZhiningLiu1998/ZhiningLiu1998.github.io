@@ -1,0 +1,46 @@
+{
+  "id": "house-tiled-engawa-annex",
+  "uid": "771899f2af8a4b57aa98b1ca1ae83034",
+  "placementId": "minka-3",
+  "file": "models/house-tiled-engawa-annex/model.glb",
+  "size": [
+    11.183561153780147,
+    8.171539081597391,
+    9.08111856543702
+  ],
+  "min": [
+    -5.591780576892507,
+    0.00029054853480481313,
+    -4.540559282719903
+  ],
+  "max": [
+    5.591780576887641,
+    8.171829630132196,
+    4.540559282717117
+  ],
+  "frontYaw": 1.5707963267948966,
+  "triangles": 15362,
+  "sourceTriangles": 15362,
+  "source": "country/assets/models/771899f2af8a4b57aa98b1ca1ae83034/source.glb",
+  "sourceBytes": 15062300,
+  "bytes": 364896,
+  "origin": [
+    0.037069954846712605,
+    -1.3772607114033235,
+    0.015197007103517013
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Clearcoat removed from wood and plaster",
+    "Original window triangles separated for timed warm interior lighting; paper material corrected",
+    "Byte-identical encoded images shared through relative local URIs; texture resolution, geometry, materials and animation unchanged."
+  ],
+  "sharedImages": [
+    "assets/japan/models/_images/bfabbcf9796c8d7b2e72e8e77e85b89b957e966050641fdf606dfc98f8ea42e5.webp",
+    "assets/japan/models/_images/e9309bb20176e45044b8aa823fd50a8cb5ea62787f9a8ae3c49c32ba3c903298.webp",
+    "assets/japan/models/_images/3d8f419ed4999e716b91bbd89a42287353ba1992e31d507fda210d1ed359390b.webp"
+  ]
+}

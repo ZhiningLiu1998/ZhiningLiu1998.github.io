@@ -1,0 +1,38 @@
+{
+  "id": "camera-tele",
+  "uid": "95ea9360e2a24e35ba56c2c9e020bc2a",
+  "file": "models/camera-tele/model.glb",
+  "size": [
+    0.32475316692543166,
+    0.14831008627310874,
+    0.2066778945922852
+  ],
+  "min": [
+    -0.16237704961586136,
+    -0.000006212463294269499,
+    -0.1033388655395508
+  ],
+  "max": [
+    0.1623761173095703,
+    0.14830387380981447,
+    0.10333902905273439
+  ],
+  "frontYaw": 0,
+  "triangles": 3456,
+  "sourceTriangles": 3456,
+  "source": "harbor/assets/models/95ea9360e2a24e35ba56c2c9e020bc2a/source.glb",
+  "sourceBytes": 3950048,
+  "bytes": 210484,
+  "origin": [
+    82.3315,
+    -41.656,
+    -1.502
+  ],
+  "scale": 0.0015,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

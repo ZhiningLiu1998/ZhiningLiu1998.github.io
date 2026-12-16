@@ -1,0 +1,39 @@
+{
+  "id": "spinning-top",
+  "uid": "e91f8742370a420e9102dc13e9eb29c9",
+  "file": "models/spinning-top/model.glb",
+  "size": [
+    0.2208679570434867,
+    0.2996962430054434,
+    0.22085814064008813
+  ],
+  "min": [
+    -0.11043384999844766,
+    -3.151548590984987e-7,
+    -0.1104291933993367
+  ],
+  "max": [
+    0.11043410704503903,
+    0.2996959278505843,
+    0.11042894724075143
+  ],
+  "frontYaw": 0,
+  "triangles": 7424,
+  "sourceTriangles": 7424,
+  "source": "harbor/assets/models/e91f8742370a420e9102dc13e9eb29c9/source.glb",
+  "sourceBytes": 4669556,
+  "bytes": 313612,
+  "origin": [
+    -4.692,
+    -10.24,
+    3.6135
+  ],
+  "scale": 0.00034,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

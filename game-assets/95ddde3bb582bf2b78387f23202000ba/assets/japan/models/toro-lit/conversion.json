@@ -1,0 +1,37 @@
+{
+  "id": "toro-lit",
+  "uid": "e0417d1e05984727a50f9ab1451d162d",
+  "file": "models/toro-lit/model.glb",
+  "size": [
+    0.8322714553413633,
+    1.9000236713112182,
+    0.8322714800360725
+  ],
+  "min": [
+    -0.41613572767068163,
+    2.1227464230832993e-13,
+    -0.41613574001272163
+  ],
+  "max": [
+    0.41613572767068163,
+    1.9000236713114305,
+    0.4161357400233509
+  ],
+  "frontYaw": 0,
+  "triangles": 3140,
+  "sourceTriangles": 3140,
+  "source": "country/assets/models/e0417d1e05984727a50f9ab1451d162d/source.glb",
+  "sourceBytes": 31049656,
+  "bytes": 1745636,
+  "origin": [
+    -56.05955123901367,
+    5.347913534080426,
+    175.8671445693833
+  ],
+  "scale": 0.013001,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

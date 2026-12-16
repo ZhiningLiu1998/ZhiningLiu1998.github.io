@@ -1,0 +1,37 @@
+{
+  "id": "electric-fan",
+  "uid": "2dc339164cc14ff5bd6f906387ca29ff",
+  "file": "models/electric-fan/model.glb",
+  "size": [
+    0.5597375768850739,
+    0.5986350392964397,
+    0.5172798808614847
+  ],
+  "min": [
+    -0.19815014555923616,
+    0.0000012653344822477486,
+    -0.4150550609282647
+  ],
+  "max": [
+    0.3615874313258377,
+    0.598636304630922,
+    0.10222481993321994
+  ],
+  "frontYaw": 0,
+  "triangles": 105692,
+  "sourceTriangles": 105692,
+  "source": "tokyo/sources/models/electric-fan/source.glb",
+  "sourceBytes": 5605552,
+  "bytes": 1637576,
+  "origin": [
+    154,
+    -20.9,
+    0
+  ],
+  "scale": 0.00008,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

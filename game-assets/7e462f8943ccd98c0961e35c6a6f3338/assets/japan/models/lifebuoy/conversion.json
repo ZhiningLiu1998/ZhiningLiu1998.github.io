@@ -1,0 +1,37 @@
+{
+  "id": "lifebuoy",
+  "uid": "5b6923b5185f4e15b9c16a58ca4a2d5b",
+  "file": "models/lifebuoy/model.glb",
+  "size": [
+    0.7235603587171268,
+    0.7622705931807885,
+    0.18388381122050224
+  ],
+  "min": [
+    -0.3636549361716127,
+    -0.3791299456049596,
+    0.000058091408595098426
+  ],
+  "max": [
+    0.35990542254551405,
+    0.38314064757582883,
+    0.18394190262909732
+  ],
+  "frontYaw": 0,
+  "triangles": 8592,
+  "sourceTriangles": 8592,
+  "source": "harbor/assets/models/5b6923b5185f4e15b9c16a58ca4a2d5b/source.glb",
+  "sourceBytes": 7438128,
+  "bytes": 1282728,
+  "origin": [
+    0,
+    -0.115,
+    0
+  ],
+  "scale": 0.8,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "dress-form-1900",
+  "uid": "6353b94707ae4e799509364efb4480c1",
+  "file": "models/dress-form-1900/model.glb",
+  "size": [
+    0.3929679422815011,
+    1.4505329735602537,
+    0.454766241866427
+  ],
+  "min": [
+    -0.19651460563512946,
+    0.00002830343955306791,
+    -0.22744309210487723
+  ],
+  "max": [
+    0.19645333664637166,
+    1.4505612769998066,
+    0.22732314976154977
+  ],
+  "frontYaw": 0,
+  "triangles": 18450,
+  "sourceTriangles": 18450,
+  "source": "tokyo/sources/models/dress-form-1900/source.glb",
+  "sourceBytes": 39042416,
+  "bytes": 608384,
+  "origin": [
+    -5.51,
+    0.406,
+    0.242
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

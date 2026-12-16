@@ -1,0 +1,39 @@
+{
+  "id": "high-heel",
+  "uid": "e8546f13d2ef4c7b86a35df74d03f030",
+  "file": "models/high-heel/model.glb",
+  "size": [
+    0.09526688869484415,
+    0.14025602084622285,
+    0.24249282233095254
+  ],
+  "min": [
+    -0.04756996537296822,
+    -0.00001296227737385136,
+    -0.12121229330963257
+  ],
+  "max": [
+    0.04769692332187593,
+    0.140243058568849,
+    0.12128052902131997
+  ],
+  "frontYaw": 0,
+  "triangles": 1422,
+  "sourceTriangles": 4788,
+  "source": "harbor/assets/models/e8546f13d2ef4c7b86a35df74d03f030/source.glb",
+  "sourceBytes": 1400216,
+  "bytes": 50904,
+  "origin": [
+    0.2515,
+    0,
+    0.0085
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

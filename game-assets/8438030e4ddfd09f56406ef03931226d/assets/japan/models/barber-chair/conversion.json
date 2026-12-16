@@ -1,0 +1,37 @@
+{
+  "id": "barber-chair",
+  "file": "models/barber-chair/model.glb",
+  "size": [
+    0.7566129834863382,
+    1.4890052630568675,
+    1.327958031016292
+  ],
+  "min": [
+    -0.3936969921694615,
+    -5.504142563950154e-8,
+    -0.44216255024954765
+  ],
+  "max": [
+    0.3629159913168767,
+    1.489005208015442,
+    0.8857954807667443
+  ],
+  "frontYaw": 0,
+  "triangles": 4280,
+  "sourceTriangles": 4280,
+  "source": "harbor/assets/polyhaven/BarberShopChair_01/BarberShopChair_01.gltf",
+  "sourceBytes": 2706,
+  "bytes": 671528,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Native source origin and PBR material channels retained; placement from harbor/shop-fit.json revision 1"
+  ]
+}

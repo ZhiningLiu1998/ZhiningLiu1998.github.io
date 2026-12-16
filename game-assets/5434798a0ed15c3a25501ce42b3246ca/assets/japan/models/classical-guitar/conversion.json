@@ -1,0 +1,38 @@
+{
+  "id": "classical-guitar",
+  "uid": "e1f5d7cda8f24638abb83a677d1e5c05",
+  "file": "models/classical-guitar/model.glb",
+  "size": [
+    0.11185459376948152,
+    1.0014042278909836,
+    0.38730417126792915
+  ],
+  "min": [
+    -0.05586416607972812,
+    1.956571946681862e-7,
+    -0.1936726721179567
+  ],
+  "max": [
+    0.0559904276897534,
+    1.0014044235481783,
+    0.19363149914997246
+  ],
+  "frontYaw": 0,
+  "triangles": 3994,
+  "sourceTriangles": 3994,
+  "source": "harbor/assets/models/e1f5d7cda8f24638abb83a677d1e5c05/source.glb",
+  "sourceBytes": 2736420,
+  "bytes": 132136,
+  "origin": [
+    -0.011,
+    -1.613,
+    0
+  ],
+  "scale": 0.205,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

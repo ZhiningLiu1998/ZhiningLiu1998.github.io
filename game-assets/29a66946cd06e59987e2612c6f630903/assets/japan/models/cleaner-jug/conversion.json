@@ -1,0 +1,39 @@
+{
+  "id": "cleaner-jug",
+  "uid": "multi_cleaner_5_litre",
+  "file": "models/cleaner-jug/model.glb",
+  "size": [
+    0.21921220354103133,
+    0.3002644542023649,
+    0.10579403435670957
+  ],
+  "min": [
+    -0.1096985512567713,
+    -6.274889940982575e-9,
+    -0.052897000414548444
+  ],
+  "max": [
+    0.10951365228426002,
+    0.300264447927475,
+    0.05289703394216113
+  ],
+  "frontYaw": 0,
+  "triangles": 1216,
+  "sourceTriangles": 4332,
+  "source": "harbor/assets/polyhaven/multi_cleaner_5_litre/multi_cleaner_5_litre.gltf",
+  "sourceBytes": 4406,
+  "bytes": 47700,
+  "origin": [
+    -0.005,
+    0,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

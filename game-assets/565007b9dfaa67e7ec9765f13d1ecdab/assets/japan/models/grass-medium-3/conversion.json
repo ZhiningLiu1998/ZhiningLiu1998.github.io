@@ -1,0 +1,57 @@
+{
+  "id": "grass-medium-3",
+  "uid": "grass_medium_02",
+  "file": "models/grass-medium-3/model.glb",
+  "size": [
+    0.317390546158093,
+    0.2603850612539024,
+    0.36192573606967926
+  ],
+  "min": [
+    -0.1586952730790465,
+    -0.000004279014243213641,
+    -0.18096286803483963
+  ],
+  "max": [
+    0.1586952730790465,
+    0.26038078223965916,
+    0.18096286803483963
+  ],
+  "frontYaw": 0,
+  "triangles": 2489,
+  "sourceTriangles": 2489,
+  "source": "country/assets/polyhaven/grass_medium_02/grass_medium_02.gltf",
+  "sourceBytes": 8864,
+  "bytes": 37604,
+  "origin": [
+    0.7670860812067986,
+    -0.005133261438459158,
+    0.027095608413219452
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Original foliage masks merged into albedo alpha",
+    "Separate source foliage alpha restored; transparent RGB extended eight pixels; RGBA PNG retained for clean mip edges",
+    "Byte-identical encoded images shared through relative local URIs; texture resolution, geometry, materials and animation unchanged."
+  ],
+  "alphaRepair": [
+    {
+      "material": "grass_medium_02",
+      "mask": "country/assets/polyhaven/grass_medium_02/textures/grass_medium_02_alpha_1k.png",
+      "width": 1024,
+      "height": 1024,
+      "opaqueFraction": 0.1012125015258789,
+      "dilationPixels": 8,
+      "encoding": "RGBA PNG",
+      "bytes": 422978
+    }
+  ],
+  "sharedImages": [
+    "assets/japan/models/_images/9c712ca64a961a67e29d87c37a26fb456938925d13c69f2b28a760cf96551c34.webp",
+    "assets/japan/models/_images/db739afd48de955c9774abc8476535e0ad9429447c840910c50b64845c4fc614.png",
+    "assets/japan/models/_images/a8721efca966507f45cf7e156e724575dae7d52c01a832dc01d96c943f74fedb.webp"
+  ]
+}

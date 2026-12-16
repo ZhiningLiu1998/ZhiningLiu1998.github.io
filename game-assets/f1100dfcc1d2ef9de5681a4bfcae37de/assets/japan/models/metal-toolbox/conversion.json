@@ -1,0 +1,39 @@
+{
+  "id": "metal-toolbox",
+  "uid": "metal_toolbox",
+  "file": "models/metal-toolbox/model.glb",
+  "size": [
+    0.400009885430336,
+    0.3047193587111039,
+    0.27016380771805126
+  ],
+  "min": [
+    -0.2000098153948784,
+    0.000003628704470536037,
+    -0.13485715266518555
+  ],
+  "max": [
+    0.2000000700354576,
+    0.3047229874155744,
+    0.1353066550528657
+  ],
+  "frontYaw": 0,
+  "triangles": 3316,
+  "sourceTriangles": 14228,
+  "source": "harbor/assets/polyhaven/metal_toolbox/metal_toolbox.gltf",
+  "sourceBytes": 10717,
+  "bytes": 109980,
+  "origin": [
+    0,
+    0,
+    -0.0215
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "pontiac-fiero-gt-1987",
+  "source": "imports/sources/texverse/7ec4815d28124814bbbfb4fb80d6a619/source.glb",
+  "sourceBytes": 14840332,
+  "outputBytes": 3724736,
+  "triangles": 273015,
+  "textures": 9,
+  "meshSplits": [
+    {
+      "sourceNode": 66,
+      "name": "wheel_66_0",
+      "triangles": 1033,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 66,
+      "name": "wheel_66_1",
+      "triangles": 1034,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 66,
+      "name": "wheel_66_2",
+      "triangles": 1033,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 66,
+      "name": "wheel_66_3",
+      "triangles": 1033,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 67,
+      "name": "wheel_67_0",
+      "triangles": 128,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 67,
+      "name": "wheel_67_1",
+      "triangles": 128,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 67,
+      "name": "wheel_67_2",
+      "triangles": 128,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 67,
+      "name": "wheel_67_3",
+      "triangles": 128,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 68,
+      "name": "wheel_68_0",
+      "triangles": 64,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 68,
+      "name": "wheel_68_1",
+      "triangles": 64,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 68,
+      "name": "wheel_68_2",
+      "triangles": 64,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 68,
+      "name": "wheel_68_3",
+      "triangles": 64,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 70,
+      "name": "wheel_70_0",
+      "triangles": 1920,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 70,
+      "name": "wheel_70_1",
+      "triangles": 1920,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 70,
+      "name": "wheel_70_2",
+      "triangles": 1920,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 70,
+      "name": "wheel_70_3",
+      "triangles": 1920,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 71,
+      "name": "wheel_71_0",
+      "triangles": 240,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 71,
+      "name": "wheel_71_1",
+      "triangles": 240,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 71,
+      "name": "wheel_71_2",
+      "triangles": 240,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 71,
+      "name": "wheel_71_3",
+      "triangles": 240,
+      "wheelIndex": 3,
+      "fixed": false
+    }
+  ],
+  "transformations": "uniform source geometry retained; source node poses corrected; shadow card excluded when specified; moving parts split without changing UVs or triangles when required; textures capped at 2048 and encoded WebP quality 92; meshopt compression",
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ]
+}

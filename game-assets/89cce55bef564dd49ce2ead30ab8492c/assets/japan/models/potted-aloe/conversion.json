@@ -1,0 +1,39 @@
+{
+  "id": "potted-aloe",
+  "uid": "potted_plant_04",
+  "file": "models/potted-aloe/model.glb",
+  "size": [
+    0.16716685831731187,
+    0.2670703613639687,
+    0.18427816778421402
+  ],
+  "min": [
+    -0.08349179170718107,
+    0.0005092746408118937,
+    -0.09244315838813782
+  ],
+  "max": [
+    0.08367506661013081,
+    0.26757963600478063,
+    0.0918350093960762
+  ],
+  "frontYaw": 0,
+  "triangles": 3273,
+  "sourceTriangles": 8929,
+  "source": "harbor/assets/polyhaven/potted_plant_04/potted_plant_04.gltf",
+  "sourceBytes": 7081,
+  "bytes": 102932,
+  "origin": [
+    0,
+    0,
+    0.0085
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "porsche-930-turbo",
+  "source": "imports/sources/texverse/8568d9d14a994b9cae59499f0dbed21e/source.glb",
+  "sourceBytes": 74151648,
+  "outputBytes": 9786504,
+  "triangles": 241258,
+  "textures": 25,
+  "transformations": "uniform source geometry retained; source node poses corrected; shadow card excluded when specified; textures capped at 2048 and encoded WebP quality 92; meshopt compression",
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ]
+}

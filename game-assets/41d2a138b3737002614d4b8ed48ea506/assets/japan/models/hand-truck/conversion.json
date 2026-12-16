@@ -1,0 +1,39 @@
+{
+  "id": "hand-truck",
+  "uid": "hand_truck",
+  "file": "models/hand-truck/model.glb",
+  "size": [
+    0.5933062915988709,
+    1.4021541476249695,
+    0.6920694305105329
+  ],
+  "min": [
+    -0.29665316070059666,
+    0.0003108382225036621,
+    -0.345726848801142
+  ],
+  "max": [
+    0.2966531308982743,
+    1.4024649858474731,
+    0.3463425817093909
+  ],
+  "frontYaw": 0,
+  "triangles": 5506,
+  "sourceTriangles": 13220,
+  "source": "harbor/assets/polyhaven/hand_truck/hand_truck.gltf",
+  "sourceBytes": 2754,
+  "bytes": 178168,
+  "origin": [
+    0,
+    0,
+    0.2505
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

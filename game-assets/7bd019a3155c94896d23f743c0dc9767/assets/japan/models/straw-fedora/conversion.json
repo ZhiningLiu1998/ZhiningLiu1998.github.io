@@ -1,0 +1,37 @@
+{
+  "id": "straw-fedora",
+  "uid": "eb46b3407c67491f98a13df1b86950fa",
+  "file": "models/straw-fedora/model.glb",
+  "size": [
+    0.34155556652270175,
+    0.11992543695924654,
+    0.2765529568052084
+  ],
+  "min": [
+    -0.17077615812973557,
+    0.0000018876992948987925,
+    -0.13827576331662889
+  ],
+  "max": [
+    0.17077940839296618,
+    0.11992732465854145,
+    0.13827719348857956
+  ],
+  "frontYaw": 0,
+  "triangles": 17280,
+  "sourceTriangles": 17280,
+  "source": "tokyo/sources/models/straw-fedora/source.glb",
+  "sourceBytes": 18842300,
+  "bytes": 1242580,
+  "origin": [
+    14.07,
+    -74.63,
+    0
+  ],
+  "scale": 0.0009,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

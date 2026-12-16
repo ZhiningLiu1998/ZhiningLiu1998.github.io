@@ -1,0 +1,37 @@
+{
+  "id": "torii-shimenawa",
+  "uid": "e12d2fa1b2b94928b8b87cb7787e2462",
+  "file": "models/torii-shimenawa/model.glb",
+  "size": [
+    5.681788143676758,
+    5.200430620967263,
+    1.0091863191759272
+  ],
+  "min": [
+    -2.840894071838379,
+    -0.00009369573660844566,
+    -0.5045931767265389
+  ],
+  "max": [
+    2.840894071838379,
+    5.200336925230655,
+    0.5045931424493882
+  ],
+  "frontYaw": 0,
+  "triangles": 15564,
+  "sourceTriangles": 15564,
+  "source": "country/assets/models/e12d2fa1b2b94928b8b87cb7787e2462/source.glb",
+  "sourceBytes": 73510104,
+  "bytes": 4050668,
+  "origin": [
+    0,
+    -0.29436241473606184,
+    -0.0001143074317724313
+  ],
+  "scale": 0.006522,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "steel-shelves",
+  "uid": "steel_frame_shelves_01",
+  "file": "models/steel-shelves/model.glb",
+  "size": [
+    1.0973274694887043,
+    2.1405006067827346,
+    0.5019564397875463
+  ],
+  "min": [
+    -0.5486428731186808,
+    0.00003210958689447985,
+    -0.25097821989377317
+  ],
+  "max": [
+    0.5486845963700235,
+    2.140532716369629,
+    0.25097821989377317
+  ],
+  "frontYaw": 0,
+  "triangles": 4348,
+  "sourceTriangles": 4348,
+  "source": "harbor/assets/polyhaven/steel_frame_shelves_01/steel_frame_shelves_01.gltf",
+  "sourceBytes": 2766,
+  "bytes": 142972,
+  "origin": [
+    0,
+    -0.011,
+    0
+  ],
+  "scale": 0.1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

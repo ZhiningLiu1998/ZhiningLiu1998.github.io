@@ -1,0 +1,39 @@
+{
+  "id": "potted-leafy",
+  "uid": "potted_plant_02",
+  "file": "models/potted-leafy/model.glb",
+  "size": [
+    0.7009114325046539,
+    0.8395222022304567,
+    0.6561403684590692
+  ],
+  "min": [
+    -0.34991443826258184,
+    0.0006474096457927125,
+    -0.32883645140870754
+  ],
+  "max": [
+    0.3509969942420721,
+    0.8401696118762494,
+    0.32730391705036166
+  ],
+  "frontYaw": 0,
+  "triangles": 7830,
+  "sourceTriangles": 69806,
+  "source": "harbor/assets/polyhaven/potted_plant_02/potted_plant_02.gltf",
+  "sourceBytes": 6653,
+  "bytes": 350008,
+  "origin": [
+    -0.0465,
+    0,
+    -0.0915
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

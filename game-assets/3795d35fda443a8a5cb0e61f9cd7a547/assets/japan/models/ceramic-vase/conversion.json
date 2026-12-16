@@ -1,0 +1,39 @@
+{
+  "id": "ceramic-vase",
+  "uid": "ceramic_vase_01",
+  "file": "models/ceramic-vase/model.glb",
+  "size": [
+    0.20215228695378523,
+    0.3997540124692023,
+    0.2018106898484922
+  ],
+  "min": [
+    -0.10107614347689262,
+    0.0007034462653100482,
+    -0.10074002771667126
+  ],
+  "max": [
+    0.10107614347689262,
+    0.40045745873451233,
+    0.10107066213182095
+  ],
+  "frontYaw": 0,
+  "triangles": 1424,
+  "sourceTriangles": 10296,
+  "source": "harbor/assets/polyhaven/ceramic_vase_01/ceramic_vase_01.gltf",
+  "sourceBytes": 2706,
+  "bytes": 31660,
+  "origin": [
+    0,
+    0.001,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

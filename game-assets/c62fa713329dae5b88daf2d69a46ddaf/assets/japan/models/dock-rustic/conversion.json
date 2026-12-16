@@ -1,0 +1,37 @@
+{
+  "id": "dock-rustic",
+  "uid": "a2d3be37c4184bc79480912a625a50f1",
+  "file": "models/dock-rustic/model.glb",
+  "size": [
+    4.834494572033549,
+    5.34952967138296,
+    15.50017059890289
+  ],
+  "min": [
+    -2.417065182930189,
+    -3.290595630555286,
+    -7.750085299451445
+  ],
+  "max": [
+    2.4174293891033605,
+    2.058934040827674,
+    7.750085299451445
+  ],
+  "frontYaw": 0,
+  "triangles": 24816,
+  "sourceTriangles": 24816,
+  "source": "country/assets/models/a2d3be37c4184bc79480912a625a50f1/source.glb",
+  "sourceBytes": 17025720,
+  "bytes": 4552744,
+  "origin": [
+    0.032,
+    0,
+    0
+  ],
+  "scale": 0.601288,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

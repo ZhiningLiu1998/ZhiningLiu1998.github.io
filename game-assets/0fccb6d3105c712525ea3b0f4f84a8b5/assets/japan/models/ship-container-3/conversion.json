@@ -1,0 +1,46 @@
+{
+  "id": "ship-container-3",
+  "uid": "931fb30ec63a40c6a1ebfe51a454263c",
+  "file": "models/ship-container-3/model.glb",
+  "size": [
+    32.12705929992491,
+    43.91194796317975,
+    189.81872771050524
+  ],
+  "min": [
+    -16.137178116862174,
+    -6.555850865975886,
+    -95.04432127544446
+  ],
+  "max": [
+    15.989881183062735,
+    37.356097097203865,
+    94.77440643506078
+  ],
+  "frontYaw": 0,
+  "triangles": 191268,
+  "sourceTriangles": 1270589,
+  "source": "harbor/assets/models/931fb30ec63a40c6a1ebfe51a454263c/source.glb",
+  "sourceBytes": 55466076,
+  "bytes": 6917000,
+  "origin": [
+    0.01,
+    0.1,
+    -0.13
+  ],
+  "scale": 44.2,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Byte-identical encoded images shared through relative local URIs; texture resolution, geometry, materials and animation unchanged."
+  ],
+  "sharedImages": [
+    "assets/japan/models/_images/3ec33877c336296cb4e94251dcb5eeeaf290e4cd8fac183dc36711c0f363e3f3.webp",
+    "assets/japan/models/_images/c083f6d0287261f6c8dd85d97d17da64facbe7b4e21669aa047ef627d531ff2d.webp",
+    "assets/japan/models/_images/7a65290322775e17335e39807604c789c753f9ecfe43ab4a6f29e3b47c4258e1.webp",
+    "assets/japan/models/_images/2b5a8619f7d888eb396838c596be10748d71228ca33cb4cbef1bd8ddbfb5513d.webp",
+    "assets/japan/models/_images/27253e8f95f63955e3c6cdf00320720f5a32362a77cd855979aa39fa59617c29.webp"
+  ]
+}

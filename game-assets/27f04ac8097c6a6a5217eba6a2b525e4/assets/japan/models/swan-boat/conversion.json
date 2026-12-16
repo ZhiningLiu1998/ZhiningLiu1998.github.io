@@ -1,0 +1,37 @@
+{
+  "id": "swan-boat",
+  "uid": "a80e756ed56e4df8a24800c349f1d878",
+  "file": "models/swan-boat/model.glb",
+  "size": [
+    1.5385856417023922,
+    2.2445007073729304,
+    3.3999267278356653
+  ],
+  "min": [
+    -0.7692928208511961,
+    0.00005820516321636271,
+    -1.6999633639161955
+  ],
+  "max": [
+    0.7692928208511961,
+    2.2445589125361467,
+    1.6999633639194696
+  ],
+  "frontYaw": 0,
+  "triangles": 47895,
+  "sourceTriangles": 47895,
+  "source": "country/assets/models/a80e756ed56e4df8a24800c349f1d878/source.glb",
+  "sourceBytes": 1565204,
+  "bytes": 351828,
+  "origin": [
+    -0.000011563301086425781,
+    -19.106093606369956,
+    -2.600020586603023
+  ],
+  "scale": 0.01321,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

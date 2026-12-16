@@ -1,0 +1,37 @@
+{
+  "id": "komainu",
+  "uid": "cf0ac8d912bd4cc7b0b6fc7a6efbe32a",
+  "file": "models/komainu/model.glb",
+  "size": [
+    0.9995218980764526,
+    1.8955512231896705,
+    0.7116054443939368
+  ],
+  "min": [
+    -0.4997609490382264,
+    -1.1102230246251565e-16,
+    -0.3558027221969684
+  ],
+  "max": [
+    0.4997609490382263,
+    1.8955512231896705,
+    0.3558027221969684
+  ],
+  "frontYaw": 1.5707963267948966,
+  "triangles": 39300,
+  "sourceTriangles": 39300,
+  "source": "country/assets/models/cf0ac8d912bd4cc7b0b6fc7a6efbe32a/source.glb",
+  "sourceBytes": 6979164,
+  "bytes": 1081016,
+  "origin": [
+    -0.0000029926301470389882,
+    -7.629394907504583e-9,
+    0.000002716064582132874
+  ],
+  "scale": 11.875,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

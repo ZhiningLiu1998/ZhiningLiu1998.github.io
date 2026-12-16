@@ -1,0 +1,157 @@
+{
+  "id": "rx7-fd3s-stock",
+  "length": 4.285,
+  "scale": 0.0026756,
+  "rotation": [
+    0,
+    1.5707963267948966,
+    0
+  ],
+  "anchorOrigin": "source",
+  "paintMaterials": [
+    "carosserie.1"
+  ],
+  "glassNodes": [
+    13
+  ],
+  "eye": [
+    -0.108,
+    0.394,
+    0.449
+  ],
+  "headlamps": [
+    [
+      2.012,
+      -0.144,
+      -0.624
+    ],
+    [
+      2.012,
+      -0.144,
+      0.624
+    ]
+  ],
+  "hasCockpit": false,
+  "wheels": [
+    {
+      "nodes": [
+        "wheel_32_0",
+        "wheel_7_0",
+        "wheel_8_0"
+      ],
+      "fixedNodes": [
+        "wheel_8_fixed_0"
+      ],
+      "front": true,
+      "center": [
+        1.2441,
+        -0.3111,
+        -0.7166
+      ],
+      "radius": 0.317
+    },
+    {
+      "nodes": [
+        "wheel_32_1",
+        "wheel_8_1",
+        "wheel_9_1"
+      ],
+      "fixedNodes": [
+        "wheel_9_fixed_1"
+      ],
+      "front": true,
+      "center": [
+        1.2441,
+        -0.3111,
+        0.7166
+      ],
+      "radius": 0.317
+    },
+    {
+      "nodes": [
+        "wheel_32_2",
+        "wheel_7_2",
+        "wheel_8_2"
+      ],
+      "fixedNodes": [
+        "wheel_8_fixed_2"
+      ],
+      "front": false,
+      "center": [
+        -1.1288,
+        -0.3049,
+        -0.7052
+      ],
+      "radius": 0.3194
+    },
+    {
+      "nodes": [
+        "wheel_32_3",
+        "wheel_7_3",
+        "wheel_8_3",
+        "wheel_9_3"
+      ],
+      "fixedNodes": [
+        "wheel_7_fixed_3",
+        "wheel_9_fixed_3"
+      ],
+      "front": false,
+      "center": [
+        -1.1288,
+        -0.3049,
+        0.7052
+      ],
+      "radius": 0.3194
+    }
+  ],
+  "lamps": [
+    {
+      "nodes": [
+        15
+      ],
+      "kind": "brake",
+      "color": 16720656,
+      "intensity": 0.65
+    }
+  ],
+  "nodeMatrices": {},
+  "excludeNodes": [],
+  "lampRegions": [
+    {
+      "node": 13,
+      "min": [
+        1.878,
+        0.4484,
+        -0.7316
+      ],
+      "max": [
+        2.0312,
+        0.5212,
+        -0.5164
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16769713,
+        "intensity": 1.4
+      }
+    },
+    {
+      "node": 13,
+      "min": [
+        1.878,
+        0.4484,
+        0.5164
+      ],
+      "max": [
+        2.0312,
+        0.5212,
+        0.7316
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16769713,
+        "intensity": 1.4
+      }
+    }
+  ]
+}

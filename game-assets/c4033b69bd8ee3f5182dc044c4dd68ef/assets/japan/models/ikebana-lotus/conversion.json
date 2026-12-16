@@ -1,0 +1,37 @@
+{
+  "id": "ikebana-lotus",
+  "uid": "a2f7802b104145a1893fcccf428f4d38",
+  "file": "models/ikebana-lotus/model.glb",
+  "size": [
+    0.5841579006622563,
+    1.1122179612793441,
+    0.4040068536101238
+  ],
+  "min": [
+    -0.29525950725541605,
+    0.0017075523623663116,
+    -0.20200349356226255
+  ],
+  "max": [
+    0.2888983934068402,
+    1.1139255136417106,
+    0.20200336004786124
+  ],
+  "frontYaw": 0,
+  "triangles": 52774,
+  "sourceTriangles": 52774,
+  "source": "tokyo/sources/models/ikebana-lotus/source.glb",
+  "sourceBytes": 5627068,
+  "bytes": 557256,
+  "origin": [
+    0,
+    -0.016,
+    0
+  ],
+  "scale": 4,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

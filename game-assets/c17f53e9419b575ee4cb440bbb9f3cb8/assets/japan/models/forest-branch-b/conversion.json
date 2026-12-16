@@ -1,0 +1,57 @@
+{
+  "id": "forest-branch-b",
+  "uid": "dry_branches_medium_01",
+  "file": "models/forest-branch-b/model.glb",
+  "size": [
+    0.14680469931436205,
+    0.14021243302390707,
+    1.0385037958621979
+  ],
+  "min": [
+    -0.0755846582416327,
+    0.0009644433937185393,
+    -0.5192518979310989
+  ],
+  "max": [
+    0.07122004107272935,
+    0.1411768764176256,
+    0.5192518979310989
+  ],
+  "frontYaw": 0,
+  "triangles": 746,
+  "sourceTriangles": 5254,
+  "source": "country/assets/polyhaven/dry_branches_medium_01/dry_branches_medium_01.gltf",
+  "sourceBytes": 5844,
+  "bytes": 17316,
+  "origin": [
+    0.03297886624932289,
+    -0.0017916113138198853,
+    0.0021812990307807922
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Original public model selected by named node and normalized to its bottom centre; source and file checks retained in country/assets/polyhaven/dry_branches_medium_01/source.json",
+    "Byte-identical repeated images shared through relative local files; geometry, material channels and image pixels preserved"
+  ],
+  "sharedImages": [
+    {
+      "file": "assets/japan/models/_images/2474bf995cc737ba14f567ac599a346fc718ac35be47a509545bb68f9dd0794c.webp",
+      "sha256": "2474bf995cc737ba14f567ac599a346fc718ac35be47a509545bb68f9dd0794c",
+      "bytes": 446546
+    },
+    {
+      "file": "assets/japan/models/_images/7d23b1629bcedf497161b09494eb44a8571cfef77068b311707314f61feef8eb.webp",
+      "sha256": "7d23b1629bcedf497161b09494eb44a8571cfef77068b311707314f61feef8eb",
+      "bytes": 266968
+    },
+    {
+      "file": "assets/japan/models/_images/d17534cf8422c23bf3b80c8b1fb5018ce442cc75a97ce51605980d8722436ffd.webp",
+      "sha256": "d17534cf8422c23bf3b80c8b1fb5018ce442cc75a97ce51605980d8722436ffd",
+      "bytes": 229408
+    }
+  ]
+}

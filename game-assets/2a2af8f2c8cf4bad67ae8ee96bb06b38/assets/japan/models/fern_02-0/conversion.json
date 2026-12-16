@@ -1,0 +1,51 @@
+{
+  "id": "fern_02-0",
+  "uid": "fern_02",
+  "file": "models/fern_02-0/model.glb",
+  "size": [
+    0.9897474050521851,
+    0.42774172194415083,
+    0.8936935475716117
+  ],
+  "min": [
+    -0.49487370252609253,
+    -0.000023505054979305884,
+    -0.44684677378580584
+  ],
+  "max": [
+    0.49487370252609253,
+    0.42771821688917155,
+    0.44684677378580584
+  ],
+  "frontYaw": 0,
+  "triangles": 2384,
+  "sourceTriangles": 2384,
+  "source": "country/assets/polyhaven/fern_02/fern_02.gltf",
+  "sourceBytes": 6899,
+  "bytes": 1119984,
+  "origin": [
+    -0.033268868923187256,
+    -0.030510280281305313,
+    0.024970397353172302
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Original foliage masks merged into albedo alpha",
+    "Separate source foliage alpha restored; transparent RGB extended eight pixels; RGBA PNG retained for clean mip edges"
+  ],
+  "alphaRepair": [
+    {
+      "material": "fern_02",
+      "mask": "country/assets/polyhaven/fern_02/textures/fern_02_alpha_1k.png",
+      "width": 1024,
+      "height": 1024,
+      "opaqueFraction": 0.15347671508789062,
+      "dilationPixels": 8,
+      "encoding": "RGBA PNG",
+      "bytes": 914746
+    }
+  ]
+}

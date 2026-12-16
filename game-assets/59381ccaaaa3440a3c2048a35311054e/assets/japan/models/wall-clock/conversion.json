@@ -1,0 +1,38 @@
+{
+  "id": "wall-clock",
+  "file": "models/wall-clock/model.glb",
+  "size": [
+    0.32013887344970476,
+    0.3204909861087799,
+    0.047104849058500445
+  ],
+  "min": [
+    -0.1598874786455143,
+    -0.16024549305438995,
+    -0.0000033761490800879312
+  ],
+  "max": [
+    0.16025139480419046,
+    0.16024549305438995,
+    0.04710147290942036
+  ],
+  "frontYaw": 0,
+  "triangles": 1508,
+  "sourceTriangles": 3658,
+  "source": "harbor/assets/polyhaven/wall_clock/wall_clock.gltf",
+  "sourceBytes": 9008,
+  "bytes": 300196,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Native source origin and PBR material channels retained; placement from harbor/shop-fit.json revision 1"
+  ]
+}

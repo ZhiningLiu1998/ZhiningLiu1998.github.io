@@ -1,0 +1,39 @@
+{
+  "id": "alarm-clock",
+  "uid": "alarm_clock_01",
+  "file": "models/alarm-clock/model.glb",
+  "size": [
+    0.13120332127088818,
+    0.17383604496717453,
+    0.06549290368723928
+  ],
+  "min": [
+    -0.06560166063544409,
+    -0.000007288694381712979,
+    -0.03264378780508071
+  ],
+  "max": [
+    0.06560166063544409,
+    0.17382875627279282,
+    0.032849115882158574
+  ],
+  "frontYaw": 0,
+  "triangles": 1718,
+  "sourceTriangles": 8985,
+  "source": "harbor/assets/polyhaven/alarm_clock_01/alarm_clock_01.gltf",
+  "sourceBytes": 10056,
+  "bytes": 80864,
+  "origin": [
+    0,
+    -0.001,
+    0.0095
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

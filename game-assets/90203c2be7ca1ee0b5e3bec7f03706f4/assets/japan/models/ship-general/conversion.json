@@ -1,0 +1,37 @@
+{
+  "id": "ship-general",
+  "uid": "b7c97df584824ca682d26daabf401f87",
+  "file": "models/ship-general/model.glb",
+  "size": [
+    127.07170486450195,
+    39.74310815454741,
+    19.26204861217078
+  ],
+  "min": [
+    -63.52190170288086,
+    -6.541577578104644,
+    -9.631748907830985
+  ],
+  "max": [
+    63.54980316162109,
+    33.201530576442764,
+    9.630299704339794
+  ],
+  "frontYaw": 0,
+  "triangles": 73448,
+  "sourceTriangles": 73448,
+  "source": "harbor/assets/models/b7c97df584824ca682d26daabf401f87/source.glb",
+  "sourceBytes": 35318896,
+  "bytes": 6069472,
+  "origin": [
+    3.1,
+    40.2,
+    13.55
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

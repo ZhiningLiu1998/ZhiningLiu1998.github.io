@@ -1,0 +1,184 @@
+{
+  "id": "silvia-s13",
+  "source": "jdm/models/silvia-s13/source.glb",
+  "sourceBytes": 3405300,
+  "outputBytes": 921744,
+  "triangles": 54132,
+  "textures": 12,
+  "meshSplits": [],
+  "materialRegions": [],
+  "simplification": [],
+  "textureReport": [
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        256
+      ],
+      "outputSize": [
+        1024,
+        256
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        256
+      ],
+      "outputSize": [
+        1024,
+        256
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        128
+      ],
+      "outputSize": [
+        512,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        256,
+        256
+      ],
+      "outputSize": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        256,
+        256
+      ],
+      "outputSize": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        256
+      ],
+      "outputSize": [
+        1024,
+        256
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        256
+      ],
+      "outputSize": [
+        1024,
+        256
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        256,
+        128
+      ],
+      "outputSize": [
+        256,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        256,
+        128
+      ],
+      "outputSize": [
+        256,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        256,
+        128
+      ],
+      "outputSize": [
+        256,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        128
+      ],
+      "outputSize": [
+        512,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        512
+      ],
+      "outputSize": [
+        512,
+        512
+      ]
+    }
+  ],
+  "transformations": [
+    "source geometry retained",
+    "source node poses corrected and specified background nodes excluded",
+    "moving parts separated with their original UVs",
+    "colour and scalar textures capped at 1024 and encoded WebP quality 92",
+    "meshopt compression",
+    "recorded material corrections applied"
+  ],
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ]
+}

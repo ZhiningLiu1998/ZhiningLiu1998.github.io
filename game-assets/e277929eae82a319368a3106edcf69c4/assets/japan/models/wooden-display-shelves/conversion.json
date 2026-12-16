@@ -1,0 +1,37 @@
+{
+  "id": "wooden-display-shelves",
+  "file": "models/wooden-display-shelves/model.glb",
+  "size": [
+    0.37139065014554556,
+    1.5561838150024414,
+    1.0777927639901548
+  ],
+  "min": [
+    -0.18569532507277278,
+    0.0004363059997558594,
+    -0.5388963819950774
+  ],
+  "max": [
+    0.18569532507277278,
+    1.5566201210021973,
+    0.5388963819950774
+  ],
+  "frontYaw": 0,
+  "triangles": 3174,
+  "sourceTriangles": 3174,
+  "source": "harbor/assets/polyhaven/wooden_display_shelves_01/wooden_display_shelves_01.gltf",
+  "sourceBytes": 6795,
+  "bytes": 308344,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Native source origin and PBR material channels retained; placement from harbor/shop-fit.json revision 1"
+  ]
+}

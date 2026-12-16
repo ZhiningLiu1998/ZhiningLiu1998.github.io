@@ -1,0 +1,37 @@
+{
+  "id": "toro-mossy",
+  "uid": "afe883adeab045348b7dc9a038975feb",
+  "file": "models/toro-mossy/model.glb",
+  "size": [
+    0.8059954350612883,
+    2.099869059207197,
+    0.7367837777613614
+  ],
+  "min": [
+    -0.4029977175306442,
+    -4.638511796883904e-12,
+    -0.36839188888327357
+  ],
+  "max": [
+    0.4029977175306442,
+    2.0998690592025584,
+    0.3683918888780878
+  ],
+  "frontYaw": 0,
+  "triangles": 1795,
+  "sourceTriangles": 1795,
+  "source": "country/assets/models/afe883adeab045348b7dc9a038975feb/source.glb",
+  "sourceBytes": 80348020,
+  "bytes": 1178484,
+  "origin": [
+    0.0010997652761690624,
+    -1.682895749142383,
+    5.983869155734567e-8
+  ],
+  "scale": 0.525526,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

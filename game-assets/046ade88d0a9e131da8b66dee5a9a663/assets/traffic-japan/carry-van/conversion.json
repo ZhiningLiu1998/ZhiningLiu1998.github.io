@@ -1,0 +1,24 @@
+{
+  "id": "carry-van",
+  "source": "tokyo/sources/models/carry-van/source.glb",
+  "sourceBytes": 6944736,
+  "outputBytes": 1775596,
+  "triangles": 152280,
+  "textures": 5,
+  "meshSplits": [],
+  "transformations": [
+    "source geometry retained",
+    "source node poses corrected and specified background nodes excluded",
+    "moving parts separated with their original UVs",
+    "textures capped at 1024 and encoded WebP quality 92",
+    "meshopt compression",
+    "complete wheel assemblies fitted uniformly to recorded tyre diameters and axle tracks at runtime"
+  ],
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ]
+}

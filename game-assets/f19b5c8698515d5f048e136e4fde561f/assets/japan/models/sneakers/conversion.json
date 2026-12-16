@@ -1,0 +1,39 @@
+{
+  "id": "sneakers",
+  "uid": "588b1579e37d472fa62ae4fd19b933ba",
+  "file": "models/sneakers/model.glb",
+  "size": [
+    0.2989101276288865,
+    0.15542560364210847,
+    0.28526317945136603
+  ],
+  "min": [
+    -0.14945515918187063,
+    -0.00041525606603512455,
+    -0.1434615835475129
+  ],
+  "max": [
+    0.1494549684470159,
+    0.15501034757607335,
+    0.14180159590385313
+  ],
+  "frontYaw": 0,
+  "triangles": 2374,
+  "sourceTriangles": 4172,
+  "source": "harbor/assets/models/588b1579e37d472fa62ae4fd19b933ba/source.glb",
+  "sourceBytes": 2650676,
+  "bytes": 91096,
+  "origin": [
+    0,
+    -0.001,
+    0.014
+  ],
+  "scale": 2.5,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

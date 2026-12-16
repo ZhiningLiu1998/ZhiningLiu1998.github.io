@@ -1,0 +1,46 @@
+{
+  "id": "house-minka-annex",
+  "uid": "1b757cde000240cb84d571032946bfe6",
+  "placementId": "minka-2b",
+  "file": "models/house-minka-annex/model.glb",
+  "size": [
+    8.979983411805733,
+    7.803736309432303,
+    7.380594294971776
+  ],
+  "min": [
+    -4.489991705902867,
+    -0.00030579239834649385,
+    -3.690297147485888
+  ],
+  "max": [
+    4.489991705902867,
+    7.803430517033956,
+    3.690297147485888
+  ],
+  "frontYaw": -1.5707963267948966,
+  "triangles": 2636,
+  "sourceTriangles": 2636,
+  "source": "country/assets/models/1b757cde000240cb84d571032946bfe6/source.glb",
+  "sourceBytes": 22063124,
+  "bytes": 63268,
+  "origin": [
+    0.009887938054816914,
+    -0.19288076261136688,
+    -6.265008778427728e-8
+  ],
+  "scale": 3.5,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Individual house selected from the source kit",
+    "Original window triangles separated for timed warm interior lighting",
+    "Byte-identical encoded images shared through relative local URIs; texture resolution, geometry, materials and animation unchanged."
+  ],
+  "sharedImages": [
+    "assets/japan/models/_images/6d9ae65b8d3bff2eba84b8eed43caac3ebfd69a5af61c16e4649f6af08eef9c3.webp",
+    "assets/japan/models/_images/3aabf87b63f59bd79027e78359f323513f31670f663b54c249dfa487dd0c8e3b.webp",
+    "assets/japan/models/_images/61c4699548ae2901077f7e090112ca700215d2ba11f6f0c18e46d9542de1a34f.webp"
+  ]
+}

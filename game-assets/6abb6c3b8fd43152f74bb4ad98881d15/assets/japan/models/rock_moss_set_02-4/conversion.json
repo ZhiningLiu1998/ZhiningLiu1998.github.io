@@ -1,0 +1,43 @@
+{
+  "id": "rock_moss_set_02-4",
+  "uid": "rock_moss_set_02",
+  "file": "models/rock_moss_set_02-4/model.glb",
+  "size": [
+    2.202923536300659,
+    0.7683710164610809,
+    1.551532620342009
+  ],
+  "min": [
+    -1.1014617681503296,
+    0.0000414006767538444,
+    -0.7757663101710045
+  ],
+  "max": [
+    1.1014617681503296,
+    0.7684124171378347,
+    0.7757663101710045
+  ],
+  "frontYaw": 0,
+  "triangles": 8000,
+  "sourceTriangles": 8000,
+  "source": "country/assets/polyhaven/rock_moss_set_02/rock_moss_set_02.gltf",
+  "sourceBytes": 11608,
+  "bytes": 67548,
+  "origin": [
+    3.368045449256897,
+    -0.024319272488355637,
+    0.7201122343540192
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Byte-identical encoded images shared through relative local URIs; texture resolution, geometry, materials and animation unchanged."
+  ],
+  "sharedImages": [
+    "assets/japan/models/_images/7bbf19e78e93f478096067a0d978923ef6d60ccbe96a34641e0c0cbbb9d9175a.webp",
+    "assets/japan/models/_images/70eef98cf4fa43dd7677723eedd5866c6ee67dbd56fbb62b7604e26fd18659b6.webp",
+    "assets/japan/models/_images/9104f7aea45527091165fd85f43ca8cd0d2107f5794a260145d96687551ad2b7.webp"
+  ]
+}

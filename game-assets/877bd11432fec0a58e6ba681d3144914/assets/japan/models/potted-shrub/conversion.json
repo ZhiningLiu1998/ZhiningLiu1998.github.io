@@ -1,0 +1,39 @@
+{
+  "id": "potted-shrub",
+  "uid": "potted_plant_01",
+  "file": "models/potted-shrub/model.glb",
+  "size": [
+    0.5866013488003495,
+    1.335848034810624,
+    0.6335744500964235
+  ],
+  "min": [
+    -0.2935478854392411,
+    0.014193177271285107,
+    -0.31668360821452496
+  ],
+  "max": [
+    0.29305346336110843,
+    1.3500412120819092,
+    0.3168908418818986
+  ],
+  "frontYaw": 0,
+  "triangles": 13039,
+  "sourceTriangles": 176226,
+  "source": "harbor/assets/polyhaven/potted_plant_01/potted_plant_01.gltf",
+  "sourceBytes": 7969,
+  "bytes": 512520,
+  "origin": [
+    -0.0445,
+    -0.014,
+    -0.047
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

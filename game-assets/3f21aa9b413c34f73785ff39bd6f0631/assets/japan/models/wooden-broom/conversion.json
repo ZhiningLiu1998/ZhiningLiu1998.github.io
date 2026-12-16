@@ -1,0 +1,39 @@
+{
+  "id": "wooden-broom",
+  "uid": "wooden_broom",
+  "file": "models/wooden-broom/model.glb",
+  "size": [
+    0.49023744463920593,
+    1.4528318104368083,
+    0.11250909706982112
+  ],
+  "min": [
+    -0.24511872231960297,
+    -0.0002717222791545626,
+    -0.056254539221684816
+  ],
+  "max": [
+    0.24511872231960297,
+    1.4525600881576537,
+    0.05625455784813631
+  ],
+  "frontYaw": 0,
+  "triangles": 3760,
+  "sourceTriangles": 14258,
+  "source": "harbor/assets/polyhaven/wooden_broom/wooden_broom.gltf",
+  "sourceBytes": 7588,
+  "bytes": 162864,
+  "origin": [
+    0,
+    -0.122,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

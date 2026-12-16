@@ -1,0 +1,37 @@
+{
+  "id": "tetrapod-jp",
+  "uid": "62829463aaaf4934a986ee9383f74489",
+  "file": "models/tetrapod-jp/model.glb",
+  "size": [
+    2.990839958190918,
+    2.4293101439634777,
+    2.7947791582948613
+  ],
+  "min": [
+    -1.497439990386963,
+    -0.000010064218829208826,
+    -1.3963346002427062
+  ],
+  "max": [
+    1.493399967803955,
+    2.4293000797446487,
+    1.3984445580521552
+  ],
+  "frontYaw": 0,
+  "triangles": 23040,
+  "sourceTriangles": 23040,
+  "source": "harbor/assets/models/62829463aaaf4934a986ee9383f74489/source.glb",
+  "sourceBytes": 12431512,
+  "bytes": 2650632,
+  "origin": [
+    1.08,
+    0.735,
+    -3.29
+  ],
+  "scale": 0.5,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded"
+  ]
+}

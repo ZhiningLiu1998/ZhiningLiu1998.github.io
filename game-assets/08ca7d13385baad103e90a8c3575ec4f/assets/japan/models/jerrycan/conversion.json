@@ -1,0 +1,39 @@
+{
+  "id": "jerrycan",
+  "uid": "metal_jerrycan",
+  "file": "models/jerrycan/model.glb",
+  "size": [
+    0.3500326394845285,
+    0.45479676029935945,
+    0.1717337661422765
+  ],
+  "min": [
+    -0.1749958652163167,
+    0.00006935097917448729,
+    -0.08560758659429728
+  ],
+  "max": [
+    0.17503677426821182,
+    0.45486611127853394,
+    0.08612617954797923
+  ],
+  "frontYaw": 0,
+  "triangles": 2849,
+  "sourceTriangles": 20022,
+  "source": "harbor/assets/polyhaven/metal_jerrycan/metal_jerrycan.gltf",
+  "sourceBytes": 2793,
+  "bytes": 93896,
+  "origin": [
+    0.005,
+    0,
+    -0.003
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Meshopt geometric simplification",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "desk-globe",
+  "uid": "093b9c93818c42a7a624e5d3c6446928",
+  "file": "models/desk-globe/model.glb",
+  "size": [
+    0.27877223385779915,
+    0.40137238845825196,
+    0.2806220941543579
+  ],
+  "min": [
+    -0.13938613166316777,
+    -2.7755575615628914e-17,
+    -0.14031105690002435
+  ],
+  "max": [
+    0.13938610219463138,
+    0.40137238845825196,
+    0.14031103725433355
+  ],
+  "frontYaw": 0,
+  "triangles": 724,
+  "sourceTriangles": 724,
+  "source": "harbor/assets/models/093b9c93818c42a7a624e5d3c6446928/source.glb",
+  "sourceBytes": 1063112,
+  "bytes": 138016,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "scale": 0.0103,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Source bounding-box floor pivot retained from harbor/shop-fit.json revision 3; original model fronts retained"
+  ]
+}

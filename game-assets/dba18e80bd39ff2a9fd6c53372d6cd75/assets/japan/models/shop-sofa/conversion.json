@@ -1,0 +1,37 @@
+{
+  "id": "shop-sofa",
+  "file": "models/shop-sofa/model.glb",
+  "size": [
+    1.8071673512458801,
+    0.7095311738571808,
+    0.8177581502738993
+  ],
+  "min": [
+    -0.903316353505943,
+    0.00018460266186365315,
+    -0.47768794561756156
+  ],
+  "max": [
+    0.9038509977399372,
+    0.7097157765190445,
+    0.34007020465633775
+  ],
+  "frontYaw": 0,
+  "triangles": 2728,
+  "sourceTriangles": 2728,
+  "source": "harbor/assets/polyhaven/sofa_02/sofa_02.gltf",
+  "sourceBytes": 4183,
+  "bytes": 308852,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Native source origin and PBR material channels retained; placement from harbor/shop-fit.json revision 1"
+  ]
+}
