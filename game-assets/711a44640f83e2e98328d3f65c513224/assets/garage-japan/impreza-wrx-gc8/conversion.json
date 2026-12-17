@@ -1,0 +1,68 @@
+{
+  "id": "impreza-wrx-gc8",
+  "source": "jdm/models/impreza-wrx-gc8/source.glb",
+  "sourceBytes": 22601984,
+  "outputBytes": 3774112,
+  "triangles": 609033,
+  "textures": 7,
+  "meshSplits": [],
+  "transformations": "uniform source geometry retained; source node poses corrected; shadow card excluded when specified; moving parts split without changing UVs or triangles when required; textures capped at 2048 and encoded WebP quality 92; meshopt compression",
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ],
+  "materialPatch": {
+    "recipe": "09-neon-rain/development/japan-rebuild-20261215/tools/car-material-patch-r166.json",
+    "inputPackedSha256": "eca975caee7484f68e110c77644b892933dff92fe4c3726900b0391fc6bc45b5",
+    "packedSha256": "cbc331e2eafa7e727008e3f4e592972efa742d087061e5086b3618cb28fae787",
+    "decodedSha256": "d65c5ab80bd1f37a7a0495184819216dd43cb7c60b68669945f587367f4641b1",
+    "outputBytes": 3765032,
+    "packedBytes": 2365833,
+    "binaryChunksUnchanged": true,
+    "otherJsonAndMaterialsUnchanged": true,
+    "materialEdits": [
+      {
+        "material": 23,
+        "name": "Glass",
+        "baseColor": [
+          0.02,
+          0.02,
+          0.02,
+          1
+        ],
+        "metallic": 0,
+        "roughness": 0.08,
+        "alphaMode": "OPAQUE"
+      }
+    ]
+  },
+  "normalPatch": {
+    "recipe": "tools/smooth-gc8-rear-glass.mjs",
+    "passed": true,
+    "inputPackedSha256": "cbc331e2eafa7e727008e3f4e592972efa742d087061e5086b3618cb28fae787",
+    "packedSha256": "93f01e28b4f0a8de2d7c474de52750ddc17d98f60bfce711701a9ac15c6d6cf4",
+    "decodedSha256": "46ff64b89bde0baec8f3bc7d5705226bb8fcf6d1b15d7f39a08424df294daec1",
+    "outputBytes": 3774112,
+    "packedBytes": 2372622,
+    "sourceNode": 77,
+    "packagedNode": 75,
+    "normalAccessor": 232,
+    "vertices": 1152,
+    "triangles": 576,
+    "weldedPositions": 354,
+    "originalDivergentPositionGroups": 344,
+    "outputDivergentPositionGroups": 0,
+    "normalChangeDegrees": {
+      "median": 0.20229483152337757,
+      "p90": 0.5093678623024985,
+      "max": 2.62049087928818
+    },
+    "appendedBytes": 9216,
+    "originalBinaryPrefixUnchanged": true,
+    "positionsIndicesUvsMaterialsOtherMeshesUnchanged": true,
+    "method": "area-weighted triangle normals at exact quantized positions"
+  }
+}
