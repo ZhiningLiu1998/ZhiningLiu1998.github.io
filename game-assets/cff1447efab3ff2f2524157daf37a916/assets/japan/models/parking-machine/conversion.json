@@ -1,0 +1,39 @@
+{
+  "id": "parking-machine",
+  "uid": "a93161d5bafb4d83a73c766aadb97416",
+  "file": "models/parking-machine/model.glb",
+  "size": [
+    0.32355723746452225,
+    1.5,
+    0.3219092379528184
+  ],
+  "min": [
+    -0.16177861873226113,
+    0,
+    -0.1609546189764092
+  ],
+  "max": [
+    0.16177861873226113,
+    1.5,
+    0.1609546189764092
+  ],
+  "frontYaw": 0,
+  "triangles": 5222,
+  "sourceTriangles": 5222,
+  "source": "tokyo/sources/models/parking-machine/source.glb",
+  "sourceBytes": 34501768,
+  "bytes": 457104,
+  "origin": [
+    0.2834796905517667,
+    0.08524999767542035,
+    -0.6855688095092685
+  ],
+  "scale": 0.013874888210902778,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures resized and WebP encoded",
+    "Height normalized to 1.5 metres; original geometry retained",
+    "Company decal replaced by adjacent plain paint on all matching material maps; author attribution retained"
+  ]
+}
