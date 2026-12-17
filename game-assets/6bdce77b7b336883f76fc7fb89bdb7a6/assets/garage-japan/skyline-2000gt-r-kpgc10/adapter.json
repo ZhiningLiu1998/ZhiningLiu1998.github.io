@@ -1,0 +1,138 @@
+{
+  "id": "skyline-2000gt-r-kpgc10",
+  "length": 4.33,
+  "scale": 0.01384793,
+  "rotation": [
+    0,
+    1.5707963267948966,
+    0
+  ],
+  "anchorOrigin": "source",
+  "paintMaterials": [
+    "kuzow"
+  ],
+  "glassNodes": [
+    8,
+    12,
+    15
+  ],
+  "eye": [
+    -1.529,
+    1.078,
+    0.946
+  ],
+  "headlamps": [
+    [
+      0.521,
+      0.639,
+      0.085
+    ],
+    [
+      0.521,
+      0.639,
+      1.117
+    ]
+  ],
+  "hasCockpit": false,
+  "wheels": [
+    {
+      "nodes": [
+        81,
+        70,
+        62,
+        88,
+        92
+      ],
+      "fixedNodes": [
+        55
+      ],
+      "front": true,
+      "center": [
+        -0.0916,
+        0.3256,
+        -0.0592
+      ],
+      "radius": 0.2905,
+      "fit": {
+        "radius": 0.306
+      }
+    },
+    {
+      "nodes": [
+        85,
+        76,
+        66,
+        96,
+        98
+      ],
+      "fixedNodes": [
+        57
+      ],
+      "front": true,
+      "center": [
+        -0.0916,
+        0.3256,
+        1.2622
+      ],
+      "radius": 0.2905,
+      "fit": {
+        "radius": 0.306
+      }
+    },
+    {
+      "nodes": [
+        79,
+        72,
+        64,
+        90,
+        94
+      ],
+      "fixedNodes": [
+        53
+      ],
+      "front": false,
+      "center": [
+        -2.6138,
+        0.3323,
+        -0.066
+      ],
+      "radius": 0.3236,
+      "fit": {
+        "radius": 0.315
+      }
+    },
+    {
+      "nodes": [
+        83,
+        74,
+        68,
+        100,
+        102
+      ],
+      "fixedNodes": [
+        59
+      ],
+      "front": false,
+      "center": [
+        -2.6138,
+        0.3322,
+        1.2511
+      ],
+      "radius": 0.3234,
+      "fit": {
+        "radius": 0.315
+      }
+    }
+  ],
+  "lamps": [],
+  "nodeMatrices": {},
+  "excludeNodes": [],
+  "paintMetalness": 0.6,
+  "roughnessFloor": {
+    "materials": [
+      "kuzow"
+    ],
+    "paint": 0.5,
+    "metal": 0.5
+  }
+}

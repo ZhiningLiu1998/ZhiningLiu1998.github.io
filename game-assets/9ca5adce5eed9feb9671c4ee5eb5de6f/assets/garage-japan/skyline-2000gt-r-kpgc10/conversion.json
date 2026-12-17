@@ -1,0 +1,51 @@
+{
+  "id": "skyline-2000gt-r-kpgc10",
+  "source": "jdm/models/skyline-2000gt-r-kpgc10/source.glb",
+  "sourceBytes": 78578064,
+  "outputBytes": 13914600,
+  "triangles": 937954,
+  "textures": 28,
+  "meshSplits": [],
+  "transformations": "uniform source geometry retained; source node poses corrected; shadow card excluded when specified; moving parts split without changing UVs or triangles when required; textures capped at 2048 and encoded WebP quality 92; meshopt compression",
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ],
+  "materialPatch": {
+    "recipe": "09-neon-rain/development/japan-rebuild-20261215/tools/car-material-patch-r178.json",
+    "inputPackedSha256": "29d9d073bfe144f4144d94112063e8e177be4146836892fef29e1b16f233a3ac",
+    "packedSha256": "f28086ea1a863001407ca1984f75e1a472206a75f88e0d4fe1b8bf2b31e77621",
+    "decodedSha256": "d323224072eeda1954375eda13ec518eb371b6579e05ab36a75354fb323be8d3",
+    "outputBytes": 13914600,
+    "packedBytes": 10685330,
+    "binaryChunksUnchanged": true,
+    "otherJsonAndMaterialsUnchanged": true,
+    "materialEdits": [
+      {
+        "material": 7,
+        "name": "kuzow",
+        "clearcoat": {
+          "factor": 1,
+          "roughness": 0.06
+        }
+      },
+      {
+        "material": 8,
+        "name": "steklo",
+        "baseColor": [
+          0.02,
+          0.02,
+          0.02,
+          1
+        ],
+        "removeBaseColorTexture": true,
+        "metallic": 0,
+        "roughness": 1.0,
+        "alphaMode": "OPAQUE"
+      }
+    ]
+  }
+}

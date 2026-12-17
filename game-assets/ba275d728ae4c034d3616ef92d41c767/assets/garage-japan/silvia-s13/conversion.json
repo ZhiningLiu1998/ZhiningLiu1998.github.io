@@ -1,0 +1,212 @@
+{
+  "id": "silvia-s13",
+  "source": "jdm/models/silvia-s13/source.glb",
+  "sourceBytes": 3405300,
+  "outputBytes": 921656,
+  "triangles": 54132,
+  "textures": 12,
+  "meshSplits": [],
+  "materialRegions": [],
+  "simplification": [],
+  "textureReport": [
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        256
+      ],
+      "outputSize": [
+        1024,
+        256
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        256
+      ],
+      "outputSize": [
+        1024,
+        256
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        128
+      ],
+      "outputSize": [
+        512,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        256,
+        256
+      ],
+      "outputSize": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        256,
+        256
+      ],
+      "outputSize": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        256
+      ],
+      "outputSize": [
+        1024,
+        256
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        256
+      ],
+      "outputSize": [
+        1024,
+        256
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        256,
+        128
+      ],
+      "outputSize": [
+        256,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        256,
+        128
+      ],
+      "outputSize": [
+        256,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        256,
+        128
+      ],
+      "outputSize": [
+        256,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        128
+      ],
+      "outputSize": [
+        512,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        512
+      ],
+      "outputSize": [
+        512,
+        512
+      ]
+    }
+  ],
+  "transformations": [
+    "source geometry retained",
+    "source node poses corrected and specified background nodes excluded",
+    "moving parts separated with their original UVs",
+    "colour and scalar textures capped at 1024 and encoded WebP quality 92",
+    "meshopt compression",
+    "recorded material corrections applied"
+  ],
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ],
+  "materialPatch": {
+    "recipe": "09-neon-rain/development/japan-rebuild-20261215/tools/car-material-patch-r166.json",
+    "inputPackedSha256": "b6521ca453e0f3ec969522565a48726a3cc126c39a01baf57bd400c0d6aa4f67",
+    "packedSha256": "c6c8e3b4b032ab37d1c0ea6c895787eac54ab405e140464749863d663121f1e0",
+    "decodedSha256": "e80d2244d7cba962919454678591cd858190291b701658e33ffbe9395c05a62f",
+    "outputBytes": 921656,
+    "packedBytes": 720583,
+    "binaryChunksUnchanged": true,
+    "otherJsonAndMaterialsUnchanged": true,
+    "materialEdits": [
+      {
+        "material": 17,
+        "name": "Windows",
+        "baseColor": [
+          0.02,
+          0.02,
+          0.02,
+          1
+        ],
+        "metallic": 0,
+        "roughness": 0.08,
+        "alphaMode": "OPAQUE",
+        "removeExtensions": [
+          "KHR_materials_clearcoat"
+        ]
+      }
+    ]
+  }
+}
