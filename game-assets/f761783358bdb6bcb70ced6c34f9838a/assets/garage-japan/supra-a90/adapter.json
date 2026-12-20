@@ -110,8 +110,31 @@
       }
     }
   ],
-  "lamps": [],
+  "lamps": [
+    {
+      "nodes": [
+        64
+      ],
+      "kind": "brake",
+      "color": 16720656,
+      "intensity": 0.6
+    },
+    {
+      "nodes": [
+        29
+      ],
+      "kind": "stop",
+      "color": 16720656,
+      "intensity": 0.6
+    }
+  ],
   "nodeMatrices": {},
   "excludeNodes": [],
-  "longitudinalScale": 0.9540405140492267
+  "longitudinalScale": 0.9540405140492267,
+  "garageAlbedoLift": {
+    "amount": 0.05,
+    "materials": [
+      "MKV.Tire"
+    ]
+  }
 }
