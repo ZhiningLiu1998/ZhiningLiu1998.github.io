@@ -1,0 +1,281 @@
+{
+  "id": "audi-quattro-1980-rally",
+  "frame": "loader frame: nose +X, up +Y, right +Z, metres, origin = bbox centre on the ground; selectors are glTF node and material indices of the source file",
+  "length": 4.4972,
+  "lengthNote": "overall length with the four rally spot lamps; it puts the painted body at the factory 4.404 m (scale 0.953204)",
+  "rotation": [
+    0,
+    1.5707963267948966,
+    0
+  ],
+  "excludeNodes": [],
+  "hasCockpit": false,
+  "wheels": [
+    {
+      "name": "FR",
+      "front": true,
+      "nodes": [
+        "wheel_33_0",
+        "wheel_35_0"
+      ],
+      "center": [
+        1.291,
+        0.3221,
+        0.7045
+      ],
+      "radius": 0.3221,
+      "tyreWidth": 0.239,
+      "fixedNodes": []
+    },
+    {
+      "name": "FL",
+      "front": true,
+      "nodes": [
+        "wheel_33_1",
+        "wheel_35_1"
+      ],
+      "center": [
+        1.291,
+        0.3221,
+        -0.7045
+      ],
+      "radius": 0.3221,
+      "tyreWidth": 0.239,
+      "fixedNodes": []
+    },
+    {
+      "name": "RR",
+      "front": false,
+      "nodes": [
+        "wheel_33_2",
+        "wheel_35_2"
+      ],
+      "center": [
+        -1.275,
+        0.3221,
+        0.7045
+      ],
+      "radius": 0.3221,
+      "tyreWidth": 0.239,
+      "fixedNodes": []
+    },
+    {
+      "name": "RL",
+      "front": false,
+      "nodes": [
+        "wheel_33_3",
+        "wheel_35_3"
+      ],
+      "center": [
+        -1.275,
+        0.3221,
+        -0.7045
+      ],
+      "radius": 0.3221,
+      "tyreWidth": 0.239,
+      "fixedNodes": []
+    }
+  ],
+  "paintMaterials": [
+    3
+  ],
+  "paintNote": "as shipped, the white body and the whole rally livery are one texture set (material 3 Metal, 4096) and cannot be recoloured. With livery/base-plain-white.png in place of image 9 the body is one flat white and material 3 takes any colour through baseColorFactor (see liveryCleanup).",
+  "livery": "1981 rally car, plain body finish with third-party advertising removed; original covered spot lamps retained.",
+  "liveryCleanup": {
+    "adopted": "plainWhite — manager decision 2026-12-15: tenth import car candidate, labelled a 1981 rally car without a cockpit; original geometry, repeat UVs and lamp images kept",
+    "data": "livery/marks.json",
+    "summary": "All marks are paint in image 9 (base colour of material 3, used by mesh node 31 only). No decal node exists. 14 boxes hold the third-party marks: two Rallye Monte-Carlo 1981 plates, four PIERBURG, four Kléber, Castrol on the bonnet, two sponsor groups (Votex, RECARO, KKK Turbolader, Castrol, BOGE) and KKK Turbolader on the black tail band. Each box lies on a flat white or black field, and the roughness, metal, occlusion and normal maps carry no trace of them.",
+    "replacements": {
+      "worksStripes": {
+        "file": "livery/base-works-clean.png",
+        "keeps": "Audi Sport red, grey and black bands, Audi ovals on bonnet and roof, Audi Sport lettering, Audi and quattro on the tail band",
+        "preview": "review/audi-quattro-clean-works.jpg"
+      },
+      "plainWhite": {
+        "file": "livery/base-plain-white.png",
+        "keeps": "black tail band with Audi and quattro lettering; everything else pure white, tintable to silver through baseColorFactor",
+        "preview": "review/audi-quattro-clean-white.jpg"
+      }
+    },
+    "untouched": "geometry, glass (material 17), lamps and their emissive maps (9, 11, 12), red rear reflector band (13), tyres (2), rims (1), trim (4), grille rings (10), inner shell (15) and seats (16)",
+    "separateNodes": "the four covered spot lamps are their own mesh nodes (23 black, 25 red, 27 silver parts) and the grille rings are node 17; none of them carries a third-party mark. They stay for a rally car. The overall length 4.497 m includes them; the painted body is 4.404 m.",
+    "identity": "still the 1981 works rally car (four spot lamps, two seats and no dashboard): a clean livery does not make it a factory road car.",
+    "checked": "CPU previews of both images on the model; not seen in a GPU frame of the game."
+  },
+  "glassNodes": [
+    3
+  ],
+  "eye": [
+    -0.2,
+    1.08,
+    -0.345
+  ],
+  "eyeNote": "left-hand drive. Estimated from geometry, not from a render: two seats (mesh node 5) span x -0.411..0.203, z ±0.110..0.579, top y 1.164; no steering wheel or dashboard part was found, only an inner shell (mesh node 7).",
+  "headlamps": [
+    [
+      2.043,
+      0.676,
+      -0.54
+    ],
+    [
+      2.043,
+      0.676,
+      0.54
+    ]
+  ],
+  "lampNote": "materials 9, 11 and 12 carry their own emissive maps. The four round spot lamps on the nose (mesh nodes 23, 25, 27) wear covers and have no lens.",
+  "lamps": [],
+  "lampRegions": [
+    {
+      "node": 15,
+      "min": [
+        2.0421,
+        0.6291,
+        0.5597
+      ],
+      "max": [
+        2.0426,
+        0.7219,
+        0.7019
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16771007,
+        "intensity": 2.6
+      }
+    },
+    {
+      "node": 15,
+      "min": [
+        2.0421,
+        0.6291,
+        -0.7019
+      ],
+      "max": [
+        2.0426,
+        0.7219,
+        -0.5597
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16771007,
+        "intensity": 2.6
+      }
+    },
+    {
+      "node": 15,
+      "min": [
+        2.0717,
+        0.6294,
+        0.3832
+      ],
+      "max": [
+        2.0722,
+        0.7225,
+        0.5168
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16771007,
+        "intensity": 2.6
+      }
+    },
+    {
+      "node": 15,
+      "min": [
+        2.0717,
+        0.6294,
+        -0.5168
+      ],
+      "max": [
+        2.0722,
+        0.7225,
+        -0.3832
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16771007,
+        "intensity": 2.6
+      }
+    },
+    {
+      "node": 15,
+      "min": [
+        -2.1554,
+        0.761,
+        -0.7534
+      ],
+      "max": [
+        -2.0982,
+        0.8119,
+        -0.6213
+      ],
+      "lamp": {
+        "kind": "reverse",
+        "color": 16777215,
+        "intensity": 1.2
+      }
+    },
+    {
+      "node": 15,
+      "min": [
+        -2.1554,
+        0.761,
+        0.6213
+      ],
+      "max": [
+        -2.0982,
+        0.8119,
+        0.7534
+      ],
+      "lamp": {
+        "kind": "reverse",
+        "color": 16777215,
+        "intensity": 1.2
+      }
+    },
+    {
+      "node": 19,
+      "min": [
+        -2.1554,
+        0.6735,
+        -0.7643
+      ],
+      "max": [
+        -2.0457,
+        0.7683,
+        -0.5994
+      ],
+      "lamp": {
+        "kind": "brake",
+        "color": 16722208,
+        "intensity": 0.55
+      }
+    },
+    {
+      "node": 19,
+      "min": [
+        -2.1554,
+        0.6735,
+        0.5994
+      ],
+      "max": [
+        -2.0457,
+        0.7683,
+        0.7643
+      ],
+      "lamp": {
+        "kind": "brake",
+        "color": 16722208,
+        "intensity": 0.55
+      }
+    }
+  ],
+  "nodeMatrices": {},
+  "garageAlbedoLift": {
+    "amount": 0.05,
+    "materials": [
+      "Rubber"
+    ]
+  }
+}

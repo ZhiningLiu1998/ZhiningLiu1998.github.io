@@ -1,0 +1,123 @@
+{
+  "id": "supra-a90",
+  "length": 4.591,
+  "scale": 0.951497,
+  "rotation": [
+    0,
+    1.4470183267948966,
+    0
+  ],
+  "anchorOrigin": "source",
+  "paintMaterials": [
+    "Supra_body_paint"
+  ],
+  "glassNodes": [
+    65
+  ],
+  "eye": [
+    -0.497,
+    1.121,
+    0.4231
+  ],
+  "headlamps": [
+    [
+      1.867,
+      0.63,
+      -0.593
+    ],
+    [
+      1.867,
+      0.63,
+      0.593
+    ]
+  ],
+  "hasCockpit": true,
+  "wheels": [
+    {
+      "nodes": [
+        47,
+        10
+      ],
+      "fixedNodes": [],
+      "front": true,
+      "center": [
+        1.295,
+        0.3298,
+        -0.7587
+      ],
+      "radius": 0.3298,
+      "fit": {
+        "radius": 0.3305,
+        "z": -0.797,
+        "width": 0.255
+      }
+    },
+    {
+      "nodes": [
+        48,
+        9
+      ],
+      "fixedNodes": [],
+      "front": true,
+      "center": [
+        1.295,
+        0.3298,
+        0.7587
+      ],
+      "radius": 0.3298,
+      "fit": {
+        "radius": 0.3305,
+        "z": 0.797,
+        "width": 0.255
+      }
+    },
+    {
+      "nodes": [
+        45,
+        12
+      ],
+      "fixedNodes": [],
+      "front": false,
+      "center": [
+        -1.2936,
+        0.329,
+        -0.7731
+      ],
+      "radius": 0.3299,
+      "fit": {
+        "radius": 0.3375,
+        "z": -0.7945,
+        "width": 0.275
+      }
+    },
+    {
+      "nodes": [
+        46,
+        11
+      ],
+      "fixedNodes": [],
+      "front": false,
+      "center": [
+        -1.2936,
+        0.329,
+        0.7731
+      ],
+      "radius": 0.3299,
+      "fit": {
+        "radius": 0.3375,
+        "z": 0.7945,
+        "width": 0.275
+      }
+    }
+  ],
+  "lamps": [],
+  "nodeMatrices": {},
+  "excludeNodes": [],
+  "longitudinalScale": 0.9540405140492267,
+  "garageAlbedoLift": {
+    "amount": 0.05,
+    "materials": [
+      "MKV.Tire"
+    ]
+  }
+}
