@@ -1,0 +1,474 @@
+{
+  "id": "skyline-gt-r-r34-interior",
+  "length": 4.6,
+  "scale": 0.01272714,
+  "rotation": [
+    0,
+    1.5707963267948966,
+    0
+  ],
+  "anchorOrigin": "source",
+  "paintMaterials": [],
+  "glassNodes": [
+    8,
+    13,
+    23
+  ],
+  "eye": [
+    -0.087,
+    1.085,
+    0.325
+  ],
+  "headlamps": [
+    [
+      2.0563,
+      0.6086,
+      -0.6008
+    ],
+    [
+      2.0563,
+      0.6086,
+      0.6008
+    ]
+  ],
+  "hasCockpit": true,
+  "wheels": [
+    {
+      "nodes": [
+        "wheel_7_0",
+        "wheel_10_0"
+      ],
+      "fixedNodes": [
+        "wheel_7_fixed_0"
+      ],
+      "front": true,
+      "center": [
+        1.4325,
+        0.3094,
+        -0.7308
+      ],
+      "radius": 0.3198
+    },
+    {
+      "nodes": [
+        "wheel_7_1",
+        "wheel_10_1"
+      ],
+      "fixedNodes": [
+        "wheel_7_fixed_1"
+      ],
+      "front": true,
+      "center": [
+        1.4325,
+        0.3094,
+        0.7308
+      ],
+      "radius": 0.3198
+    },
+    {
+      "nodes": [
+        "wheel_7_2",
+        "wheel_10_2"
+      ],
+      "fixedNodes": [
+        "wheel_7_fixed_2"
+      ],
+      "front": false,
+      "center": [
+        -1.244,
+        0.3094,
+        -0.7308
+      ],
+      "radius": 0.3198
+    },
+    {
+      "nodes": [
+        "wheel_7_3",
+        "wheel_10_3"
+      ],
+      "fixedNodes": [
+        "wheel_7_fixed_3"
+      ],
+      "front": false,
+      "center": [
+        -1.244,
+        0.3094,
+        0.7308
+      ],
+      "radius": 0.3198
+    }
+  ],
+  "lamps": [],
+  "nodeMatrices": {},
+  "excludeNodes": [],
+  "lampRegions": [
+    {
+      "node": 9,
+      "min": [
+        1.9385,
+        0.571,
+        -0.606
+      ],
+      "max": [
+        2.0137,
+        0.68,
+        -0.4934
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 15397631,
+        "intensity": 6,
+        "useBaseMap": false,
+        "lensOpacity": 1
+      }
+    },
+    {
+      "node": 9,
+      "min": [
+        1.9512,
+        0.571,
+        -0.7085
+      ],
+      "max": [
+        2.0137,
+        0.68,
+        -0.606
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 15397631,
+        "intensity": 6,
+        "useBaseMap": false,
+        "lensOpacity": 1
+      }
+    },
+    {
+      "node": 9,
+      "min": [
+        1.8617,
+        0.5757,
+        -0.7671
+      ],
+      "max": [
+        1.9512,
+        0.6867,
+        -0.6063
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16767384,
+        "intensity": 0.8
+      }
+    },
+    {
+      "node": 8,
+      "min": [
+        1.9448,
+        0.5962,
+        -0.6291
+      ],
+      "max": [
+        1.9892,
+        0.6314,
+        -0.5936
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 15397631,
+        "intensity": 6,
+        "useBaseMap": false,
+        "lensOpacity": 1
+      }
+    },
+    {
+      "node": 8,
+      "min": [
+        1.9848,
+        0.5658,
+        -0.6913
+      ],
+      "max": [
+        1.9995,
+        0.6728,
+        -0.5103
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 15397631,
+        "intensity": 6,
+        "useBaseMap": false,
+        "lensOpacity": 1
+      }
+    },
+    {
+      "node": 8,
+      "min": [
+        1.8816,
+        0.5953,
+        -0.7494
+      ],
+      "max": [
+        1.9367,
+        0.6586,
+        -0.6783
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16767384,
+        "intensity": 0.8
+      }
+    },
+    {
+      "node": 8,
+      "min": [
+        1.9263,
+        0.5689,
+        -0.7543
+      ],
+      "max": [
+        1.9403,
+        0.6787,
+        -0.6188
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16767384,
+        "intensity": 0.8
+      }
+    },
+    {
+      "node": 8,
+      "min": [
+        -2.1923,
+        0.7388,
+        -0.7242
+      ],
+      "max": [
+        -2.116,
+        0.9469,
+        -0.5188
+      ],
+      "lamp": {
+        "kind": "brake",
+        "color": 16720656,
+        "intensity": 0.6,
+        "useBaseMap": false,
+        "lensOpacity": 1
+      }
+    },
+    {
+      "node": 8,
+      "min": [
+        -2.219,
+        0.7496,
+        -0.5047
+      ],
+      "max": [
+        -2.1752,
+        0.8883,
+        -0.3646
+      ],
+      "lamp": {
+        "kind": "tail",
+        "color": 16720656,
+        "intensity": 0.6,
+        "useBaseMap": false,
+        "lensOpacity": 1
+      }
+    },
+    {
+      "node": 8,
+      "min": [
+        -2.2944,
+        0.5061,
+        -0.3299
+      ],
+      "max": [
+        -2.2367,
+        0.5852,
+        -0.1974
+      ],
+      "lamp": {
+        "kind": "reverse",
+        "color": 16772570,
+        "intensity": 3,
+        "useBaseMap": false,
+        "lensOpacity": 1
+      }
+    },
+    {
+      "node": 9,
+      "min": [
+        1.9385,
+        0.571,
+        0.4934
+      ],
+      "max": [
+        2.0137,
+        0.68,
+        0.606
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 15397631,
+        "intensity": 6,
+        "useBaseMap": false,
+        "lensOpacity": 1
+      }
+    },
+    {
+      "node": 9,
+      "min": [
+        1.9512,
+        0.571,
+        0.606
+      ],
+      "max": [
+        2.0137,
+        0.68,
+        0.7085
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 15397631,
+        "intensity": 6,
+        "useBaseMap": false,
+        "lensOpacity": 1
+      }
+    },
+    {
+      "node": 9,
+      "min": [
+        1.8617,
+        0.5757,
+        0.6063
+      ],
+      "max": [
+        1.9512,
+        0.6867,
+        0.7671
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16767384,
+        "intensity": 0.8
+      }
+    },
+    {
+      "node": 8,
+      "min": [
+        1.9448,
+        0.5962,
+        0.5936
+      ],
+      "max": [
+        1.9892,
+        0.6314,
+        0.6291
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 15397631,
+        "intensity": 6,
+        "useBaseMap": false,
+        "lensOpacity": 1
+      }
+    },
+    {
+      "node": 8,
+      "min": [
+        1.9848,
+        0.5658,
+        0.5103
+      ],
+      "max": [
+        1.9995,
+        0.6728,
+        0.6913
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 15397631,
+        "intensity": 6,
+        "useBaseMap": false,
+        "lensOpacity": 1
+      }
+    },
+    {
+      "node": 8,
+      "min": [
+        1.8816,
+        0.5953,
+        0.6783
+      ],
+      "max": [
+        1.9367,
+        0.6586,
+        0.7494
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16767384,
+        "intensity": 0.8
+      }
+    },
+    {
+      "node": 8,
+      "min": [
+        1.9263,
+        0.5689,
+        0.6188
+      ],
+      "max": [
+        1.9403,
+        0.6787,
+        0.7543
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16767384,
+        "intensity": 0.8
+      }
+    },
+    {
+      "node": 8,
+      "min": [
+        -2.1923,
+        0.7388,
+        0.5188
+      ],
+      "max": [
+        -2.116,
+        0.9469,
+        0.7242
+      ],
+      "lamp": {
+        "kind": "brake",
+        "color": 16720656,
+        "intensity": 0.6,
+        "useBaseMap": false,
+        "lensOpacity": 1
+      }
+    },
+    {
+      "node": 8,
+      "min": [
+        -2.219,
+        0.7496,
+        0.3646
+      ],
+      "max": [
+        -2.1752,
+        0.8883,
+        0.5047
+      ],
+      "lamp": {
+        "kind": "tail",
+        "color": 16720656,
+        "intensity": 0.6,
+        "useBaseMap": false,
+        "lensOpacity": 1
+      }
+    }
+  ]
+}
