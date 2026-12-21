@@ -1,0 +1,39 @@
+{
+  "id": "supra-a90",
+  "source": "jdm/models/supra-a90/source.glb",
+  "sourceBytes": 29671284,
+  "outputBytes": 7783608,
+  "triangles": 855290.6666666666,
+  "textures": 5,
+  "meshSplits": [],
+  "transformations": "uniform source geometry retained; source node poses corrected; shadow card excluded when specified; moving parts split without changing UVs or triangles when required; textures capped at 2048 and encoded WebP quality 92; meshopt compression",
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ],
+  "materialPatch": {
+    "recipe": "09-neon-rain/development/japan-rebuild-20261215/tools/r1344-window-a.json",
+    "inputPackedSha256": "c78a2aba654208622c8140caae5698966328ff6567b6310dccba85bab0c5a654",
+    "packedSha256": "948ec85744c35f70becc14ce8bde2294d3ce4c086f54a8287220e8665134e7e9",
+    "decodedSha256": "4338ee2358d3aa036defba6cc4f81a899fedf39cb6da5b4dbc9b93a19b61e2d0",
+    "outputBytes": 7783608,
+    "packedBytes": 5712006,
+    "binaryChunksUnchanged": true,
+    "otherJsonAndMaterialsUnchanged": true,
+    "materialEdits": [
+      {
+        "material": 24,
+        "name": "Window",
+        "baseColor": [
+          0.02,
+          0.02,
+          0.02,
+          0.25
+        ]
+      }
+    ]
+  }
+}
