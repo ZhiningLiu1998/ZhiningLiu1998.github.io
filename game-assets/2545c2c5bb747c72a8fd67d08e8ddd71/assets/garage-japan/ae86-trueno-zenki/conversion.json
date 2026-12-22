@@ -1,0 +1,524 @@
+{
+  "id": "ae86-trueno-zenki",
+  "source": "jdm/models/ae86-trueno-zenki/source.glb",
+  "sourceBytes": 86923332,
+  "outputBytes": 17310604,
+  "triangles": 706212,
+  "textures": 33,
+  "meshSplits": [],
+  "materialRegions": [],
+  "simplification": [],
+  "textureReport": [
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        512
+      ],
+      "outputSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        512
+      ],
+      "outputSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        512
+      ],
+      "outputSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        512
+      ],
+      "outputSize": [
+        1024,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        512
+      ],
+      "outputSize": [
+        1024,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        512
+      ],
+      "outputSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        512
+      ],
+      "outputSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "ae86-trueno-zenki-lamp-zones",
+      "normal": false,
+      "lossless": true,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "ae86-front-lens-emission",
+      "normal": false,
+      "lossless": true,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "transformations": [
+    "source geometry retained",
+    "source node poses corrected and specified background nodes excluded",
+    "moving parts separated with their original UVs",
+    "colour and scalar textures capped at 2048 and encoded WebP quality 92",
+    "meshopt compression",
+    "recorded material corrections applied",
+    "R97 rear lamp R/B emission uses the source model lamp-chamber distribution, encoded losslessly; tail intensity 4.2 to 1.2. Geometry, base/normal maps, turn signal, opacity and runtime brake/reverse logic are unchanged.",
+    "Front lens emission baked by this project; a cloned front-lens material keeps the original tail lamps and embedded images unchanged."
+  ],
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ],
+  "outputSha256": "346aa8bc23bf897cb588f08b3a27bb42125a88068f272ef541f90c3a52d81e39",
+  "packedBytes": 14786913,
+  "packedSha256": "7a913c76189465ada49cfe527b322b98659ee2bd589f94a3ab4face6c5488bc7",
+  "rearLampDistribution": {
+    "sourceModel": "Toyota AE86 Sprinter Trueno Zenki by Martin Trafas / TinoD2",
+    "sourcePackedSha256": "2ef009027d57d53e0645e1af97c20af23b9b94211bc005c978741f68d095fac1",
+    "art": "09-neon-rain/development/japan-rebuild-20261215/jdm/R97-ae86-rear-finish.json",
+    "sourceMapSha256": "8890697f40a3f84c000dd8914a96ac6cc345d0517116684fb2062cc82aa3909c",
+    "oldImageSha256": "9bd1b2927886cca2635ae85430df6d5e6b4a5f552907ebdccc02ec050a7abd86",
+    "imageSha256": "16d285c54d5fab8f767c477afa5029468b83e4fedce414a430d369d8d6863825",
+    "imageBytes": 61620,
+    "lossless": true,
+    "changed": {
+      "red": 341825,
+      "reverse": 51825,
+      "green": 0,
+      "black": 0
+    },
+    "intensity": {
+      "from": 4.2,
+      "to": 1.2
+    },
+    "geometryAndOtherImagesUnchanged": true
+  },
+  "headlampBake": {
+    "tool": "tools/bake-ae86-headlamps.py",
+    "inputPackedSha256": "1868e30b2a9a6d898da4b065dc7e6817fb81010d0a2d5a71bebe30002980859c",
+    "packedSha256": "7a913c76189465ada49cfe527b322b98659ee2bd589f94a3ab4face6c5488bc7",
+    "emissionPngSha256": "3c5b6a030a85ba26e1d527deb12d74f11a9af42cf4f7828c43120da34b482c09",
+    "outputBytes": 17310604,
+    "packedBytes": 14786913,
+    "retainedBinarySha256": "26c9b0daea0ddbb49b510975c4b84114ac155b5812e3bb7b49e1588cacecbb7e",
+    "oldImagesAndMaterialsUnchanged": true,
+    "originalBinaryPrefixUnchanged": true,
+    "geometryAndOtherMeshAssignmentsUnchanged": true,
+    "newMaterial": 21,
+    "frontSampler": "Clamp to edge, including the original UV fraction just above row zero.",
+    "size": [
+      1024,
+      1024
+    ],
+    "floor": 0.3,
+    "distanceMetres": 0.06,
+    "paddingPixels": 12,
+    "triangles": 8064,
+    "subpixelOrDegenerateUVTriangles": 656,
+    "sourceTexels": 126607,
+    "overlapDifferenceAbovePointOne": 0,
+    "uncoveredTriangles": [],
+    "coverageMethod": "Rasterize UV triangles at texel centres; preserve vertices and centroids of subpixel islands; check vertices, edge midpoints and centroid after nearest-colour padding.",
+    "centres": [
+      [
+        1.9837937937469725,
+        0.7002310876409628,
+        -0.5146648598386736
+      ],
+      [
+        1.9837937937469725,
+        0.7002310876409628,
+        0.5146649653388955
+      ]
+    ],
+    "outputSha256": "346aa8bc23bf897cb588f08b3a27bb42125a88068f272ef541f90c3a52d81e39",
+    "textures": 33
+  }
+}
