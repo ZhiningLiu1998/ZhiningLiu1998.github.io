@@ -1,0 +1,43 @@
+{
+  "id": "street-aircon-rusted",
+  "uid": "exterior_aircon_unit",
+  "file": "models/street-aircon-rusted/model.glb",
+  "size": [
+    0.8000128437166164,
+    0.9278970956802368,
+    0.3741662137279265
+  ],
+  "min": [
+    -0.4000064218583082,
+    0,
+    -0.18708310686396326
+  ],
+  "max": [
+    0.4000064218583082,
+    0.9278970956802368,
+    0.18708310686396326
+  ],
+  "frontYaw": 0,
+  "triangles": 9493,
+  "sourceTriangles": 9493,
+  "source": "qa/r1526-assets/raw/models/exterior_aircon_unit/exterior_aircon_unit-colour-fixed.gltf",
+  "sourceBytes": 9629,
+  "bytes": 2426228,
+  "origin": [
+    0.5072878450155258,
+    -0.32006561756134033,
+    -0.028886564075946808
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "1024x1024 source texture dimensions retained; WebP encoded",
+    "Original opacity masks merged into albedo alpha",
+    "Grille alpha mode changed from BLEND to MASK with a 0.5 cutoff; opacity-bearing albedo retained as RGBA PNG",
+    "Selected one original aircon variant; full source geometry retained.",
+    "Replaced the misdirected glTF base-colour URI with the official colour map; separate source opacity retained.",
+    "Retained source metre dimensions after checking clearance from the actual windows and parking poster.",
+    "Separate source opacity restored; transparent RGB extended eight pixels; RGBA PNG retained for clean mip edges"
+  ]
+}
