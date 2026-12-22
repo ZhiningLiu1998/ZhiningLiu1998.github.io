@@ -1,0 +1,1945 @@
+{
+  "id": "chevrolet-corvette-c4-1990",
+  "source": "imports/sources/texverse/2d005bd8f19b4959b5196e69defebae7/source.glb",
+  "sourceBytes": 3578296,
+  "outputBytes": 1027012,
+  "triangles": 31614,
+  "textures": 28,
+  "meshSplits": [],
+  "transformations": "uniform source geometry retained; source node poses corrected; shadow card excluded when specified; moving parts split without changing UVs or triangles when required; textures capped at 2048 and encoded WebP quality 92; meshopt compression; rim slot interiors reassigned to the model own black material using appended triangle indices, with original vertex attributes, material values and textures retained R1563 adds per-vertex cabin ambient occlusion; source geometry, normals, UVs, materials, images, wheels and adapter remain unchanged. R1565 appends masked instrument emission images; original geometry, AO, base-colour images and exterior materials are retained.",
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ],
+  "packedBytes": 715936,
+  "packedSha256": "3d8c148a50a8c77dba9eb98ed4000b9283e477b8747c602e072771b16f4b7afc",
+  "materialPartitions": {
+    "recipe": "development/japan-rebuild-20261215/tools/corvette-rim-interiors.json",
+    "baseRevision": "14232ef5456370bb46ea19aa27eae8ccb83b455f",
+    "basePackedSha256": "49f90cb59d1978e35091397c0974fa98e761a457ddc0e7962214a4ace3a3aece",
+    "sourceNodes": [
+      87,
+      25,
+      81,
+      71
+    ],
+    "sourceMaterial": 10,
+    "interiorMaterial": 13,
+    "interiorTrianglesPerWheel": 455,
+    "retainedTrianglesPerWheel": 1063,
+    "vertexAttributesRetained": true,
+    "materialValuesRetained": true,
+    "texturesRetained": true,
+    "triangleSetRetained": true,
+    "binaryPrefixRetained": true
+  },
+  "cabinOcclusion": {
+    "attribute": "_CABIN_OCCLUSION",
+    "vertices": 9896,
+    "nodes": [
+      108,
+      109,
+      44,
+      131,
+      45,
+      132,
+      42,
+      129,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      137,
+      138,
+      140,
+      141,
+      143
+    ],
+    "samples": 64,
+    "inset": 0.2,
+    "offsetMetres": 0.005,
+    "weighting": "binary cosine-weighted hemisphere, average over incident nondegenerate faces",
+    "occluders": "all source opaque triangles, two-sided, no ground or distance falloff",
+    "sourceSha256": "43af70566f7ec0aad211225aa04d10345fabb91bd04a9f3e53f747c80af3bd46"
+  },
+  "instrumentLighting": {
+    "plan": "09-neon-rain/development/japan-rebuild-20261215/qa/r1565c-emission-plan.json",
+    "sourceSha256": "b690457e657ef67f96e41d4a79cd1c3f37f701686c3717a913820648c20cd963",
+    "packedSha256": "3d8c148a50a8c77dba9eb98ed4000b9283e477b8747c602e072771b16f4b7afc",
+    "originalBinaryPrefixUnchanged": true,
+    "originalGeometryAndImagesUnchanged": true,
+    "intensity": 0.4,
+    "pointerColor": 10894346,
+    "records": [
+      {
+        "node": 62,
+        "sourceImage": 11,
+        "sourceSha256": "9b21e3bcea5753eefbadd59812553b787cfff3bf1afddb9fe9f277e44aaffaa8",
+        "emissionSha256": "b6ac7b1d76fd6d83808b307e0a8384ba60c81e9e469a0f03d8979e9734d9c242",
+        "pixelsSha256": "c5dec2627b00f62c5ef2eda13713f2bb46941371ef3f7d5d4e25a22776814cd7",
+        "bytes": 8869,
+        "litPixels": 2477,
+        "totalPixels": 65536,
+        "regions": [
+          {
+            "name": "FUEL",
+            "id": "62-fuel",
+            "box": [
+              149,
+              41,
+              179,
+              57
+            ],
+            "authorInclusiveBox": [
+              149,
+              41,
+              178,
+              56
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "TRIP",
+            "id": "62-trip",
+            "box": [
+              205,
+              43,
+              235,
+              59
+            ],
+            "authorInclusiveBox": [
+              205,
+              43,
+              234,
+              58
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "RESET 和两侧括线",
+            "id": "62-reset",
+            "box": [
+              160,
+              73,
+              223,
+              93
+            ],
+            "authorInclusiveBox": [
+              160,
+              73,
+              222,
+              92
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "GAUGES",
+            "id": "62-gauges",
+            "box": [
+              123,
+              112,
+              172,
+              130
+            ],
+            "authorInclusiveBox": [
+              123,
+              112,
+              171,
+              129
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "TRIP ODO",
+            "id": "62-tripodo",
+            "box": [
+              208,
+              108,
+              239,
+              140
+            ],
+            "authorInclusiveBox": [
+              208,
+              108,
+              238,
+              139
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "FUEL INFO",
+            "id": "62-fuelinfo",
+            "box": [
+              105,
+              173,
+              166,
+              192
+            ],
+            "authorInclusiveBox": [
+              105,
+              173,
+              165,
+              191
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "ENG MET",
+            "id": "62-engmet",
+            "box": [
+              209,
+              169,
+              238,
+              201
+            ],
+            "authorInclusiveBox": [
+              209,
+              169,
+              237,
+              200
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "TRIP MONITOR",
+            "id": "62-tripmonitor",
+            "box": [
+              141,
+              226,
+              221,
+              242
+            ],
+            "authorInclusiveBox": [
+              141,
+              226,
+              220,
+              241
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          }
+        ],
+        "probeAttempts": [],
+        "probesPassed": true
+      },
+      {
+        "node": 63,
+        "sourceImage": 12,
+        "sourceSha256": "501c53676a520e76f1ebcbd4b8de3160616c9b934eb130acf20e9b5774f5d4ce",
+        "emissionSha256": "ed9201d89829ccc734903340211e3401e1b2682532cba918322c28315ff5251b",
+        "pixelsSha256": "e84386e8f4e78841dbf31bcf3a03559018543f5b9456da3f558ad2ab6c916d6c",
+        "bytes": 15234,
+        "litPixels": 6875,
+        "totalPixels": 65536,
+        "regions": [
+          {
+            "name": "OFF",
+            "id": "63-off",
+            "box": [
+              24,
+              20,
+              58,
+              35
+            ],
+            "authorInclusiveBox": [
+              24,
+              20,
+              57,
+              34
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "AUTO（上排）",
+            "id": "63-auto",
+            "box": [
+              88,
+              18,
+              133,
+              34
+            ],
+            "authorInclusiveBox": [
+              88,
+              18,
+              132,
+              33
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "上排第三键图标",
+            "id": "63-icon3",
+            "box": [
+              156,
+              16,
+              203,
+              36
+            ],
+            "authorInclusiveBox": [
+              156,
+              16,
+              202,
+              35
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "上排第四键图标",
+            "id": "63-icon4",
+            "box": [
+              230,
+              11,
+              274,
+              43
+            ],
+            "authorInclusiveBox": [
+              230,
+              11,
+              273,
+              42
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "上排第五键图标",
+            "id": "63-icon5",
+            "box": [
+              304,
+              12,
+              345,
+              43
+            ],
+            "authorInclusiveBox": [
+              304,
+              12,
+              344,
+              42
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "上排第六键图标",
+            "id": "63-icon6",
+            "box": [
+              372,
+              11,
+              417,
+              39
+            ],
+            "authorInclusiveBox": [
+              372,
+              11,
+              416,
+              38
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "上排第七键（前风挡除雾）图标",
+            "id": "63-icon7",
+            "box": [
+              447,
+              12,
+              486,
+              40
+            ],
+            "authorInclusiveBox": [
+              447,
+              12,
+              485,
+              39
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "蓝色箭头",
+            "id": "63-blue",
+            "box": [
+              19,
+              82,
+              38,
+              103
+            ],
+            "authorInclusiveBox": [
+              19,
+              82,
+              37,
+              102
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "SET 和 TEMP",
+            "id": "63-tempset",
+            "box": [
+              53,
+              78,
+              90,
+              104
+            ],
+            "authorInclusiveBox": [
+              53,
+              78,
+              89,
+              103
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "风量 ▲",
+            "id": "63-fan-up",
+            "box": [
+              305,
+              82,
+              322,
+              102
+            ],
+            "authorInclusiveBox": [
+              305,
+              82,
+              321,
+              101
+            ],
+            "kind": "glyph",
+            "gateId": "G2",
+            "gate": [
+              0.3,
+              0.5
+            ]
+          },
+          {
+            "name": "风扇图标和 AUTO",
+            "id": "63-fan",
+            "box": [
+              340,
+              76,
+              374,
+              107
+            ],
+            "authorInclusiveBox": [
+              340,
+              76,
+              373,
+              106
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "风量 ▼",
+            "id": "63-fan-down",
+            "box": [
+              393,
+              83,
+              410,
+              103
+            ],
+            "authorInclusiveBox": [
+              393,
+              83,
+              409,
+              102
+            ],
+            "kind": "glyph",
+            "gateId": "G2",
+            "gate": [
+              0.3,
+              0.5
+            ]
+          },
+          {
+            "name": "后窗除雾图标",
+            "id": "63-rear",
+            "box": [
+              448,
+              78,
+              487,
+              107
+            ],
+            "authorInclusiveBox": [
+              448,
+              78,
+              486,
+              106
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "橙色屏",
+            "id": "63-display",
+            "box": [
+              160,
+              82,
+              270,
+              107
+            ],
+            "authorInclusiveBox": [
+              160,
+              82,
+              269,
+              106
+            ],
+            "kind": "display"
+          },
+          {
+            "name": "红色箭头",
+            "id": "63-red",
+            "box": [
+              103,
+              81,
+              118,
+              101
+            ],
+            "authorInclusiveBox": [
+              103,
+              81,
+              117,
+              100
+            ],
+            "kind": "glyph",
+            "gateId": "G1",
+            "gate": [
+              0.24,
+              0.36
+            ],
+            "correction": "C4"
+          }
+        ],
+        "probeAttempts": [],
+        "probesPassed": true
+      },
+      {
+        "node": 64,
+        "sourceImage": 13,
+        "sourceSha256": "cd82031ba51fbb2dd4ba9e5086cedc1a5e99412d0a5591731552da5667c0cd3c",
+        "emissionSha256": "0b7899da8133cb2787ac01d6257328a7eb0557b3d78578b40c063a3aa6436dab",
+        "pixelsSha256": "1deee78f439a893d5229b1665a4ce2b68c7e95d1ef1c39e775f82ae02ae6a70b",
+        "bytes": 14641,
+        "litPixels": 5927,
+        "totalPixels": 65536,
+        "regions": [
+          {
+            "name": "双 D 标和 DOLBY B NR 框",
+            "id": "64-dolby",
+            "box": [
+              96,
+              28,
+              144,
+              44
+            ],
+            "authorInclusiveBox": [
+              96,
+              28,
+              143,
+              43
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "卡带走向符号",
+            "id": "64-tape",
+            "box": [
+              154,
+              31,
+              171,
+              42
+            ],
+            "authorInclusiveBox": [
+              154,
+              31,
+              170,
+              41
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "GOLD SERIES 字样和下面两个标牌",
+            "id": "64-brand",
+            "box": [
+              181,
+              22,
+              218,
+              45
+            ],
+            "authorInclusiveBox": [
+              181,
+              22,
+              217,
+              44
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "C·D",
+            "id": "64-cd",
+            "box": [
+              51,
+              70,
+              71,
+              83
+            ],
+            "authorInclusiveBox": [
+              51,
+              70,
+              70,
+              82
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "SET",
+            "id": "64-set",
+            "box": [
+              84,
+              70,
+              102,
+              83
+            ],
+            "authorInclusiveBox": [
+              84,
+              70,
+              101,
+              82
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "EJCT 和下面的三角",
+            "id": "64-ejct",
+            "box": [
+              128,
+              64,
+              149,
+              87
+            ],
+            "authorInclusiveBox": [
+              128,
+              64,
+              148,
+              86
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "REPT",
+            "id": "64-rept",
+            "box": [
+              160,
+              64,
+              181,
+              76
+            ],
+            "authorInclusiveBox": [
+              160,
+              64,
+              180,
+              75
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "SRCH",
+            "id": "64-srch",
+            "box": [
+              191,
+              64,
+              214,
+              76
+            ],
+            "authorInclusiveBox": [
+              191,
+              64,
+              213,
+              75
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "SCAN",
+            "id": "64-scan",
+            "box": [
+              222,
+              64,
+              246,
+              76
+            ],
+            "authorInclusiveBox": [
+              222,
+              64,
+              245,
+              75
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "数字 4 的方块",
+            "id": "64-n4",
+            "box": [
+              157,
+              76,
+              168,
+              91
+            ],
+            "authorInclusiveBox": [
+              157,
+              76,
+              167,
+              90
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "数字 5 的方块",
+            "id": "64-n5",
+            "box": [
+              189,
+              75,
+              200,
+              91
+            ],
+            "authorInclusiveBox": [
+              189,
+              75,
+              199,
+              90
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "数字 6 的方块",
+            "id": "64-n6",
+            "box": [
+              221,
+              75,
+              232,
+              91
+            ],
+            "authorInclusiveBox": [
+              221,
+              75,
+              231,
+              90
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "AUTO",
+            "id": "64-auto",
+            "box": [
+              48,
+              117,
+              70,
+              129
+            ],
+            "authorInclusiveBox": [
+              48,
+              117,
+              69,
+              128
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "PLAY 和 STOP",
+            "id": "64-playstop",
+            "box": [
+              126,
+              113,
+              149,
+              134
+            ],
+            "authorInclusiveBox": [
+              126,
+              113,
+              148,
+              133
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "REV",
+            "id": "64-rev",
+            "box": [
+              161,
+              112,
+              180,
+              124
+            ],
+            "authorInclusiveBox": [
+              161,
+              112,
+              179,
+              123
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "FF",
+            "id": "64-ff",
+            "box": [
+              196,
+              113,
+              210,
+              124
+            ],
+            "authorInclusiveBox": [
+              196,
+              113,
+              209,
+              123
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "COMP",
+            "id": "64-comp",
+            "box": [
+              223,
+              112,
+              248,
+              124
+            ],
+            "authorInclusiveBox": [
+              223,
+              112,
+              247,
+              123
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "数字 1 的方块",
+            "id": "64-n1",
+            "box": [
+              157,
+              123,
+              168,
+              138
+            ],
+            "authorInclusiveBox": [
+              157,
+              123,
+              167,
+              137
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "数字 2 的方块",
+            "id": "64-n2",
+            "box": [
+              189,
+              123,
+              201,
+              138
+            ],
+            "authorInclusiveBox": [
+              189,
+              123,
+              200,
+              137
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "数字 3 的方块",
+            "id": "64-n3",
+            "box": [
+              222,
+              124,
+              233,
+              138
+            ],
+            "authorInclusiveBox": [
+              222,
+              124,
+              232,
+              137
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "TUNE 键的 ▲",
+            "id": "64-tune-up",
+            "box": [
+              51,
+              177,
+              59,
+              192
+            ],
+            "authorInclusiveBox": [
+              51,
+              177,
+              58,
+              191
+            ],
+            "kind": "glyph",
+            "gateId": "G2",
+            "gate": [
+              0.3,
+              0.5
+            ]
+          },
+          {
+            "name": "TUNE 字样",
+            "id": "64-tune",
+            "box": [
+              63,
+              178,
+              86,
+              190
+            ],
+            "authorInclusiveBox": [
+              63,
+              178,
+              85,
+              189
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "TUNE 键的 ▼",
+            "id": "64-tune-down",
+            "box": [
+              90,
+              175,
+              99,
+              191
+            ],
+            "authorInclusiveBox": [
+              90,
+              175,
+              98,
+              190
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "琥珀色显示窗",
+            "id": "64-display",
+            "box": [
+              132,
+              171,
+              242,
+              195
+            ],
+            "authorInclusiveBox": [
+              132,
+              171,
+              241,
+              194
+            ],
+            "kind": "display"
+          },
+          {
+            "name": "FM 和 AM",
+            "id": "64-fmam",
+            "box": [
+              85,
+              110,
+              98,
+              133
+            ],
+            "authorInclusiveBox": [
+              85,
+              110,
+              97,
+              132
+            ],
+            "kind": "glyph",
+            "gateId": "G1",
+            "gate": [
+              0.24,
+              0.36
+            ],
+            "correction": "C3"
+          },
+          {
+            "kind": "glyph",
+            "name": "左上角键上的琥珀色字",
+            "id": "64-upper-amber",
+            "box": [
+              49,
+              23,
+              73,
+              35
+            ],
+            "authorInclusiveBox": [
+              49,
+              23,
+              72,
+              34
+            ],
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ],
+            "correction": "C7"
+          }
+        ],
+        "probeAttempts": [],
+        "probesPassed": true
+      },
+      {
+        "node": 68,
+        "sourceImage": 17,
+        "sourceSha256": "df441a6a62452da8bda2cd2f3878f1d05639c3e536fcc3c0f96f90ec7f150b8f",
+        "emissionSha256": "89cab0a876503a304128691993cd2aa04e4a95df0472b8edea794d8efbeec27f",
+        "pixelsSha256": "3a1524eb6a6ce3607ecd97fd65d4def349e917e09422c457bd1845772a3c40be",
+        "bytes": 41822,
+        "litPixels": 30892,
+        "totalPixels": 524288,
+        "regions": [
+          {
+            "name": "转速表刻度、数字 0–6、RPM X1000、红区斜纹",
+            "kind": "glyph",
+            "authorInclusiveBox": [
+              120,
+              60,
+              215,
+              250
+            ],
+            "box": [
+              118,
+              58,
+              218,
+              253
+            ],
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "转速表刻度、数字 0–6、RPM X1000、红区斜纹",
+            "kind": "glyph",
+            "authorInclusiveBox": [
+              190,
+              200,
+              300,
+              330
+            ],
+            "box": [
+              188,
+              198,
+              303,
+              333
+            ],
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "转速表刻度、数字 0–6、RPM X1000、红区斜纹",
+            "kind": "glyph",
+            "authorInclusiveBox": [
+              280,
+              290,
+              390,
+              392
+            ],
+            "box": [
+              278,
+              288,
+              393,
+              395
+            ],
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "电压表刻度上半段和数字 18",
+            "id": "68-volt-scale-a",
+            "box": [
+              846,
+              42,
+              911,
+              101
+            ],
+            "authorInclusiveBox": [
+              846,
+              42,
+              910,
+              100
+            ],
+            "kind": "glyph",
+            "gateId": "G1",
+            "gate": [
+              0.24,
+              0.36
+            ]
+          },
+          {
+            "name": "电压表刻度下半段和数字 8",
+            "id": "68-volt-scale-b",
+            "box": [
+              846,
+              101,
+              893,
+              158
+            ],
+            "authorInclusiveBox": [
+              846,
+              101,
+              892,
+              157
+            ],
+            "kind": "glyph",
+            "gateId": "G1",
+            "gate": [
+              0.24,
+              0.36
+            ]
+          },
+          {
+            "name": "VOLTS 和电池图标",
+            "id": "68-volt-label",
+            "box": [
+              765,
+              55,
+              809,
+              94
+            ],
+            "authorInclusiveBox": [
+              765,
+              55,
+              808,
+              93
+            ],
+            "kind": "glyph",
+            "gateId": "G1",
+            "gate": [
+              0.24,
+              0.36
+            ]
+          },
+          {
+            "name": "水温表刻度顶端方块和数字 260",
+            "id": "68-water-scale-a",
+            "box": [
+              812,
+              156,
+              873,
+              181
+            ],
+            "authorInclusiveBox": [
+              812,
+              156,
+              872,
+              180
+            ],
+            "kind": "glyph",
+            "gateId": "G1",
+            "gate": [
+              0.24,
+              0.36
+            ]
+          },
+          {
+            "name": "水温表刻度弧和数字 185",
+            "id": "68-water-scale-b",
+            "box": [
+              772,
+              173,
+              839,
+              246
+            ],
+            "authorInclusiveBox": [
+              772,
+              173,
+              838,
+              245
+            ],
+            "kind": "glyph",
+            "gateId": "G1",
+            "gate": [
+              0.24,
+              0.36
+            ]
+          },
+          {
+            "name": "°F TEMP OIL 和图标",
+            "id": "68-oiltemp-label",
+            "box": [
+              668,
+              155,
+              717,
+              225
+            ],
+            "authorInclusiveBox": [
+              668,
+              155,
+              716,
+              224
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "机油压力刻度、数字 0 和 80",
+            "id": "68-oilpress-scale",
+            "box": [
+              600,
+              322,
+              709,
+              386
+            ],
+            "authorInclusiveBox": [
+              600,
+              322,
+              708,
+              385
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "PSI PRESS OIL 和图标",
+            "id": "68-oilpress-label",
+            "box": [
+              607,
+              215,
+              655,
+              270
+            ],
+            "authorInclusiveBox": [
+              607,
+              215,
+              654,
+              269
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "UNLEADED FUEL ONLY",
+            "id": "68-plate",
+            "box": [
+              444,
+              444,
+              545,
+              479
+            ],
+            "authorInclusiveBox": [
+              444,
+              444,
+              544,
+              478
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "中央橙色屏上条",
+            "id": "68-display-strip",
+            "box": [
+              423,
+              198,
+              569,
+              216
+            ],
+            "authorInclusiveBox": [
+              423,
+              198,
+              568,
+              215
+            ],
+            "kind": "display"
+          },
+          {
+            "name": "中央橙色屏主屏",
+            "id": "68-display-main",
+            "box": [
+              423,
+              228,
+              570,
+              359
+            ],
+            "authorInclusiveBox": [
+              423,
+              228,
+              569,
+              358
+            ],
+            "kind": "display"
+          },
+          {
+            "name": "机油温度刻度、数字 320 和 212",
+            "id": "68-oiltemp-scale-1",
+            "box": [
+              693,
+              254,
+              805,
+              279
+            ],
+            "authorInclusiveBox": [
+              693,
+              254,
+              804,
+              278
+            ],
+            "kind": "glyph",
+            "gateId": "G1",
+            "gate": [
+              0.24,
+              0.36
+            ],
+            "correction": "C5"
+          },
+          {
+            "name": "机油温度刻度、数字 320 和 212",
+            "id": "68-oiltemp-scale-2",
+            "box": [
+              693,
+              279,
+              805,
+              333
+            ],
+            "authorInclusiveBox": [
+              693,
+              279,
+              804,
+              332
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ],
+            "correction": "C5"
+          },
+          {
+            "name": "°F TEMP 和温度计图标",
+            "id": "68-water-label-1",
+            "box": [
+              734,
+              108,
+              751,
+              120
+            ],
+            "authorInclusiveBox": [
+              734,
+              108,
+              750,
+              119
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ],
+            "correction": "C6"
+          },
+          {
+            "name": "°F TEMP 和温度计图标",
+            "id": "68-water-label-2",
+            "box": [
+              724,
+              120,
+              760,
+              131
+            ],
+            "authorInclusiveBox": [
+              724,
+              120,
+              759,
+              130
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ],
+            "correction": "C6"
+          },
+          {
+            "name": "°F TEMP 和温度计图标",
+            "id": "68-water-label-3",
+            "box": [
+              731,
+              131,
+              755,
+              158
+            ],
+            "authorInclusiveBox": [
+              731,
+              131,
+              754,
+              157
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ],
+            "correction": "C6"
+          }
+        ],
+        "probeAttempts": [
+          {
+            "gate": [
+              0.24,
+              0.36
+            ],
+            "probes": [
+              {
+                "name": "P1 电压刻度右侧",
+                "box": [
+                  895,
+                  64,
+                  911,
+                  101
+                ],
+                "sourceMaxLinear": 0.162029375639111,
+                "emissionMaxByte": 0,
+                "litPixels": 0
+              },
+              {
+                "name": "P2 电压刻度左侧",
+                "box": [
+                  848,
+                  62,
+                  867,
+                  97
+                ],
+                "sourceMaxLinear": 0.14702726649759498,
+                "emissionMaxByte": 0,
+                "litPixels": 0
+              },
+              {
+                "name": "P3 水温刻度左侧",
+                "box": [
+                  778,
+                  180,
+                  807,
+                  204
+                ],
+                "sourceMaxLinear": 0.14702726649759498,
+                "emissionMaxByte": 0,
+                "litPixels": 0
+              },
+              {
+                "name": "P4 电池图标右侧",
+                "box": [
+                  800,
+                  70,
+                  809,
+                  92
+                ],
+                "sourceMaxLinear": 0.11443537382697373,
+                "emissionMaxByte": 0,
+                "litPixels": 0
+              },
+              {
+                "name": "C5-1",
+                "box": [
+                  770,
+                  255,
+                  801,
+                  261
+                ],
+                "sourceMaxLinear": 0.12213877222960187,
+                "emissionMaxByte": 0,
+                "litPixels": 0
+              },
+              {
+                "name": "C5-2",
+                "box": [
+                  803,
+                  262,
+                  805,
+                  275
+                ],
+                "sourceMaxLinear": 0.11697066775851084,
+                "emissionMaxByte": 0,
+                "litPixels": 0
+              }
+            ]
+          }
+        ],
+        "probesPassed": true
+      },
+      {
+        "node": 69,
+        "sourceImage": 18,
+        "sourceSha256": "a338381a715821fbd1ce05065f8af30455a806b3619bcca2dce4e6a4ff8f3568",
+        "emissionSha256": "196d51f8613ff72201c5085ecf90a709b7e1ef388041bb4e108a8a7b04360931",
+        "pixelsSha256": "2aabd68961a6892c66d670c054c4b0b6a1dd750b7a5971ee419fa66c9863ee5f",
+        "bytes": 7174,
+        "litPixels": 1861,
+        "totalPixels": 131072,
+        "regions": [
+          {
+            "name": "DIMMER",
+            "id": "69-dimmer",
+            "box": [
+              75,
+              83,
+              156,
+              97
+            ],
+            "authorInclusiveBox": [
+              75,
+              83,
+              155,
+              96
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "拨轮旁的白色弧线",
+            "id": "69-arc-upper",
+            "box": [
+              94,
+              108,
+              119,
+              143
+            ],
+            "authorInclusiveBox": [
+              94,
+              108,
+              118,
+              142
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "拨轮旁的粉红色弧线和钩尾",
+            "id": "69-arc-lower",
+            "box": [
+              97,
+              158,
+              120,
+              178
+            ],
+            "authorInclusiveBox": [
+              97,
+              158,
+              119,
+              177
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "OFF 和圆点",
+            "id": "69-off",
+            "box": [
+              198,
+              184,
+              239,
+              203
+            ],
+            "authorInclusiveBox": [
+              198,
+              184,
+              238,
+              202
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "示宽灯图标和圆点",
+            "id": "69-park",
+            "box": [
+              258,
+              164,
+              301,
+              192
+            ],
+            "authorInclusiveBox": [
+              258,
+              164,
+              300,
+              191
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "大灯图标和圆点",
+            "id": "69-head",
+            "box": [
+              273,
+              131,
+              325,
+              160
+            ],
+            "authorInclusiveBox": [
+              273,
+              131,
+              324,
+              159
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ]
+          },
+          {
+            "name": "雾灯图标",
+            "id": "69-fog",
+            "box": [
+              89,
+              21,
+              128,
+              37
+            ],
+            "authorInclusiveBox": [
+              89,
+              21,
+              127,
+              36
+            ],
+            "kind": "glyph",
+            "gateId": "G1",
+            "gate": [
+              0.24,
+              0.36
+            ],
+            "correction": "C1"
+          },
+          {
+            "name": "LIGHTS",
+            "id": "69-lights",
+            "box": [
+              206,
+              230,
+              276,
+              242
+            ],
+            "authorInclusiveBox": [
+              206,
+              230,
+              275,
+              241
+            ],
+            "kind": "glyph",
+            "gateId": "G0",
+            "gate": [
+              0.1,
+              0.3
+            ],
+            "correction": "C2"
+          }
+        ],
+        "probeAttempts": [
+          {
+            "gate": [
+              0.24,
+              0.36
+            ],
+            "probes": [
+              {
+                "name": "C1-1",
+                "box": [
+                  89,
+                  21,
+                  97,
+                  22
+                ],
+                "sourceMaxLinear": 0.16826940018969075,
+                "emissionMaxByte": 0,
+                "litPixels": 0
+              },
+              {
+                "name": "C1-2",
+                "box": [
+                  101,
+                  21,
+                  109,
+                  22
+                ],
+                "sourceMaxLinear": 0.1714411007328226,
+                "emissionMaxByte": 0,
+                "litPixels": 0
+              },
+              {
+                "name": "C1-3",
+                "box": [
+                  125,
+                  21,
+                  128,
+                  22
+                ],
+                "sourceMaxLinear": 0.162029375639111,
+                "emissionMaxByte": 0,
+                "litPixels": 0
+              }
+            ]
+          }
+        ],
+        "probesPassed": true
+      }
+    ],
+    "numericProbesPassed": true,
+    "visualAccepted": false,
+    "installed": false,
+    "aaaPassed": false
+  }
+}
