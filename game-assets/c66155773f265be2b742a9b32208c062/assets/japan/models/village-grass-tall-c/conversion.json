@@ -1,0 +1,45 @@
+{
+  "id": "village-grass-tall-c",
+  "uid": "grass_medium_01",
+  "file": "models/village-grass-tall-c/model.glb",
+  "size": [
+    0.15304342120271694,
+    0.23625618498772383,
+    0.12815385698940407
+  ],
+  "min": [
+    -0.07652171060135847,
+    0,
+    -0.06407692849470203
+  ],
+  "max": [
+    0.07652171060135847,
+    0.23625618498772383,
+    0.06407692849470203
+  ],
+  "frontYaw": 0,
+  "triangles": 340,
+  "sourceTriangles": 340,
+  "source": "country/assets/polyhaven/grass_medium_01/grass_medium_01.gltf",
+  "sourceBytes": 27110,
+  "bytes": 9244,
+  "origin": [
+    1.6098868697881699,
+    -0.00573160033673048,
+    0.0135155338793993
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures limited to 1024px and WebP encoded",
+    "Original opacity masks merged into albedo alpha",
+    "Separate source opacity restored; transparent RGB extended eight pixels; RGBA PNG retained for clean mip edges",
+    "Byte-identical encoded images shared through relative local URIs; geometry, material settings and image pixels retained."
+  ],
+  "sharedImages": [
+    "assets/japan/models/_images/48861de1a88af75164e312c4e60c51021c520496c796d3ddba4bef73d19c0b3d.webp",
+    "assets/japan/models/_images/599b67abe28ee5269877d0be935dec94aa4a701bfe3615df24694e9c34d80ac9.png",
+    "assets/japan/models/_images/3325144c399edd8293049c03cdf370e85eebec142c8d1f35cb4acb0204f1597f.webp"
+  ]
+}
