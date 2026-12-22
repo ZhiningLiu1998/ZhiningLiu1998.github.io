@@ -1,0 +1,39 @@
+{
+  "id": "harbor-gutter-section",
+  "uid": "modular_metal_gutter",
+  "file": "models/harbor-gutter-section/model.glb",
+  "size": [
+    0.15734193787661943,
+    0.9999269352992997,
+    0.16100389143464783
+  ],
+  "min": [
+    -0.07867096893830972,
+    0,
+    -0.08050194571732391
+  ],
+  "max": [
+    0.07867096893830972,
+    0.9999269352992997,
+    0.08050194571732391
+  ],
+  "frontYaw": 0,
+  "triangles": 894,
+  "sourceTriangles": 894,
+  "source": "harbor/R1635-assets/modular_metal_gutter/modular_metal_gutter.gltf",
+  "sourceBytes": 12169,
+  "bytes": 140100,
+  "origin": [
+    -0.35098889470100403,
+    0.0037826193729415536,
+    -0.18840521574020386
+  ],
+  "scale": 1,
+  "modifications": [
+    "Uniform scale and documented pivot",
+    "PBR materials and UVs retained",
+    "Textures limited to 512px and WebP encoded",
+    "Selected one original modular component; metre scale and full geometry retained.",
+    "Removed the source pack layout offset by centring X/Z and placing the lowest vertex at Y=0."
+  ]
+}
