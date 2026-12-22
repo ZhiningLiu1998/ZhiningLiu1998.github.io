@@ -1,0 +1,414 @@
+{
+  "id": "skyline-gt-r-r34-interior",
+  "source": "jdm/models/skyline-gt-r-r34-interior/source.glb",
+  "sourceBytes": 165646368,
+  "outputBytes": 9719676,
+  "triangles": 322976,
+  "textures": 19,
+  "meshSplits": [
+    {
+      "sourceNode": 5,
+      "name": "wheel_5_body",
+      "triangles": 41661
+    },
+    {
+      "sourceNode": 7,
+      "name": "wheel_7_0",
+      "triangles": 10504,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 7,
+      "name": "wheel_7_1",
+      "triangles": 10504,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 7,
+      "name": "wheel_7_2",
+      "triangles": 10504,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 7,
+      "name": "wheel_7_3",
+      "triangles": 10504,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 7,
+      "name": "wheel_7_fixed_0",
+      "triangles": 2520,
+      "wheelIndex": 0,
+      "fixed": true
+    },
+    {
+      "sourceNode": 7,
+      "name": "wheel_7_fixed_1",
+      "triangles": 2520,
+      "wheelIndex": 1,
+      "fixed": true
+    },
+    {
+      "sourceNode": 7,
+      "name": "wheel_7_fixed_2",
+      "triangles": 2520,
+      "wheelIndex": 2,
+      "fixed": true
+    },
+    {
+      "sourceNode": 7,
+      "name": "wheel_7_fixed_3",
+      "triangles": 2520,
+      "wheelIndex": 3,
+      "fixed": true
+    },
+    {
+      "sourceNode": 7,
+      "name": "wheel_7_body",
+      "triangles": 33820
+    },
+    {
+      "sourceNode": 9,
+      "name": "wheel_9_body",
+      "triangles": 78341
+    },
+    {
+      "sourceNode": 10,
+      "name": "wheel_10_0",
+      "triangles": 288,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 10,
+      "name": "wheel_10_1",
+      "triangles": 288,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 10,
+      "name": "wheel_10_2",
+      "triangles": 288,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 10,
+      "name": "wheel_10_3",
+      "triangles": 288,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 10,
+      "name": "wheel_10_body",
+      "triangles": 12645
+    }
+  ],
+  "materialRegions": [],
+  "simplification": [],
+  "textureReport": [
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "skyline-gt-r-r34-interior-paint-clearcoat",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "transformations": [
+    "source geometry retained",
+    "source node poses corrected and specified background nodes excluded",
+    "moving parts separated with their original UVs",
+    "colour and scalar textures capped at 2048 and encoded WebP quality 92",
+    "meshopt compression",
+    "recorded material corrections applied",
+    "Six double-layer window regions use black base colour and alpha 99/255; higher-opacity edge marks retained. Geometry, material values, adapter and the other 18 images remain byte-identical to the installed model.",
+    "The later paint update changes embedded image 1 only: within the existing clear-coat mask, metallic blue channel is 255 and roughness green channel is at least 128. Base colour, clear coat, glass, geometry, material values, adapter and the other 18 images are retained from the preceding installed model."
+  ],
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ],
+  "windowTexture": {
+    "recipe": "development/japan-rebuild-20261215/tools/car-build.json",
+    "image": "development/japan-rebuild-20261215/tools/material-maps/r34-glass-basecolor.png",
+    "sourceMaterial": 3,
+    "imageIndex": 9,
+    "alphaByte": 99,
+    "compression": "lossless zlib container around the converted GLB"
+  },
+  "imagePatch": {
+    "imageIndex": 1,
+    "sourcePNG": "09-neon-rain/development/japan-rebuild-20261215/tools/material-maps/r34-metal-rough.png",
+    "inputSha256": "c26765f044d18dda558648e331ad2de757ee2c4bcffa93d562f3f3454f504df6",
+    "outputSha256": "c8e7be0eeb3a525ac04926f37918f2d32ebc6d63de7ff91b78184b6e5c1f02e4",
+    "oldImageSha256": "c9e0ab43bfb4b80bbbc7212d5d5fe7d3c2f7d92363d81c003b2d4856a5696777",
+    "imageSha256": "0feda481a32e04e8fd48a7ece07f3603506b95708631594c7c895c941f25d8e8",
+    "imageBytes": 14184,
+    "imageSize": [
+      2048,
+      2048
+    ],
+    "encoding": {
+      "format": "webp",
+      "maximumSize": 2048,
+      "quality": 92,
+      "effort": 5
+    },
+    "otherEncodedImagesUnchanged": true,
+    "viewIndicesUnchanged": true,
+    "outputBytes": 9719676,
+    "packedBytes": 8311198,
+    "inputRevision": "f1affd88a8a7ef88218f2c77d5599edfe2efe81c"
+  }
+}
