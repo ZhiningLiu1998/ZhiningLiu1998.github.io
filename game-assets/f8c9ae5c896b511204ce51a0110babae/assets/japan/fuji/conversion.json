@@ -1,0 +1,124 @@
+{
+  "source": "GSI DEM PNG z13",
+  "date": "2026-12-15",
+  "layoutRevision": 30,
+  "tiles": {
+    "z": 13,
+    "x": [
+      7249,
+      7256
+    ],
+    "y": [
+      3231,
+      3238
+    ]
+  },
+  "minimum": 74.23,
+  "maximum": 3773.04,
+  "missing": 0,
+  "sourceTriangles": 606816,
+  "triangles": 109226,
+  "bytes": 7268104,
+  "transform": {
+    "x": "x = -7450 + E/2",
+    "z": "z = -1000 - N/2",
+    "y": "y = 11 + (h - 1272)/2",
+    "where": "E、N 为相对火口中心的东、北向米数；h 为真实海拔；1272 m 等高线落在湖面高度"
+  },
+  "colourModelRevision": 6,
+  "albedoLinear": {
+    "forest": [
+      0.04,
+      0.062,
+      0.058
+    ],
+    "scoria": [
+      0.038,
+      0.044,
+      0.047
+    ],
+    "snow": [
+      0.92,
+      0.94,
+      0.97
+    ],
+    "note": "林带原为 (0.05,0.09,0.07)，按现有光照算出来就是原图的绿；远山的蓝靠雾色，不靠反照率",
+    "scoriaNote": "r4 为 (0.16,0.13,0.13)，实机是粉带 (147,139,143)；r10 改 (0.055,0.044,0.047)，实机（qa/lake-r34-01）是 (121,120,133)，仍偏粉紫；r20 改 (0.038,0.044,0.047)，预计 (103–107,120,129–133)，见 round13.fuji；没有实机"
+  },
+  "sourceLayout": "tools/fuji-job.json",
+  "treeLine": {
+    "centre": 575,
+    "wavelength": 600,
+    "variation": 45,
+    "gullyRise": 60
+  },
+  "snow": {
+    "design": "country/layout.json round19",
+    "curvatureRadiiTexels": [
+      3,
+      8
+    ],
+    "radialNoisePeriods": [
+      138,
+      295
+    ],
+    "heightRange": [
+      560,
+      930
+    ],
+    "transitionHeight": 22.2
+  },
+  "normalDetail": {
+    "radiusTexels": 4,
+    "blurPasses": 3,
+    "strength": 2.2,
+    "meshUnchanged": true
+  },
+  "errorFractionOfMeshRadius": 0.00015,
+  "textures": "2048px DEM-aligned snow gullies and forest relief; original world-normal image unchanged",
+  "seam": {
+    "west": 36.8164629838692,
+    "east": 23.447643658268277,
+    "gridEdge": 23.447643658268277
+  },
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ],
+  "surfaceRevision": {
+    "design": "country/R1909-fuji-surface-readback.json",
+    "angularBins": 1024,
+    "curvatureBand": [
+      440,
+      640
+    ],
+    "angularSmoothBins": 5,
+    "rawSnowlineRange": [
+      420,
+      630
+    ],
+    "coveragePreservingOffset": 21.485328674316406,
+    "oldCoverage": 61586.95924317287,
+    "coverageBeforeSpeckRemoval": 61587.080313589744,
+    "newCoverage": 61449.49959037165,
+    "minimumCorePixels": 12,
+    "removedComponents": 108,
+    "retainedComponents": 20,
+    "removedCorePixels": 99,
+    "retainedFineSnowField": true,
+    "forestNormalization": 1.0287041082563333,
+    "forestCurvatureRadii": [
+      8,
+      18
+    ],
+    "forestCurvatureScales": [
+      8,
+      18
+    ],
+    "amplitude": 1,
+    "transitionHeight": 44.4
+  }
+}
