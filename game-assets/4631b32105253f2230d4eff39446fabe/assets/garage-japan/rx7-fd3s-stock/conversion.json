@@ -1,0 +1,181 @@
+{
+  "id": "rx7-fd3s-stock",
+  "source": "jdm/models/rx7-fd3s-stock/source.glb",
+  "sourceBytes": 32272900,
+  "outputBytes": 8229360,
+  "triangles": 629054,
+  "textures": 22,
+  "meshSplits": [
+    {
+      "sourceNode": 32,
+      "name": "wheel_32_0",
+      "triangles": 1872,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 32,
+      "name": "wheel_32_1",
+      "triangles": 1872,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 32,
+      "name": "wheel_32_2",
+      "triangles": 1872,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 32,
+      "name": "wheel_32_3",
+      "triangles": 1872,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 7,
+      "name": "wheel_7_0",
+      "triangles": 20345,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 7,
+      "name": "wheel_7_2",
+      "triangles": 61817,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 7,
+      "name": "wheel_7_3",
+      "triangles": 32313,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 7,
+      "name": "wheel_7_fixed_3",
+      "triangles": 2398,
+      "wheelIndex": 3,
+      "fixed": true
+    },
+    {
+      "sourceNode": 8,
+      "name": "wheel_8_0",
+      "triangles": 41757,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 8,
+      "name": "wheel_8_1",
+      "triangles": 58955,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 8,
+      "name": "wheel_8_2",
+      "triangles": 285,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 8,
+      "name": "wheel_8_3",
+      "triangles": 3613,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 8,
+      "name": "wheel_8_fixed_0",
+      "triangles": 2434,
+      "wheelIndex": 0,
+      "fixed": true
+    },
+    {
+      "sourceNode": 8,
+      "name": "wheel_8_fixed_2",
+      "triangles": 2434,
+      "wheelIndex": 2,
+      "fixed": true
+    },
+    {
+      "sourceNode": 9,
+      "name": "wheel_9_1",
+      "triangles": 3147,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 9,
+      "name": "wheel_9_3",
+      "triangles": 26176,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 9,
+      "name": "wheel_9_fixed_1",
+      "triangles": 2434,
+      "wheelIndex": 1,
+      "fixed": true
+    },
+    {
+      "sourceNode": 9,
+      "name": "wheel_9_fixed_3",
+      "triangles": 36,
+      "wheelIndex": 3,
+      "fixed": true
+    }
+  ],
+  "transformations": "uniform source geometry retained; source node poses corrected; shadow card excluded when specified; moving parts split without changing UVs or triangles when required; textures capped at 2048 and encoded WebP quality 92; meshopt compression",
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ],
+  "imagePatch": {
+    "imageIndex": 11,
+    "sourcePrecheck": "09-neon-rain/development/japan-rebuild-20261215/qa/r1755-rx7-precheck",
+    "inputSha256": "b3c449587ba3c415b6868e50fd7d52fbacb927460b8a4201ec7e395e22a2284d",
+    "outputSha256": "89a193735d16bcc74d9a5b37b1858ccf280462817d98121365979debb4c51d19",
+    "oldImageSha256": "c5564312c14ef0619582dfa785e79831d8312e9db549416e60065cb794518ab0",
+    "imageSha256": "a1127390c6ad2b8e2390a0ba46a1d11bd8aa7770178bf2c56a9fed4525a84d00",
+    "encoding": {
+      "format": "webp",
+      "lossless": true,
+      "method": 6,
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "paintPixels": 4150625,
+    "retainedPixels": 43679,
+    "change": "Paint G/B set to 255; red, alpha and all decoded pixels outside the source paint mask retained exactly.",
+    "otherPayloadsAndMetadataUnchanged": true,
+    "outputBytes": 8229240,
+    "packedBytes": 6091688
+  },
+  "materialPatch": {
+    "materialIndex": 5,
+    "materialName": "carosserie.1",
+    "extension": "KHR_materials_clearcoat",
+    "parameters": {
+      "clearcoatFactor": 1,
+      "clearcoatRoughnessFactor": 0.18
+    },
+    "inputSha256": "89a193735d16bcc74d9a5b37b1858ccf280462817d98121365979debb4c51d19",
+    "outputSha256": "39377e50f4400211eaf428a5ada54f38aa030f65cb5d44484b42785091686c72",
+    "otherMetadataAndImagesUnchanged": true,
+    "outputBytes": 8229360,
+    "packedBytes": 6091771
+  }
+}

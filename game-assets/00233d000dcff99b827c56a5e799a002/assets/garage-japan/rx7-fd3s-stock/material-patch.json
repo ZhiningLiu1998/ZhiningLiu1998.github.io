@@ -1,0 +1,14 @@
+{
+  "materialIndex": 5,
+  "materialName": "carosserie.1",
+  "extension": "KHR_materials_clearcoat",
+  "parameters": {
+    "clearcoatFactor": 1,
+    "clearcoatRoughnessFactor": 0.18
+  },
+  "inputSha256": "89a193735d16bcc74d9a5b37b1858ccf280462817d98121365979debb4c51d19",
+  "outputSha256": "39377e50f4400211eaf428a5ada54f38aa030f65cb5d44484b42785091686c72",
+  "otherMetadataAndImagesUnchanged": true,
+  "outputBytes": 8229360,
+  "packedBytes": 6091771
+}
