@@ -1,0 +1,466 @@
+{
+  "id": "pontiac-fiero-gt-1987",
+  "source": "imports/sources/texverse/7ec4815d28124814bbbfb4fb80d6a619/source.glb",
+  "sourceBytes": 14840332,
+  "outputBytes": 3829400,
+  "triangles": 273015,
+  "textures": 10,
+  "meshSplits": [
+    {
+      "sourceNode": 66,
+      "name": "wheel_66_0",
+      "triangles": 1033,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 66,
+      "name": "wheel_66_1",
+      "triangles": 1034,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 66,
+      "name": "wheel_66_2",
+      "triangles": 1033,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 66,
+      "name": "wheel_66_3",
+      "triangles": 1033,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 67,
+      "name": "wheel_67_0",
+      "triangles": 128,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 67,
+      "name": "wheel_67_1",
+      "triangles": 128,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 67,
+      "name": "wheel_67_2",
+      "triangles": 128,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 67,
+      "name": "wheel_67_3",
+      "triangles": 128,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 68,
+      "name": "wheel_68_0",
+      "triangles": 64,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 68,
+      "name": "wheel_68_1",
+      "triangles": 64,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 68,
+      "name": "wheel_68_2",
+      "triangles": 64,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 68,
+      "name": "wheel_68_3",
+      "triangles": 64,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 70,
+      "name": "wheel_70_0",
+      "triangles": 1920,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 70,
+      "name": "wheel_70_1",
+      "triangles": 1920,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 70,
+      "name": "wheel_70_2",
+      "triangles": 1920,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 70,
+      "name": "wheel_70_3",
+      "triangles": 1920,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 71,
+      "name": "wheel_71_0",
+      "triangles": 240,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 71,
+      "name": "wheel_71_1",
+      "triangles": 240,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 71,
+      "name": "wheel_71_2",
+      "triangles": 240,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 71,
+      "name": "wheel_71_3",
+      "triangles": 240,
+      "wheelIndex": 3,
+      "fixed": false
+    }
+  ],
+  "transformations": "uniform source geometry retained; source node poses corrected; shadow card excluded when specified; moving parts split without changing UVs or triangles when required; textures capped at 2048 and encoded WebP quality 92; meshopt compression; Rear-panel daylight and emission images separated, with two independent reverse-lamp regions; source geometry, UVs and unrelated image bytes retained.",
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ],
+  "materialPatch": {
+    "recipe": "09-neon-rain/development/japan-rebuild-20261215/tools/r1710-fiero-wheel-materials.json",
+    "inputPackedSha256": "94473935fac9da89df4b44ef4caff28f5d026c6dd739afaf53f497a0c1b04744",
+    "packedSha256": "36a520eff5109e3e980eabf08e20d3d78d575b1e06f735a3ed5e96c685d09e14",
+    "decodedSha256": "1eb23626ed452046e610e43fc2fde4a69837d5e5ac532e0bf4c456c73430edb7",
+    "outputBytes": 3782672,
+    "packedBytes": 2942995,
+    "binaryChunksUnchanged": true,
+    "otherJsonAndMaterialsUnchanged": true,
+    "unselectedMeshesUnchanged": true,
+    "materialEdits": [
+      {
+        "material": 18,
+        "name": "Spicy03",
+        "baseColor": [
+          0.55,
+          0.55,
+          0.55,
+          1
+        ]
+      }
+    ],
+    "nodeMaterialBindings": []
+  },
+  "materialPartitions": {
+    "input": "09-neon-rain/public/assets/garage-japan/pontiac-fiero-gt-1987/model.glbz",
+    "inputSha256": "4d4a7e7d6b499052655e08bc8f84f2b81276555c1b435196a9a511c1b6cb483c",
+    "changes": [
+      {
+        "node": 66,
+        "part": "wheel_66_0",
+        "material": 18,
+        "triangles": 198
+      },
+      {
+        "node": 66,
+        "part": "wheel_66_1",
+        "material": 18,
+        "triangles": 198
+      },
+      {
+        "node": 66,
+        "part": "wheel_66_2",
+        "material": 18,
+        "triangles": 198
+      },
+      {
+        "node": 66,
+        "part": "wheel_66_3",
+        "material": 18,
+        "triangles": 198
+      },
+      {
+        "node": 67,
+        "part": "wheel_67_0",
+        "material": 18,
+        "triangles": 128
+      },
+      {
+        "node": 67,
+        "part": "wheel_67_1",
+        "material": 18,
+        "triangles": 128
+      },
+      {
+        "node": 67,
+        "part": "wheel_67_2",
+        "material": 18,
+        "triangles": 128
+      },
+      {
+        "node": 67,
+        "part": "wheel_67_3",
+        "material": 18,
+        "triangles": 128
+      }
+    ],
+    "partitions": [
+      {
+        "sourceNode": 66,
+        "part": "wheel_66_0",
+        "mesh": 62,
+        "parts": [
+          {
+            "sourceMaterial": 17,
+            "triangles": 835
+          },
+          {
+            "sourceMaterial": 18,
+            "triangles": 198
+          }
+        ]
+      },
+      {
+        "sourceNode": 66,
+        "part": "wheel_66_1",
+        "mesh": 63,
+        "parts": [
+          {
+            "sourceMaterial": 17,
+            "triangles": 836
+          },
+          {
+            "sourceMaterial": 18,
+            "triangles": 198
+          }
+        ]
+      },
+      {
+        "sourceNode": 66,
+        "part": "wheel_66_2",
+        "mesh": 64,
+        "parts": [
+          {
+            "sourceMaterial": 17,
+            "triangles": 835
+          },
+          {
+            "sourceMaterial": 18,
+            "triangles": 198
+          }
+        ]
+      },
+      {
+        "sourceNode": 66,
+        "part": "wheel_66_3",
+        "mesh": 65,
+        "parts": [
+          {
+            "sourceMaterial": 17,
+            "triangles": 835
+          },
+          {
+            "sourceMaterial": 18,
+            "triangles": 198
+          }
+        ]
+      },
+      {
+        "sourceNode": 67,
+        "part": "wheel_67_0",
+        "mesh": 66,
+        "parts": [
+          {
+            "sourceMaterial": 18,
+            "triangles": 128
+          }
+        ]
+      },
+      {
+        "sourceNode": 67,
+        "part": "wheel_67_1",
+        "mesh": 67,
+        "parts": [
+          {
+            "sourceMaterial": 18,
+            "triangles": 128
+          }
+        ]
+      },
+      {
+        "sourceNode": 67,
+        "part": "wheel_67_2",
+        "mesh": 68,
+        "parts": [
+          {
+            "sourceMaterial": 18,
+            "triangles": 128
+          }
+        ]
+      },
+      {
+        "sourceNode": 67,
+        "part": "wheel_67_3",
+        "mesh": 69,
+        "parts": [
+          {
+            "sourceMaterial": 18,
+            "triangles": 128
+          }
+        ]
+      }
+    ],
+    "triangles": 273015,
+    "originalBinaryBytes": 3587908,
+    "originalBinarySha256": "ed7e2c2db08d26d0eb12338e4adf7f478342f7a891c470bdc2205e30f1505140",
+    "modelSha256": "0c7681cccc0b043eb6f7b611f5ec948fb371be10c6bf6f7bdedb72f2cb862f9a",
+    "packedSha256": "94473935fac9da89df4b44ef4caff28f5d026c6dd739afaf53f497a0c1b04744",
+    "packedBytes": 2947279,
+    "adapterSha256": "9c11cc933db845c0ed03cacf198fabc7cd74e147eb323dbe93a269d51f6f6243",
+    "adapterRetained": true,
+    "passed": true
+  },
+  "outputSha256": "f938b55790055c86219f0ae91885dbe831ab53129102108ad7d59ff4deb5992f",
+  "packedBytes": 2992894,
+  "packedSha256": "6eedad7842ae222b5cea38791f0162cc4775de2f8a91b22cf7e45d71fb227ba3",
+  "tailLampLayers": {
+    "sourcePackedSha256": "36a520eff5109e3e980eabf08e20d3d78d575b1e06f735a3ed5e96c685d09e14",
+    "packedSha256": "6eedad7842ae222b5cea38791f0162cc4775de2f8a91b22cf7e45d71fb227ba3",
+    "decodedSha256": "f938b55790055c86219f0ae91885dbe831ab53129102108ad7d59ff4deb5992f",
+    "packedBytes": 2992894,
+    "decodedBytes": 3829400,
+    "design": "09-neon-rain/development/japan-rebuild-20261215/tools/fiero-tail-art.json",
+    "designSha256": "5f94abe13da187155212fbcad1ba4419aeccec46974a44503b556d2d1b9b7dae",
+    "baseMapSha256": "76dfa14d2ec89658c37f1b30ca7eb5a7fa94d4ec606a0acdc2060700fc4a3c52",
+    "emissionMapSha256": "0b9b8c12abcd99e5505a508095cfc6e0da0d3277b95cce9e95d9c782bfc5ab4a",
+    "materialIndex": 8,
+    "imageIndex": 1,
+    "baseImageIndex": 9,
+    "geometryAndOtherImagesUnchanged": true,
+    "authoredPngBytesUnchanged": true,
+    "lampRegions": [
+      {
+        "node": 97,
+        "min": [
+          -2.01,
+          0.64,
+          -0.8
+        ],
+        "max": [
+          -1.89,
+          0.84,
+          -0.452
+        ],
+        "lamp": {
+          "kind": "brake",
+          "color": 16720656,
+          "intensity": 0.23
+        }
+      },
+      {
+        "node": 97,
+        "min": [
+          -2.01,
+          0.64,
+          0.42
+        ],
+        "max": [
+          -1.89,
+          0.84,
+          0.8
+        ],
+        "lamp": {
+          "kind": "brake",
+          "color": 16720656,
+          "intensity": 0.23
+        }
+      },
+      {
+        "node": 97,
+        "min": [
+          -2.01,
+          0.64,
+          -0.452
+        ],
+        "max": [
+          -1.89,
+          0.84,
+          -0.342
+        ],
+        "lamp": {
+          "kind": "reverse",
+          "color": 16773590,
+          "intensity": 0.7
+        }
+      },
+      {
+        "node": 97,
+        "min": [
+          -2.01,
+          0.64,
+          0.308
+        ],
+        "max": [
+          -1.89,
+          0.84,
+          0.42
+        ],
+        "lamp": {
+          "kind": "reverse",
+          "color": 16773590,
+          "intensity": 0.7
+        }
+      },
+      {
+        "node": 97,
+        "min": [
+          -2.01,
+          0.64,
+          -0.8
+        ],
+        "max": [
+          -1.89,
+          0.84,
+          0.8
+        ],
+        "lamp": {
+          "kind": "tail",
+          "color": 16720656,
+          "intensity": 0.18
+        }
+      }
+    ],
+    "attribution": "Rear-panel layers derived from the loadversus model emission image, CC BY 4.0. No reference-photo pixels used.",
+    "passed": true,
+    "visualAccepted": false,
+    "installed": false
+  }
+}

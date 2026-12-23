@@ -1,0 +1,238 @@
+{
+  "id": "pontiac-fiero-gt-1987",
+  "frame": "loader frame: nose +X, up +Y, right +Z, metres, origin = bbox centre on the ground; selectors are glTF node and material indices of the source file",
+  "length": 4.193,
+  "rotation": [
+    0,
+    1.5707963267948966,
+    0
+  ],
+  "excludeNodes": [],
+  "excludeNote": "node 10 is a drink can in the cabin whose texture is a Pepsi label (third-party trademark)",
+  "hasCockpit": true,
+  "wheels": [
+    {
+      "name": "FR",
+      "front": true,
+      "nodes": [
+        "wheel_66_0",
+        "wheel_67_0",
+        "wheel_68_0",
+        "wheel_70_0",
+        "wheel_71_0"
+      ],
+      "center": [
+        1.086,
+        0.297,
+        0.741
+      ],
+      "radius": 0.296,
+      "tyreWidth": 0.252,
+      "fixedNodes": [],
+      "fit": {
+        "radius": 0.3135
+      }
+    },
+    {
+      "name": "FL",
+      "front": true,
+      "nodes": [
+        "wheel_66_1",
+        "wheel_67_1",
+        "wheel_68_1",
+        "wheel_70_1",
+        "wheel_71_1"
+      ],
+      "center": [
+        1.087,
+        0.296,
+        -0.739
+      ],
+      "radius": 0.296,
+      "tyreWidth": 0.253,
+      "fixedNodes": [],
+      "fit": {
+        "radius": 0.3135
+      }
+    },
+    {
+      "name": "RR",
+      "front": false,
+      "nodes": [
+        "wheel_66_2",
+        "wheel_67_2",
+        "wheel_68_2",
+        "wheel_70_2",
+        "wheel_71_2"
+      ],
+      "center": [
+        -1.291,
+        0.306,
+        0.739
+      ],
+      "radius": 0.296,
+      "tyreWidth": 0.253,
+      "fixedNodes": [],
+      "fit": {
+        "radius": 0.3195
+      }
+    },
+    {
+      "name": "RL",
+      "front": false,
+      "nodes": [
+        "wheel_66_3",
+        "wheel_67_3",
+        "wheel_68_3",
+        "wheel_70_3",
+        "wheel_71_3"
+      ],
+      "center": [
+        -1.29,
+        0.305,
+        -0.741
+      ],
+      "radius": 0.296,
+      "tyreWidth": 0.252,
+      "fixedNodes": [],
+      "fit": {
+        "radius": 0.3195
+      }
+    }
+  ],
+  "paintMaterials": [
+    2
+  ],
+  "paintNote": "material 2 \"Metall\" is a plain factor colour (0.472, 0.463, 0.463), metallic 0.36, roughness 0.10, no texture; a recolour is clean. It covers body shell 73, door skins 81, bonnet 86, headlamp pods 92 and the rear panel trim 99.",
+  "glassNodes": [
+    74,
+    82,
+    103
+  ],
+  "glassNote": "material 7 Glass is black at 71% opacity.",
+  "eye": [
+    -0.36,
+    1.02,
+    -0.43
+  ],
+  "eyeNote": "left-hand drive. Estimated from geometry, not from a render: driver seat spans x -0.547..0.170, z -0.703..-0.162, headrest x -0.593..-0.468, y 0.978..1.127; steering wheel (mesh node 3) centre [0.215, 0.668, -0.430]; roof y 1.18.",
+  "headlamps": [
+    [
+      1.95,
+      0.4,
+      -0.513
+    ],
+    [
+      1.95,
+      0.4,
+      0.517
+    ]
+  ],
+  "headlampNote": "points are the nose lamps; the pop-up headlamp pods (node 91) are modelled closed.",
+  "lampNote": "The source rear panel uses separate daylight and emission maps. Outer lamps brake, two clear inner panels reverse, and the central lettering remains a tail region. The dark separators and amber top band have zero emission.",
+  "lamps": [
+    {
+      "nodes": [
+        77,
+        78,
+        93
+      ],
+      "kind": "head",
+      "color": 16772556,
+      "intensity": 1.5
+    }
+  ],
+  "lampRegions": [
+    {
+      "node": 97,
+      "min": [
+        -2.01,
+        0.64,
+        -0.8
+      ],
+      "max": [
+        -1.89,
+        0.84,
+        -0.452
+      ],
+      "lamp": {
+        "kind": "brake",
+        "color": 16720656,
+        "intensity": 0.23
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.01,
+        0.64,
+        0.42
+      ],
+      "max": [
+        -1.89,
+        0.84,
+        0.8
+      ],
+      "lamp": {
+        "kind": "brake",
+        "color": 16720656,
+        "intensity": 0.23
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.01,
+        0.64,
+        -0.452
+      ],
+      "max": [
+        -1.89,
+        0.84,
+        -0.342
+      ],
+      "lamp": {
+        "kind": "reverse",
+        "color": 16773590,
+        "intensity": 0.7
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.01,
+        0.64,
+        0.308
+      ],
+      "max": [
+        -1.89,
+        0.84,
+        0.42
+      ],
+      "lamp": {
+        "kind": "reverse",
+        "color": 16773590,
+        "intensity": 0.7
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.01,
+        0.64,
+        -0.8
+      ],
+      "max": [
+        -1.89,
+        0.84,
+        0.8
+      ],
+      "lamp": {
+        "kind": "tail",
+        "color": 16720656,
+        "intensity": 0.18
+      }
+    }
+  ],
+  "nodeMatrices": {}
+}

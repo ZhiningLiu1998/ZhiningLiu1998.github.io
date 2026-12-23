@@ -1,0 +1,667 @@
+{
+  "id": "rx7-fd3s-stock",
+  "conversionPassed": true,
+  "passed": true,
+  "surfaceClearancePassed": true,
+  "source": {
+    "body": {
+      "file": "09-neon-rain/development/japan-rebuild-20261215/jdm/models/rx7-fd3s/source.glb",
+      "sha256": "dd8a943f196de17134f61ffcae66f714960cc15fa7543e723ff21d20998f51a7",
+      "author": "wallon",
+      "license": "CC BY 4.0"
+    },
+    "wheels": {
+      "file": "09-neon-rain/development/japan-rebuild-20261215/candidate/public/assets/garage-japan/rx7-fd3s-stock/model.glbz",
+      "sha256": "dc09a9d689cd22afbaa50537aa0721817ca9c605d4d9f7ac496b3a64a60fcba9",
+      "author": "hidan1199",
+      "license": "CC BY 4.0"
+    }
+  },
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "three-mesh-bvh@0.10.1"
+  ],
+  "sourceBodyBounds": {
+    "min": [
+      -0.9191033055818219,
+      0.8334920641220516,
+      -1.0137187332072084
+    ],
+    "max": [
+      3.3658967066612555,
+      1.9542457666338924,
+      1.0137187332072084
+    ],
+    "size": [
+      4.285000012243078,
+      1.1207537025118408,
+      2.027437466414417
+    ]
+  },
+  "bodyFrame": [
+    2.3834554841904256e-17,
+    0,
+    -0.38924782,
+    0,
+    0,
+    0.38924782,
+    0,
+    0,
+    0.38924782,
+    0,
+    2.3834554841904256e-17,
+    0,
+    -1.2233967005397168,
+    -0.7120728538959502,
+    0,
+    1
+  ],
+  "carSpaceTranslation": [
+    -1.2233967005397168,
+    -0.7120728538959502,
+    0
+  ],
+  "bodyBounds": {
+    "min": [
+      -2.142500006121539,
+      0.12141921022610147,
+      -1.0137187332072084
+    ],
+    "max": [
+      2.142500006121539,
+      1.2421729564666748,
+      1.0137187332072084
+    ],
+    "size": [
+      4.285000012243078,
+      1.1207537462405734,
+      2.027437466414417
+    ]
+  },
+  "sourceRoofHeight": 1.2421729127379422,
+  "dimensions": {
+    "length": 4.285000012243078,
+    "width": 2.027437466414417,
+    "height": 1.2421729564666748
+  },
+  "wheels": [
+    {
+      "index": 0,
+      "donorCenter": [
+        1.2419310354095459,
+        0.3169902003356934,
+        -0.7166000816528321
+      ],
+      "center": [
+        1.2821032994602832,
+        0.3169902003356934,
+        -0.7166000816528321
+      ],
+      "donorBounds": {
+        "min": [
+          0.924921184111786,
+          0,
+          -0.8811006496968606
+        ],
+        "max": [
+          1.5588717715080262,
+          0.6339505873962403,
+          -0.555262078118186
+        ],
+        "size": [
+          0.6339505873962402,
+          0.6339505873962403,
+          0.3258385715786747
+        ]
+      },
+      "translation": [
+        0.04017226405073737,
+        0,
+        0
+      ],
+      "radialScale": 1,
+      "vertexBuffersUnchanged": true,
+      "runtimeLateralFit": {
+        "width": 0.225,
+        "z": -0.73
+      },
+      "moving": [
+        10000,
+        10001,
+        10002
+      ],
+      "fixed": [
+        10003
+      ]
+    },
+    {
+      "index": 1,
+      "donorCenter": [
+        1.2419310354095459,
+        0.3169902003356934,
+        0.716599918347168
+      ],
+      "center": [
+        1.2821032994602832,
+        0.3169902003356934,
+        0.716599918347168
+      ],
+      "donorBounds": {
+        "min": [
+          0.9249211841117858,
+          0,
+          0.5552619148125224
+        ],
+        "max": [
+          1.5588717715080262,
+          0.6339505873962403,
+          0.8811005680440293
+        ],
+        "size": [
+          0.6339505873962404,
+          0.6339505873962403,
+          0.32583865323150685
+        ]
+      },
+      "translation": [
+        0.04017226405073737,
+        0,
+        0
+      ],
+      "radialScale": 1,
+      "vertexBuffersUnchanged": true,
+      "runtimeLateralFit": {
+        "width": 0.225,
+        "z": 0.73
+      },
+      "moving": [
+        10004,
+        10005,
+        10006
+      ],
+      "fixed": [
+        10007
+      ]
+    },
+    {
+      "index": 2,
+      "donorCenter": [
+        -1.1309689645904542,
+        0.3193517415283203,
+        -0.7052000816528321
+      ],
+      "center": [
+        -1.1342967005397169,
+        0.3193517415283203,
+        -0.7052000816528321
+      ],
+      "donorBounds": {
+        "min": [
+          -1.4504774430610656,
+          0,
+          -0.8709543867106417
+        ],
+        "max": [
+          -0.8115985356819151,
+          0.6388789073791504,
+          -0.5425827417728307
+        ],
+        "size": [
+          0.6388789073791505,
+          0.6388789073791504,
+          0.328371644937811
+        ]
+      },
+      "translation": [
+        -0.0033277359492627223,
+        0,
+        0
+      ],
+      "radialScale": 1,
+      "vertexBuffersUnchanged": true,
+      "runtimeLateralFit": {
+        "width": 0.225,
+        "z": -0.73
+      },
+      "moving": [
+        10008,
+        10009,
+        10010
+      ],
+      "fixed": [
+        10011
+      ]
+    },
+    {
+      "index": 3,
+      "donorCenter": [
+        -1.1309689645904542,
+        0.3193517415283203,
+        0.705199918347168
+      ],
+      "center": [
+        -1.1342967005397169,
+        0.3193517415283203,
+        0.705199918347168
+      ],
+      "donorBounds": {
+        "min": [
+          -1.4504774430610659,
+          0,
+          0.5425826192935821
+        ],
+        "max": [
+          -0.8115985356819153,
+          0.6388789073791504,
+          0.8709542744379973
+        ],
+        "size": [
+          0.6388789073791505,
+          0.6388789073791504,
+          0.32837165514441524
+        ]
+      },
+      "translation": [
+        -0.0033277359492627223,
+        0,
+        0
+      ],
+      "radialScale": 1,
+      "vertexBuffersUnchanged": true,
+      "runtimeLateralFit": {
+        "width": 0.225,
+        "z": 0.73
+      },
+      "moving": [
+        10012,
+        10013,
+        10014,
+        10015
+      ],
+      "fixed": [
+        10016,
+        10017
+      ]
+    }
+  ],
+  "clearance": [
+    {
+      "wheel": 0,
+      "includesFixedCalipers": true,
+      "minimumSurfaceDistanceMetres": 0.012802073269983578,
+      "intersects": false,
+      "bodyPoint": [
+        1.2530146539885951,
+        0.6454734252142821,
+        -0.7291172132911201
+      ],
+      "wheelPoint": [
+        1.2544409036636353,
+        0.6327510476112366,
+        -0.729117214679718
+      ],
+      "bodyPart": {
+        "startFace": 208376,
+        "endFace": 208608,
+        "name": "Plane043_Black_Parts_0",
+        "sourceNode": 84
+      },
+      "wheelPart": {
+        "startFace": 0,
+        "endFace": 1872,
+        "name": "rx7-wheel-0-moving-10000",
+        "sourceNode": 10000
+      },
+      "bodyPartVerified": true,
+      "wheelPartVerified": true,
+      "bounds": {
+        "min": [
+          0.9650934481625234,
+          0,
+          -0.8435919164836188
+        ],
+        "max": [
+          1.5990440355587636,
+          0.6339505873962403,
+          -0.6185919164836187
+        ],
+        "size": [
+          0.6339505873962402,
+          0.6339505873962403,
+          0.2250000000000001
+        ]
+      }
+    },
+    {
+      "wheel": 1,
+      "includesFixedCalipers": true,
+      "minimumSurfaceDistanceMetres": 0.012802073269983578,
+      "intersects": false,
+      "bodyPoint": [
+        1.2530146539885951,
+        0.6454734252142821,
+        0.72911721329112
+      ],
+      "wheelPoint": [
+        1.2544409036636353,
+        0.6327510476112366,
+        0.729117214679718
+      ],
+      "bodyPart": {
+        "startFace": 208376,
+        "endFace": 208608,
+        "name": "Plane043_Black_Parts_0",
+        "sourceNode": 84
+      },
+      "wheelPart": {
+        "startFace": 0,
+        "endFace": 1872,
+        "name": "rx7-wheel-1-moving-10004",
+        "sourceNode": 10004
+      },
+      "bodyPartVerified": true,
+      "wheelPartVerified": true,
+      "bounds": {
+        "min": [
+          0.9650934481625232,
+          0,
+          0.6185919444016866
+        ],
+        "max": [
+          1.5990440355587636,
+          0.6339505873962403,
+          0.8435919444016867
+        ],
+        "size": [
+          0.6339505873962404,
+          0.6339505873962403,
+          0.2250000000000001
+        ]
+      }
+    },
+    {
+      "wheel": 2,
+      "includesFixedCalipers": true,
+      "minimumSurfaceDistanceMetres": 0.026499327794641186,
+      "intersects": false,
+      "bodyPoint": [
+        -1.073942736772262,
+        0.6600722853369634,
+        -0.7291000432706558
+      ],
+      "wheelPoint": [
+        -1.0789144039154053,
+        0.6340435147285461,
+        -0.7291000485420227
+      ],
+      "bodyPart": {
+        "startFace": 208376,
+        "endFace": 208608,
+        "name": "Plane043_Black_Parts_0",
+        "sourceNode": 84
+      },
+      "wheelPart": {
+        "startFace": 0,
+        "endFace": 1872,
+        "name": "rx7-wheel-2-moving-10008",
+        "sourceNode": 10008
+      },
+      "bodyPartVerified": true,
+      "wheelPartVerified": true,
+      "bounds": {
+        "min": [
+          -1.4538051790103284,
+          0,
+          -0.8435747230704718
+        ],
+        "max": [
+          -0.8149262716311778,
+          0.6388789073791504,
+          -0.6185747230704717
+        ],
+        "size": [
+          0.6388789073791505,
+          0.6388789073791504,
+          0.2250000000000001
+        ]
+      }
+    },
+    {
+      "wheel": 3,
+      "includesFixedCalipers": true,
+      "minimumSurfaceDistanceMetres": 0.026499327794641186,
+      "intersects": false,
+      "bodyPoint": [
+        -1.073942736772262,
+        0.6600722853369634,
+        0.7291000432706558
+      ],
+      "wheelPoint": [
+        -1.0789144039154053,
+        0.6340435147285461,
+        0.7291000485420227
+      ],
+      "bodyPart": {
+        "startFace": 208376,
+        "endFace": 208608,
+        "name": "Plane043_Black_Parts_0",
+        "sourceNode": 84
+      },
+      "wheelPart": {
+        "startFace": 0,
+        "endFace": 1872,
+        "name": "rx7-wheel-3-moving-10012",
+        "sourceNode": 10012
+      },
+      "bodyPartVerified": true,
+      "wheelPartVerified": true,
+      "bounds": {
+        "min": [
+          -1.4538051790103286,
+          0,
+          0.618574754508073
+        ],
+        "max": [
+          -0.814926271631178,
+          0.6388789073791504,
+          0.8435747545080731
+        ],
+        "size": [
+          0.6388789073791505,
+          0.6388789073791504,
+          0.2250000000000001
+        ]
+      }
+    }
+  ],
+  "wheelbase": 2.4164000000000003,
+  "retainedBodyMeshCount": 43,
+  "linerModification": {
+    "sourceNode": 84,
+    "uniquePositionsMoved": 36,
+    "innerHalfWidthBefore": 0.5738061584593014,
+    "innerHalfWidthAfter": 0.45,
+    "outerArchPositionsUnchanged": true,
+    "before": [
+      {
+        "mode": 4,
+        "indices": "35a80538375a42179d06fb614046a03819e35221fb2afa6a0746b08a87f274a5",
+        "attributes": {
+          "NORMAL": "52a49bac92f78f930d6f218f3f0442bef6a76f6d11fad85b1c1179fc2d17804e",
+          "POSITION": "e2c05b7aa08349b95cd9a229cdc6a41f3ecd57f41b3d7012e0508c7f04dd1da4",
+          "TEXCOORD_0": "87cd1d579ab1644a71c8dc0f58f1daa484fd1e2ab08ff81c8227df09e2dbd056"
+        }
+      }
+    ],
+    "after": [
+      {
+        "mode": 4,
+        "indices": "35a80538375a42179d06fb614046a03819e35221fb2afa6a0746b08a87f274a5",
+        "attributes": {
+          "TEXCOORD_0": "87cd1d579ab1644a71c8dc0f58f1daa484fd1e2ab08ff81c8227df09e2dbd056",
+          "POSITION": "beb66addf430ed0f52dc5f32ff1ccfacfe776ee355b9508393d84cde3a4322e5",
+          "NORMAL": "76e65433a8efe1bfe1a766f9c82a274a33db14a5468ec351169bed5c35e7cc62"
+        }
+      }
+    ]
+  },
+  "interiorLining": {
+    "sourceNodes": [
+      {
+        "node": 4,
+        "triangles": 3984
+      },
+      {
+        "node": 6,
+        "triangles": 17376
+      },
+      {
+        "node": 8,
+        "triangles": 11712
+      },
+      {
+        "node": 10,
+        "triangles": 2016
+      },
+      {
+        "node": 12,
+        "triangles": 21552
+      },
+      {
+        "node": 14,
+        "triangles": 8928
+      },
+      {
+        "node": 16,
+        "triangles": 3360
+      },
+      {
+        "node": 18,
+        "triangles": 5280
+      },
+      {
+        "node": 22,
+        "triangles": 12064
+      },
+      {
+        "node": 32,
+        "triangles": 2336
+      },
+      {
+        "node": 40,
+        "triangles": 4992
+      },
+      {
+        "node": 56,
+        "triangles": 5920
+      },
+      {
+        "node": 68,
+        "triangles": 4160
+      },
+      {
+        "node": 88,
+        "triangles": 416
+      }
+    ],
+    "triangles": 104096,
+    "addedPrimitives": 1,
+    "inwardFacesOnly": true,
+    "outerPaintAttributesUnchanged": true,
+    "colorLinear": [
+      0.02,
+      0.02,
+      0.02
+    ],
+    "metallicFactor": 0,
+    "roughnessFactor": 0.9,
+    "clearcoat": 0
+  },
+  "lampPartition": {
+    "sourceNode": 64,
+    "counts": {
+      "inactive": 4048,
+      "head": 416,
+      "brake": 672,
+      "reverse": 1184
+    },
+    "sourceTrianglesPreserved": true,
+    "attributesPreserved": true,
+    "source": "jdm/R1834-rx7-lamp-plate-design.json",
+    "lamps": [
+      {
+        "nodes": [
+          20010
+        ],
+        "kind": "head",
+        "color": 16769713,
+        "intensity": 1.4,
+        "lensOpacity": 0.6
+      },
+      {
+        "nodes": [
+          20011
+        ],
+        "kind": "brake",
+        "color": 16720656,
+        "intensity": 0.65,
+        "lensOpacity": 0.6
+      },
+      {
+        "nodes": [
+          20012
+        ],
+        "kind": "reverse",
+        "color": 16772570,
+        "intensity": 1,
+        "lensOpacity": 0.6
+      }
+    ]
+  },
+  "excludedSourceNodes": [
+    92,
+    94,
+    96,
+    98,
+    102
+  ],
+  "paintVariants": {
+    "currentRx7": {
+      "metalness": 0.65,
+      "roughness": 0.2593864524427833,
+      "clearcoat": 1,
+      "clearcoatRoughness": 0.18
+    },
+    "currentA80": {
+      "metalness": 1,
+      "roughness": 0.35,
+      "clearcoat": 1,
+      "clearcoatRoughness": 0
+    }
+  },
+  "transformations": [
+    "Uniform source-body scale and rigid placement; exterior body, lamps and cabin source buffers retained.",
+    "Removed the stance wheels and front intercooler; retained the existing car’s wheel meshes, tyres, brakes and wheel diameters.",
+    "Fitted the retained wheel assemblies laterally to 225 mm width and 1.46 m track; the initial 326–328 mm assembly intersected the new body.",
+    "Moved only the front wheel-house inner wall inward to clear steering; retained its outer arch coordinates and recalculated its normals.",
+    "Applied the existing RX-7 paint factors, separate cabin glazing and dark neutral seat material.",
+    "Retained outward paint surfaces; merged their inward-facing copies into one rough, nonmetallic dark lining.",
+    "Split the original lens triangles into unlit, front white, red brake and white reversing groups without changing their vertices, UVs or source images."
+  ],
+  "limits": [
+    "Lamp appearance and registration fit require native-browser inspection.",
+    "Full steering and motion clearance remain untested.",
+    "Interior back faces and transparent layers require in-game inspection.",
+    "Shared run, performance unmeasured."
+  ],
+  "renderTriangles": 586902,
+  "unpackedBytes": 10494040,
+  "packedBytes": 9023166,
+  "packedSha256": "2e01b5ed7d6853ea76d9e6365f08a54492c42f1281b608931b9a650a06d25f95",
+  "installed": false,
+  "visualAccepted": false,
+  "aaaPassed": false
+}
