@@ -1,0 +1,19 @@
+{
+  "recipe": "09-neon-rain/development/japan-rebuild-20261215/tools/r1785-rx7-basecoat-materials.json",
+  "inputPackedSha256": "39377e50f4400211eaf428a5ada54f38aa030f65cb5d44484b42785091686c72",
+  "packedSha256": "dc09a9d689cd22afbaa50537aa0721817ca9c605d4d9f7ac496b3a64a60fcba9",
+  "decodedSha256": "a3cf2fc0edbda5fbf0300f930733bc9f1835893c5cd8293b6b6778c7bbe1267b",
+  "outputBytes": 8229384,
+  "packedBytes": 6087125,
+  "binaryChunksUnchanged": true,
+  "otherJsonAndMaterialsUnchanged": true,
+  "unselectedMeshesUnchanged": true,
+  "materialEdits": [
+    {
+      "material": 5,
+      "name": "carosserie.1",
+      "metallic": 0.65
+    }
+  ],
+  "nodeMaterialBindings": []
+}
