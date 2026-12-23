@@ -1,0 +1,40 @@
+{
+  "inputSha256": "fcb9427ed7e3fe82fd7d1d0f81914f0355fcf2e60f91e71ff69cebdb8ebb2d97",
+  "outputSha256": "acff80fa26df3c2d758c4cac39e5f17f539865b0e49fa6b4b3b085f377cae9b8",
+  "decodedSha256": "e29715c2d320d7a60be83927b94cf49101c1f46d622f21b668e8f73410834745",
+  "outputBytes": 5970584,
+  "packedBytes": 5464357,
+  "imageSha256": "91820adf46ecaef117ae62ede7e0266446bb5137484d5d0cd6a00260b91fca9c",
+  "materialIndex": 9,
+  "originalBinaryPrefixUnchanged": true,
+  "otherMetadataUnchanged": true,
+  "bake": {
+    "size": [
+      512,
+      512
+    ],
+    "paddingPixels": 4,
+    "circles": [
+      [
+        0.3521,
+        0.5289,
+        0.161
+      ],
+      [
+        0.6894,
+        0.5283,
+        0.16
+      ]
+    ],
+    "linearCentre": 1,
+    "linearRim": [
+      0.39402962869552016,
+      0.3953330370351005
+    ],
+    "headTriangles": 1152,
+    "uncoveredTriangles": [],
+    "encoding": "RGB sRGB PNG; equal channels; four pixels of constant rim padding prevent filtering seams.",
+    "coverage": "Actual headlamp UV vertices, edge midpoints and centroids; image origin follows glTF UV coordinates."
+  },
+  "change": "Project-authored headlamp emission map; the adapter lights four opaque front lenses and retains the existing tail regions."
+}
