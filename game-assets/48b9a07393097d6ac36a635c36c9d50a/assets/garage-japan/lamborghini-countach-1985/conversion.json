@@ -2,7 +2,7 @@
   "id": "lamborghini-countach-1985",
   "source": "imports/sources/texverse/999a8229d4ef43db9003377be41732b9/source.glb",
   "sourceBytes": 50071748,
-  "outputBytes": 10063140,
+  "outputBytes": 10151956,
   "triangles": 122857,
   "textures": 18,
   "meshSplits": [
@@ -182,12 +182,59 @@
       "triangles": 914
     }
   ],
-  "transformations": "uniform source geometry retained; source node poses corrected; shadow card excluded when specified; moving parts split without changing UVs or triangles when required; textures capped at 2048 and encoded WebP quality 92; meshopt compression",
+  "transformations": "uniform source geometry retained; source node poses corrected; shadow card excluded when specified; moving parts split without changing UVs or triangles when required; textures capped at 2048 and encoded WebP quality 92; meshopt compression R1889 adds per-vertex cabin ambient occlusion; source geometry, normals, UVs, materials, images, wheels and adapter remain unchanged. R1898 lifts only the steering wheel and front footwell bounce, with smooth spatial transitions; roof occlusion and instrument protection are retained.",
   "packages": [
     "@gltf-transform/core@4.5.1",
     "@gltf-transform/extensions@4.5.1",
     "@gltf-transform/functions@4.5.1",
     "meshoptimizer@1.3.0",
     "sharp@0.35.6"
-  ]
+  ],
+  "cabinOcclusion": {
+    "attribute": "_CABIN_OCCLUSION",
+    "vertices": 22100,
+    "nodes": [
+      4,
+      6
+    ],
+    "samples": 64,
+    "inset": 0.2,
+    "offsetMetres": 0.005,
+    "weighting": "binary cosine-weighted hemisphere, average over incident nondegenerate faces",
+    "occluders": "all source opaque triangles, two-sided, no ground or distance falloff",
+    "sourceSha256": "2c188f9af9a63249e2f45bd262a01ef997090d8d23e34ca47a6f8c96a47f34fc",
+    "bounce": 0.1,
+    "steeringBounce": 0.3,
+    "footwellBounce": {
+      "value": 0.25,
+      "xTransition": [
+        0.4,
+        0.6
+      ],
+      "yTransition": [
+        0.6,
+        0.45
+      ],
+      "interpolation": "smoothstep"
+    },
+    "instruments": {
+      "min": [
+        0.5715,
+        0.6225,
+        -0.6005
+      ],
+      "max": [
+        0.6665,
+        0.7475,
+        -0.1055
+      ],
+      "value": 1,
+      "triangles": 3150,
+      "vertices": 3346,
+      "boundaryVertices": 82,
+      "protectedVertices": 3264
+    }
+  },
+  "packedBytes": 9425524,
+  "packedSha256": "09bd55a64ef9888211e33c7fd63d0eeb25897dbbffd2b23e4a4d57718c24c6c7"
 }
