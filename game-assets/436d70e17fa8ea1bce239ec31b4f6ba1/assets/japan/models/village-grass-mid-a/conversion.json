@@ -1,0 +1,45 @@
+{
+  "id": "village-grass-mid-a",
+  "uid": "grass_medium_01",
+  "file": "models/village-grass-mid-a/model.glb",
+  "size": [
+    0.21561530232429504,
+    0.1685967519879341,
+    0.2213778793811798
+  ],
+  "min": [
+    -0.10780765116214752,
+    0.0,
+    -0.1106889396905899
+  ],
+  "max": [
+    0.10780765116214752,
+    0.1685967519879341,
+    0.1106889396905899
+  ],
+  "frontYaw": 0,
+  "triangles": 2134,
+  "sourceTriangles": 2134,
+  "source": "country/assets/polyhaven/grass_medium_01/R1869-mid-a-no-seedheads/grass_medium_01_mid_a_no_seedheads.gltf",
+  "sourceBytes": 2646,
+  "bytes": 92432,
+  "origin": [
+    -1.2040408551692963,
+    -0.02293974906206131,
+    -0.0016692876815795898
+  ],
+  "scale": 1,
+  "modifications": [
+    "Removed 153 triangles belonging to 12 seed heads; retained source positions, normals and UVs.",
+    "Retained the installed metre scale, ground pivot, PBR material and padded local atlas.",
+    "Geometry stored as original floating-point attributes; no new textures."
+  ],
+  "sharedImages": [
+    "assets/japan/models/_images/48861de1a88af75164e312c4e60c51021c520496c796d3ddba4bef73d19c0b3d.webp",
+    "assets/japan/models/_images/599b67abe28ee5269877d0be935dec94aa4a701bfe3615df24694e9c34d80ac9.png",
+    "assets/japan/models/_images/3325144c399edd8293049c03cdf370e85eebec142c8d1f35cb4acb0204f1597f.webp"
+  ],
+  "derivedFrom": "country/assets/polyhaven/grass_medium_01/grass_medium_01.gltf",
+  "sourceBinaryBytes": 90180,
+  "originalSourceTriangles": 2287
+}
