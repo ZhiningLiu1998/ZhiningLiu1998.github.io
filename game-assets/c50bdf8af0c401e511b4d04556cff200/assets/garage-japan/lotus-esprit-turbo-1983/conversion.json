@@ -2,7 +2,7 @@
   "id": "lotus-esprit-turbo-1983",
   "source": "imports/sources/objaverse/886bcf8ce52f46e3b36115e01319ec44/source.glb",
   "sourceBytes": 14081904,
-  "outputBytes": 3075984,
+  "outputBytes": 3137164,
   "triangles": 338294,
   "textures": 5,
   "meshSplits": [],
@@ -49,15 +49,7 @@
       ]
     }
   ],
-  "transformations": [
-    "source geometry retained",
-    "source node poses corrected and specified background nodes excluded",
-    "moving parts separated with their original UVs",
-    "colour and scalar textures capped at 2048 and encoded WebP quality 92",
-    "meshopt compression",
-    "recorded material corrections applied",
-    "complete wheel assemblies fitted to recorded tyre diameters, widths and axle tracks at runtime"
-  ],
+  "transformations": "source geometry retained,source node poses corrected and specified background nodes excluded,moving parts separated with their original UVs,colour and scalar textures capped at 2048 and encoded WebP quality 92,meshopt compression,recorded material corrections applied,complete wheel assemblies fitted to recorded tyre diameters, widths and axle tracks at runtime Adds per-vertex cabin ambient occlusion only to the selected interior meshes; existing geometry, normals, UVs, materials, textures, instruments and headlamp pods remain unchanged.",
   "packages": [
     "@gltf-transform/core@4.5.1",
     "@gltf-transform/extensions@4.5.1",
@@ -377,5 +369,76 @@
     "rendered": false,
     "visualAccepted": false,
     "aaaPassed": false
-  }
+  },
+  "cabinOcclusion": {
+    "attribute": "_CABIN_OCCLUSION",
+    "nodes": [
+      53,
+      100,
+      102,
+      122,
+      255,
+      260,
+      264,
+      276,
+      253,
+      278,
+      280
+    ],
+    "vertices": 14720,
+    "samples": 64,
+    "inset": 0.2,
+    "offsetMetres": 0.005,
+    "weighting": "binary cosine-weighted hemisphere, averaged over incident nondegenerate faces",
+    "occluders": "all source opaque triangles, two-sided, no ground or distance falloff",
+    "sourceSha256": "253da28ff7494efcad5d968d8a9c54424011684c90b4ea74899e9fa022a35e89",
+    "perNodeBounce": [
+      {
+        "node": 53,
+        "bounce": 0.12
+      },
+      {
+        "node": 100,
+        "bounce": 0.12
+      },
+      {
+        "node": 102,
+        "bounce": 0.12
+      },
+      {
+        "node": 122,
+        "bounce": 0.12
+      },
+      {
+        "node": 255,
+        "bounce": 0.12
+      },
+      {
+        "node": 260,
+        "bounce": 0.12
+      },
+      {
+        "node": 264,
+        "bounce": 0.12
+      },
+      {
+        "node": 276,
+        "bounce": 0.12
+      },
+      {
+        "node": 253,
+        "bounce": 0.3
+      },
+      {
+        "node": 278,
+        "bounce": 0.12
+      },
+      {
+        "node": 280,
+        "bounce": 0.12
+      }
+    ]
+  },
+  "packedBytes": 1980655,
+  "packedSha256": "12823f76f55295bf3eab78bde31a8cf095cbfd94b5290f159749e31bbe23c78f"
 }
