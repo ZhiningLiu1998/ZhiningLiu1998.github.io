@@ -1,0 +1,43 @@
+{
+  "source": "Poly Haven Jacaranda Tree; retained game 02 bake",
+  "license": "CC0-1.0",
+  "meshSource": "02-aether-castle/src/world/trees-shared/leaf_b_mesh.bin",
+  "leafSource": "02-aether-castle/public/assets/trees/leaf_b_leaf_albedo.webp",
+  "barkSource": "02-aether-castle/src/world/trees-shared/leafb_bark.webp",
+  "levels": [
+    0,
+    1
+  ],
+  "atlas": {
+    "previousLeafMeanLinear": [
+      0.11141444639844211,
+      0.1286657622912305,
+      0.05048738873140433
+    ],
+    "leafMeanLinear": [
+      0.06922639676158177,
+      0.08135323211740296,
+      0.01277242735453129
+    ],
+    "colourGain": [
+      1.60942142896961,
+      1.5815691514941852,
+      3.9528421129357887
+    ],
+    "width": 2048,
+    "height": 2048,
+    "leafUv": [
+      0,
+      0.5,
+      1,
+      1
+    ],
+    "woodRect": [
+      0.25,
+      0.125,
+      0.5,
+      0.375
+    ]
+  },
+  "changes": "Retain both baked geometry levels, original normals and vertex occlusion. Place the full leaf atlas above a separate bark block and remap leaf V without enlarging cards. Compress the mesh with zlib."
+}
