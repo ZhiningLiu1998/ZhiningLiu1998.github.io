@@ -1,0 +1,160 @@
+{
+  "id": "micra-hatchback",
+  "length": 3.633375883102417,
+  "scale": 1,
+  "rotation": [
+    0,
+    -1.5707963267948966,
+    0
+  ],
+  "anchorOrigin": "source",
+  "eye": [
+    0.2,
+    1.12,
+    0.3
+  ],
+  "hasCockpit": false,
+  "paintMaterials": [
+    "Paint"
+  ],
+  "glassNodes": [
+    "micra_windows"
+  ],
+  "hideNodes": [
+    "micra_original_plates"
+  ],
+  "headlamps": [
+    [
+      1.482,
+      0.8704226968437433,
+      -0.6520400011539459
+    ],
+    [
+      1.482,
+      0.8704226968437433,
+      0.515959998846054
+    ]
+  ],
+  "lamps": [
+    {
+      "materials": [
+        "MicraHeadReflectors"
+      ],
+      "kind": "head",
+      "color": 16772570,
+      "intensity": 2.2
+    },
+    {
+      "materials": [
+        "MicraTailRed"
+      ],
+      "kind": "brake",
+      "color": 16720656,
+      "intensity": 0.65
+    },
+    {
+      "materials": [
+        "MicraHeadLens"
+      ],
+      "kind": "head",
+      "color": 16772570,
+      "intensity": 1.4
+    }
+  ],
+  "wheels": [
+    {
+      "front": true,
+      "nodes": [
+        "wheel_14_0"
+      ],
+      "center": [
+        1.1728427708148956,
+        0.3589305439963937,
+        -0.7650250494480133
+      ],
+      "radius": 0.32832964960274424,
+      "fixedNodes": [],
+      "fit": {
+        "radius": 0.2954,
+        "z": -0.715
+      }
+    },
+    {
+      "front": true,
+      "nodes": [
+        "wheel_14_1"
+      ],
+      "center": [
+        1.1731784045696259,
+        0.35903334245085716,
+        0.6409449875354767
+      ],
+      "radius": 0.3283255751878223,
+      "fixedNodes": [],
+      "fit": {
+        "radius": 0.2954,
+        "z": 0.715
+      }
+    },
+    {
+      "front": false,
+      "nodes": [
+        "wheel_14_2"
+      ],
+      "center": [
+        -1.3165168762207031,
+        0.3587476955726743,
+        -0.7650249898433685
+      ],
+      "radius": 0.32832569570165787,
+      "fixedNodes": [],
+      "fit": {
+        "radius": 0.2954,
+        "z": -0.715
+      }
+    },
+    {
+      "front": false,
+      "nodes": [
+        "wheel_14_3"
+      ],
+      "center": [
+        -1.317022979259491,
+        0.35888560488820076,
+        0.6409450471401215
+      ],
+      "radius": 0.3283257490438065,
+      "fixedNodes": [],
+      "fit": {
+        "radius": 0.2954,
+        "z": 0.715
+      }
+    }
+  ],
+  "plates": [
+    {
+      "front": true,
+      "center": [
+        1.817,
+        0.426,
+        0
+      ]
+    },
+    {
+      "front": false,
+      "center": [
+        -1.81,
+        0.524,
+        0.01
+      ]
+    }
+  ],
+  "registration": {
+    "region": "横浜 500",
+    "number": "35-82",
+    "kana": "さ",
+    "seal": false
+  },
+  "nodeMatrices": {},
+  "excludeNodes": []
+}

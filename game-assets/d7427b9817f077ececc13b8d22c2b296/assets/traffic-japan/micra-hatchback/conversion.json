@@ -1,0 +1,215 @@
+{
+  "id": "micra-hatchback",
+  "source": "qa/r2001-micra-traffic-parts-03/model.glb",
+  "sourceBytes": 2020392,
+  "outputBytes": 4290724,
+  "triangles": 15875,
+  "textures": 12,
+  "meshSplits": [
+    {
+      "sourceNode": 14,
+      "name": "wheel_14_0",
+      "triangles": 1356,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 14,
+      "name": "wheel_14_1",
+      "triangles": 1356,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 14,
+      "name": "wheel_14_2",
+      "triangles": 1356,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 14,
+      "name": "wheel_14_3",
+      "triangles": 1356,
+      "wheelIndex": 3,
+      "fixed": false
+    }
+  ],
+  "materialRegions": [],
+  "simplification": [],
+  "textureReport": [
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "transformations": [
+    "source geometry retained",
+    "source node poses corrected and specified background nodes excluded",
+    "moving parts separated with their original UVs",
+    "colour and scalar textures capped at 1024 and encoded WebP quality 92",
+    "normal maps encoded losslessly",
+    "meshopt compression",
+    "complete wheel assemblies fitted to recorded tyre diameters, widths and axle tracks at runtime"
+  ],
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ],
+  "vertexNormalBits": 14
+}
