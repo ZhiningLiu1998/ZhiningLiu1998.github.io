@@ -1,0 +1,23 @@
+{
+  "source": "02-aether-castle/public/assets/trees",
+  "license": "CC0-1.0",
+  "change": "Retain the original reduced branch-and-needle geometry, leaf alpha/normal textures, source vertex occlusion and reduced bark mesh; no cloud or enlarged cards.",
+  "models": [
+    {
+      "name": "fir_a",
+      "level": "mid",
+      "triangles": 5191,
+      "woodTriangles": 655,
+      "file": "fir_a-branch-mid.glb",
+      "bytes": 674052
+    },
+    {
+      "name": "fir_b",
+      "level": "mid",
+      "triangles": 2768,
+      "woodTriangles": 470,
+      "file": "fir_b-branch-mid.glb",
+      "bytes": 598996
+    }
+  ]
+}
