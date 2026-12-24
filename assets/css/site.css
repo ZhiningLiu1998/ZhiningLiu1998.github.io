@@ -1515,19 +1515,48 @@ html:not(.js-ready) .pub-show-all { display: block; }
 .lightbox:focus { outline: none; }
 .lightbox.is-closing { pointer-events: none; }
 
-.lightbox img {
-  border-radius: 14px;
-  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+.lightbox-photo {
   cursor: pointer;
-  display: block;
   flex: none;
   max-height: 100%;
   max-width: 100%;
-  object-fit: contain;
+  position: relative;
 }
 
+.lightbox img {
+  border-radius: 14px;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+  display: block;
+  height: 100%;
+  object-fit: contain;
+  width: 100%;
+}
+
+/* The ZL signature on the photo, placed by site.js; it goes with its photo. */
+.photo-signature {
+  color: #fff;
+  container-type: inline-size;
+  pointer-events: none;
+  position: absolute;
+  transform: translateX(-50%);
+}
+
+.photo-signature.is-dark { color: #232325; }
+.lightbox img:not([src]) + .photo-signature { display: none; }
+
+.photo-signature svg {
+  display: block;
+  fill: currentColor;
+  filter: drop-shadow(0 0 1.2cqi rgba(0, 0, 0, 0.28));
+  height: auto;
+  opacity: 0.6;
+  width: 100%;
+}
+
+.photo-signature.is-dark svg { filter: drop-shadow(0 0 1.2cqi rgba(255, 255, 255, 0.22)); }
+
 /* The photo leaving during a switch: a copy laid over the one it replaces. */
-.lightbox img.lightbox-outgoing {
+.lightbox-photo.lightbox-outgoing {
   margin: 0;
   pointer-events: none;
   position: absolute;

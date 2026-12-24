@@ -556,6 +556,7 @@ function initGallery() {
   const galleryShowAllLocations = document.getElementById("galleryShowAllLocations");
   const galleryViewButtons = Array.from(document.querySelectorAll("[data-gallery-view]"));
   const lightbox = document.getElementById("lightbox");
+  const lightboxPhoto = document.getElementById("lightboxPhoto");
   const lightboxImg = document.getElementById("lightboxImg");
   const lightboxTitle = lightbox.querySelector(".lightbox-title");
   const lightboxCount = lightbox.querySelector(".lightbox-count");
@@ -707,33 +708,35 @@ function initGallery() {
     photoMotion = null;
     if (outgoing) {
       outgoing.motion.cancel();
-      outgoing.image.remove();
+      outgoing.copy.remove();
       outgoing = null;
     }
   }
 
-  // The photo on screen leaves as a copy of itself (same decoded image, no
-  // new request), from wherever an earlier switch left it.
+  // The photo on screen leaves as a copy of itself with its signature (same
+  // decoded image, no new request), from wherever an earlier switch left it.
   function slideOutCurrentPhoto(direction) {
-    const style = getComputedStyle(lightboxImg);
+    const style = getComputedStyle(lightboxPhoto);
     const from = { opacity: Number(style.opacity), transform: style.transform === "none" ? "none" : style.transform };
-    const image = lightboxImg.cloneNode(false);
+    const copy = lightboxPhoto.cloneNode(true);
+    const image = copy.querySelector("img");
+    copy.removeAttribute("id");
     image.removeAttribute("id");
     image.alt = "";
     image.decoding = "sync";
-    image.setAttribute("aria-hidden", "true");
-    image.style.left = `${lightboxImg.offsetLeft}px`;
-    image.style.top = `${lightboxImg.offsetTop}px`;
-    image.classList.add("lightbox-outgoing");
+    copy.setAttribute("aria-hidden", "true");
+    copy.style.left = `${lightboxPhoto.offsetLeft}px`;
+    copy.style.top = `${lightboxPhoto.offsetTop}px`;
+    copy.classList.add("lightbox-outgoing");
     stopPhotoMotion();
-    lightbox.append(image);
+    lightbox.append(copy);
     const keyframes = { opacity: [from.opacity, 0] };
     if (!reducedViewerMotion.matches) keyframes.transform = [from.transform, `translate3d(${-direction * 28}px, 0, 0)`];
-    const motion = image.animate(keyframes, { duration: viewerTiming.swap, easing: "ease-out", fill: "forwards" });
-    outgoing = { image, motion };
+    const motion = copy.animate(keyframes, { duration: viewerTiming.swap, easing: "ease-out", fill: "forwards" });
+    outgoing = { copy, motion };
     motion.finished.then(() => {
-      if (outgoing?.image !== image) return;
-      image.remove();
+      if (outgoing?.copy !== copy) return;
+      copy.remove();
       outgoing = null;
     }, () => {});
   }
@@ -742,7 +745,30 @@ function initGallery() {
     if (photoMotion) photoMotion.cancel();
     const keyframes = { opacity: [0, 1] };
     if (!reducedViewerMotion.matches) keyframes.transform = [direction ? `translate3d(${direction * 28}px, 0, 0)` : "scale(0.965)", "none"];
-    photoMotion = lightboxImg.animate(keyframes, { duration: direction ? viewerTiming.swap : viewerTiming.open, easing: viewerEase });
+    photoMotion = lightboxPhoto.animate(keyframes, { duration: direction ? viewerTiming.swap : viewerTiming.open, easing: viewerEase });
+  }
+
+  // The ZL signature (photo-signature.js) of the photo in the viewer, centred 2%
+  // above the bottom of the picture, inside a white border: at most 7.5% of its
+  // width, and 3.5% of its short side tall.
+  function signPhoto(photo) {
+    lightboxPhoto.querySelector(".photo-signature")?.remove();
+    if (typeof photoSignature !== "object") return;
+    const { width, height, path, caps, capsWidth, dark, content } = photoSignature;
+    const name = photo.src.slice(photo.src.lastIndexOf("/") + 1);
+    const [left, top, right, bottom] = content[name] || [0, 0, 1, 1];
+    const pictureWidth = (right - left) * lightboxDimensions.width;
+    const pictureHeight = (bottom - top) * lightboxDimensions.height;
+    const size = Math.min(0.075 * pictureWidth, 0.035 * Math.min(pictureWidth, pictureHeight) * width / height);
+    const mark = document.createElement("div");
+    mark.className = "photo-signature";
+    mark.classList.toggle("is-dark", dark.includes(name));
+    mark.setAttribute("aria-hidden", "true");
+    mark.style.left = `${(left + right) / 2 * 100}%`;
+    mark.style.bottom = `${(1 - bottom + 0.02 * (bottom - top)) * 100}%`;
+    mark.style.width = `${size / lightboxDimensions.width * 100}%`;
+    mark.innerHTML = `<svg viewBox="0 0 ${width} ${height}"><path d="${path}"/><path d="${caps}" fill="none" stroke="currentColor" stroke-width="${capsWidth}" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+    lightboxPhoto.append(mark);
   }
 
   function openLightbox(position, indexes, direction = 0) {
@@ -783,6 +809,7 @@ function initGallery() {
       lightboxImg.alt = photo.caption;
       lightboxTitle.textContent = photo.caption;
       lightboxCount.textContent = `${position + 1} / ${indexes.length}`;
+      if (first) signPhoto(photo);
       fitLightboxPhoto();
       if (first) bringInPhoto(opening ? 0 : direction);
     }
@@ -817,7 +844,7 @@ function initGallery() {
     lightbox.classList.remove("flash-prev", "flash-next");
     stopPhotoMotion();
     if (!reducedViewerMotion.matches && lightboxImg.getAttribute("src")) {
-      photoMotion = lightboxImg.animate({ transform: ["none", "scale(0.97)"] }, { duration: viewerTiming.close, easing: "ease-in", fill: "forwards" });
+      photoMotion = lightboxPhoto.animate({ transform: ["none", "scale(0.97)"] }, { duration: viewerTiming.close, easing: "ease-in", fill: "forwards" });
     }
     fadeViewer(false).finished.then(() => {
       if (lightboxClosing) finishClosingLightbox();
@@ -892,8 +919,8 @@ function initGallery() {
     const maxHeight = lightbox.clientHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom);
     const { width, height } = lightboxDimensions;
     const scale = Math.min(1, maxWidth / width, maxHeight / height);
-    lightboxImg.style.width = `${Math.round(width * scale)}px`;
-    lightboxImg.style.height = `${Math.round(height * scale)}px`;
+    lightboxPhoto.style.width = `${Math.round(width * scale)}px`;
+    lightboxPhoto.style.height = `${Math.round(height * scale)}px`;
   }
 
   window.addEventListener("resize", () => {
