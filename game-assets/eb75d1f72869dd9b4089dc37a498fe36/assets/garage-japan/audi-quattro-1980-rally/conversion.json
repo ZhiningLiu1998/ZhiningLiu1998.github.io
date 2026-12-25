@@ -1,0 +1,774 @@
+{
+  "id": "audi-quattro-1980-rally",
+  "source": "imports/sources/texverse/b9ccdd8ddc154ee99ab153794042fd07/source.glb",
+  "sourceBytes": 20113804,
+  "outputBytes": 11581196,
+  "triangles": 148992,
+  "textures": 45,
+  "meshSplits": [
+    {
+      "sourceNode": 33,
+      "name": "wheel_33_0",
+      "triangles": 512,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 33,
+      "name": "wheel_33_1",
+      "triangles": 512,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 33,
+      "name": "wheel_33_2",
+      "triangles": 512,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 33,
+      "name": "wheel_33_3",
+      "triangles": 512,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 35,
+      "name": "wheel_35_0",
+      "triangles": 1168,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 35,
+      "name": "wheel_35_1",
+      "triangles": 1168,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 35,
+      "name": "wheel_35_2",
+      "triangles": 1168,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 35,
+      "name": "wheel_35_3",
+      "triangles": 1168,
+      "wheelIndex": 3,
+      "fixed": false
+    }
+  ],
+  "materialRegions": [],
+  "simplification": [],
+  "textureReport": [
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        512
+      ],
+      "outputSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        512
+      ],
+      "outputSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        512,
+        512
+      ],
+      "outputSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        4096,
+        4096
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        128,
+        128
+      ],
+      "outputSize": [
+        128,
+        128
+      ]
+    }
+  ],
+  "transformations": [
+    "source geometry retained",
+    "source node poses corrected and specified background nodes excluded",
+    "moving parts separated with their original UVs",
+    "colour and scalar textures capped at 2048 and encoded WebP quality 92",
+    "normal maps encoded losslessly at their source resolution",
+    "meshopt compression",
+    "recorded material corrections applied"
+  ],
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ],
+  "materialPatch": {
+    "recipe": "09-neon-rain/development/japan-rebuild-20261215/tools/r1606-audi-flat-glass.json",
+    "inputPackedSha256": "6da7bb418529b52c0328c9dff0300571a53da00c8459e4d0f52cd6f6e4c6e21b",
+    "packedSha256": "8bf65c14d3d187de977b8d4e96b23479c8adb49362047face9cdc1353acf714d",
+    "decodedSha256": "996627fd7079e80fb8221218f6968252b9519923e1349e04badabd95ee9fa720",
+    "outputBytes": 11506556,
+    "packedBytes": 10843029,
+    "binaryChunksUnchanged": true,
+    "otherJsonAndMaterialsUnchanged": true,
+    "materialEdits": [
+      {
+        "material": 17,
+        "name": "Glass",
+        "removeNormalTexture": true
+      }
+    ]
+  },
+  "priorMaterialPatches": [
+    {
+      "recipe": "09-neon-rain/development/japan-rebuild-20261215/tools/r1598-audi-glass.json",
+      "inputPackedSha256": "09fb29525e02a4f8d4707f6cbd5201b72b2e9a7014d0e31f47a3bdade979b8f1",
+      "packedSha256": "6da7bb418529b52c0328c9dff0300571a53da00c8459e4d0f52cd6f6e4c6e21b",
+      "decodedSha256": "99c5996db452bdca168dc5213626e65d6ea469182215f60e556cb386116a0974",
+      "outputBytes": 11506584,
+      "packedBytes": 10843024,
+      "binaryChunksUnchanged": true,
+      "otherJsonAndMaterialsUnchanged": true,
+      "materialEdits": [
+        {
+          "material": 17,
+          "name": "Glass",
+          "removeBaseColorTexture": true,
+          "removeMetallicRoughnessTexture": true,
+          "baseColor": [
+            0,
+            0,
+            0,
+            0.45
+          ],
+          "metallic": 0,
+          "roughness": 0.05
+        }
+      ]
+    }
+  ],
+  "headlampLensPatch": {
+    "inputSha256": "8bf65c14d3d187de977b8d4e96b23479c8adb49362047face9cdc1353acf714d",
+    "outputSha256": "dd3b94cc9823c12e583e6f8a431824b857e93b068e9e85aa64af52ff9a316d9e",
+    "adapterSha256": "a967479eb3a4b8e8e818efc0c44c0c65194bd940b99121741048af16318d7972",
+    "originalBinaryPrefixUnchanged": true,
+    "originalMaterialsUnchanged": true,
+    "nodeTransformsUnchanged": true,
+    "sourceNode": 15,
+    "originalSourceMaterial": 11,
+    "headSourceMaterial": 18,
+    "headTriangles": 512,
+    "retainedTriangles": 2480,
+    "headVertices": 324,
+    "headMaterial": {
+      "name": "Audi_headlamp_BMW_normal",
+      "extras": {
+        "sourceMaterial": 18,
+        "materialVariant": "Audi_headlamp_BMW_normal"
+      },
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicFactor": 1,
+        "roughnessFactor": 0.14324662976885347
+      },
+      "emissiveTexture": {
+        "index": 3
+      },
+      "normalTexture": {
+        "index": 44,
+        "scale": 0.3
+      },
+      "extensions": {
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 1,
+          "clearcoatRoughnessFactor": 0
+        }
+      }
+    },
+    "donor": {
+      "id": "bmw-m3-e30",
+      "packageSha256": "acff80fa26df3c2d758c4cac39e5f17f539865b0e49fa6b4b3b085f377cae9b8",
+      "image": {
+        "file": "bmw-lens-normal.webp",
+        "sha256": "b47d8146143c0668ab75d075254c43d6c3b8a8ae4f095e95bfdf6f37947b47a0",
+        "bytes": 711144
+      }
+    },
+    "bake": {
+      "donorSha256": "b47d8146143c0668ab75d075254c43d6c3b8a8ae4f095e95bfdf6f37947b47a0",
+      "pixelCrop": [
+        506,
+        910,
+        556,
+        1250
+      ],
+      "size": [
+        50,
+        340
+      ],
+      "resampled": false,
+      "outputSha256": "349e61ac13f50f9a985277c39f3f4e27153ef6184a03815e20ff4d0eae15b8c1"
+    },
+    "outputBytes": 11581196,
+    "packedBytes": 10892323,
+    "rendered": false,
+    "visualAccepted": false,
+    "aaaPassed": false
+  }
+}
