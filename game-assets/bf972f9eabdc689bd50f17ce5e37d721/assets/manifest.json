@@ -1,0 +1,720 @@
+[
+ {
+  "id": "asphalt_02",
+  "kind": "texture",
+  "files": [
+   "tex/asphalt_02_diff.jpg",
+   "tex/asphalt_02_nor.jpg",
+   "tex/asphalt_02_rough.jpg"
+  ],
+  "bytes": 1274543,
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "source": "https://polyhaven.com/a/asphalt_02",
+  "license": "CC0"
+ },
+ {
+  "id": "concrete_tiles_02",
+  "kind": "texture",
+  "files": [
+   "tex/concrete_tiles_02_diff.jpg",
+   "tex/concrete_tiles_02_nor.jpg",
+   "tex/concrete_tiles_02_rough.jpg"
+  ],
+  "bytes": 270876,
+  "authors": [
+   "Charlotte Baglioni"
+  ],
+  "source": "https://polyhaven.com/a/concrete_tiles_02",
+  "license": "CC0"
+ },
+ {
+  "id": "concrete_slab_wall_02",
+  "kind": "texture",
+  "files": [
+   "tex/concrete_slab_wall_02_diff.jpg",
+   "tex/concrete_slab_wall_02_nor.jpg",
+   "tex/concrete_slab_wall_02_rough.jpg"
+  ],
+  "bytes": 296894,
+  "authors": [
+   "Amal Kumar"
+  ],
+  "source": "https://polyhaven.com/a/concrete_slab_wall_02",
+  "license": "CC0"
+ },
+ {
+  "id": "painted_metal_shutter",
+  "kind": "texture",
+  "files": [
+   "tex/painted_metal_shutter_diff.jpg",
+   "tex/painted_metal_shutter_nor.jpg",
+   "tex/painted_metal_shutter_rough.jpg"
+  ],
+  "bytes": 392610,
+  "authors": [
+   "Dario Barresi",
+   "Rico Cilliers",
+   "Charlotte Baglioni"
+  ],
+  "source": "https://polyhaven.com/a/painted_metal_shutter",
+  "license": "CC0"
+ },
+ {
+  "id": "rusty_corrugated_iron",
+  "kind": "texture",
+  "files": [
+   "tex/rusty_corrugated_iron_diff.jpg",
+   "tex/rusty_corrugated_iron_nor.jpg",
+   "tex/rusty_corrugated_iron_rough.jpg"
+  ],
+  "bytes": 302425,
+  "authors": [
+   "Charlotte Baglioni"
+  ],
+  "source": "https://polyhaven.com/a/rusty_corrugated_iron",
+  "license": "CC0"
+ },
+ {
+  "id": "concrete_wall_008",
+  "kind": "texture",
+  "files": [
+   "tex/concrete_wall_008_diff.jpg",
+   "tex/concrete_wall_008_nor.jpg",
+   "tex/concrete_wall_008_rough.jpg"
+  ],
+  "bytes": 217344,
+  "authors": [
+   "Dario Barresi",
+   "Charlotte Baglioni"
+  ],
+  "source": "https://polyhaven.com/a/concrete_wall_008",
+  "license": "CC0"
+ },
+ {
+  "id": "metal_trash_can",
+  "kind": "model",
+  "files": [
+   "models/metal_trash_can/metal_trash_can.glbz",
+   "models/metal_trash_can/metal_trash_can_nor_gl.jpg",
+   "models/metal_trash_can/metal_trash_can_diff.jpg",
+   "models/metal_trash_can/metal_trash_can_arm.jpg",
+   "models/metal_trash_can/metal_trash_can_rust_nor_gl.jpg",
+   "models/metal_trash_can/metal_trash_can_rust_diff.jpg",
+   "models/metal_trash_can/metal_trash_can_rust_arm.jpg"
+  ],
+  "bytes": 352643,
+  "triangles": 13960,
+  "authors": [
+   "GurJas Studios"
+  ],
+  "source": "https://polyhaven.com/a/metal_trash_can",
+  "license": "CC0"
+ },
+ {
+  "id": "trashbag",
+  "kind": "model",
+  "files": [
+   "models/trashbag/trashbag.glbz",
+   "models/trashbag/trashbag_nor_gl.jpg",
+   "models/trashbag/trashbag_diff.jpg",
+   "models/trashbag/trashbag_arm.jpg"
+  ],
+  "bytes": 139823,
+  "triangles": 4482,
+  "authors": [
+   "Benny Weimer"
+  ],
+  "source": "https://polyhaven.com/a/trashbag",
+  "license": "CC0"
+ },
+ {
+  "id": "barrel_stove",
+  "kind": "model",
+  "files": [
+   "models/barrel_stove/barrel_stove.glbz",
+   "models/barrel_stove/barrel_stove_nor_gl.jpg",
+   "models/barrel_stove/barrel_stove_diff.jpg",
+   "models/barrel_stove/barrel_stove_arm.jpg"
+  ],
+  "bytes": 182912,
+  "triangles": 9216,
+  "authors": [
+   "MP"
+  ],
+  "source": "https://polyhaven.com/a/barrel_stove",
+  "license": "CC0"
+ },
+ {
+  "id": "utility_box_02",
+  "kind": "model",
+  "files": [
+   "models/utility_box_02/utility_box_02.glbz",
+   "models/utility_box_02/utility_box_02_nor_gl.jpg",
+   "models/utility_box_02/utility_box_02_diff.jpg",
+   "models/utility_box_02/utility_box_02_arm.jpg"
+  ],
+  "bytes": 217656,
+  "triangles": 6268,
+  "authors": [
+   "James Ray Cock"
+  ],
+  "source": "https://polyhaven.com/a/utility_box_02",
+  "license": "CC0"
+ },
+ {
+  "id": "security_light",
+  "kind": "model",
+  "files": [
+   "models/security_light/security_light.glbz",
+   "models/security_light/security_light_nor_gl.jpg",
+   "models/security_light/security_light_diff.jpg",
+   "models/security_light/security_light_arm.jpg",
+   "models/security_light/security_light_diff_alpha.png"
+  ],
+  "bytes": 175334,
+  "triangles": 4668,
+  "authors": [
+   "Maximilian Schuster"
+  ],
+  "source": "https://polyhaven.com/a/security_light",
+  "license": "CC0"
+ },
+ {
+  "id": "modular_fire_escape",
+  "kind": "model",
+  "files": [
+   "models/modular_fire_escape/modular_fire_escape.glbz",
+   "models/modular_fire_escape/modular_fire_escape_01_nor_gl.jpg",
+   "models/modular_fire_escape/modular_fire_escape_01_diff.jpg",
+   "models/modular_fire_escape/modular_fire_escape_01_arm.jpg",
+   "models/modular_fire_escape/modular_fire_escape_02_nor_gl.jpg",
+   "models/modular_fire_escape/modular_fire_escape_02_diff.jpg",
+   "models/modular_fire_escape/modular_fire_escape_02_arm.jpg"
+  ],
+  "bytes": 456552,
+  "triangles": 11322,
+  "authors": [
+   "Juniix"
+  ],
+  "source": "https://polyhaven.com/a/modular_fire_escape",
+  "license": "CC0"
+ },
+ {
+  "id": "old_tyre",
+  "kind": "model",
+  "files": [
+   "models/old_tyre/old_tyre.glbz",
+   "models/old_tyre/old_tyre_nor_gl.jpg",
+   "models/old_tyre/old_tyre_diff.jpg",
+   "models/old_tyre/old_tyre_arm.jpg"
+  ],
+  "bytes": 81722,
+  "triangles": 2880,
+  "authors": [
+   "MP"
+  ],
+  "source": "https://polyhaven.com/a/old_tyre",
+  "license": "CC0"
+ },
+ {
+  "id": "exterior_aircon_unit",
+  "kind": "model",
+  "files": [
+   "models/exterior_aircon_unit/exterior_aircon_unit.glbz",
+   "models/exterior_aircon_unit/exterior_aircon_unit_01_arm.jpg",
+   "models/exterior_aircon_unit/exterior_aircon_unit_01_diff.jpg",
+   "models/exterior_aircon_unit/exterior_aircon_unit_01_nor_gl.jpg",
+   "models/exterior_aircon_unit/exterior_aircon_unit_02_arm.jpg",
+   "models/exterior_aircon_unit/exterior_aircon_unit_02_diff_alpha.png",
+   "models/exterior_aircon_unit/exterior_aircon_unit_02_nor_gl.jpg",
+   "models/exterior_aircon_unit/exterior_aircon_unit_rusted_01_arm.jpg",
+   "models/exterior_aircon_unit/exterior_aircon_unit_rusted_01_diff.jpg",
+   "models/exterior_aircon_unit/exterior_aircon_unit_rusted_01_nor_gl.jpg",
+   "models/exterior_aircon_unit/exterior_aircon_unit_rusted_02_arm.jpg",
+   "models/exterior_aircon_unit/exterior_aircon_unit_rusted_02_diff_alpha.png",
+   "models/exterior_aircon_unit/exterior_aircon_unit_rusted_02_nor_gl.jpg"
+  ],
+  "bytes": 1590828,
+  "triangles": 18986,
+  "authors": [
+   "Monsta3D"
+  ],
+  "source": "https://polyhaven.com/a/exterior_aircon_unit",
+  "license": "CC0"
+ },
+ {
+  "id": "security_camera_01",
+  "kind": "model",
+  "files": [
+   "models/security_camera_01/security_camera_01.glbz",
+   "models/security_camera_01/security_camera_01_arm.jpg",
+   "models/security_camera_01/security_camera_01_diff.jpg",
+   "models/security_camera_01/security_camera_01_diff_alpha.png",
+   "models/security_camera_01/security_camera_01_nor_gl.jpg"
+  ],
+  "bytes": 282938,
+  "triangles": 13571,
+  "authors": [
+   "Alexander Otterbeck",
+   "Yann Kervran"
+  ],
+  "source": "https://polyhaven.com/a/security_camera_01",
+  "license": "CC0"
+ },
+ {
+  "id": "carconcept_parts",
+  "kind": "model",
+  "files": [
+   "models/carconcept_parts/Dot_C.webp",
+   "models/carconcept_parts/Dot_N.webp",
+   "models/carconcept_parts/Hex_N.webp",
+   "models/carconcept_parts/Occlusion.webp",
+   "models/carconcept_parts/Tireside_N.webp",
+   "models/carconcept_parts/Tiretread_N.webp",
+   "models/carconcept_parts/carconcept_parts.glbz"
+  ],
+  "bytes": 902590,
+  "triangles": 17942,
+  "authors": [
+   "Eric Chadwick (Darmstadt Graphics Group GmbH)",
+   "Unity Fan (public-domain base model)"
+  ],
+  "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept",
+  "license": "CC-BY-4.0",
+  "notes": "wheel and steering-wheel parts only, Khronos logos removed; tools/extract_carconcept.py"
+ },
+ {
+  "id": "rocketbox_Male_Adult_04",
+  "kind": "model",
+  "files": [
+   "crowd/Male_Adult_04.binz",
+   "crowd/Male_Adult_04.json",
+   "crowd/Male_Adult_04.physics.json",
+   "crowd/Male_Adult_04_ao.binz",
+   "crowd/Male_Adult_04_c.webp",
+   "crowd/Male_Adult_04_c0.webp",
+   "crowd/Male_Adult_04_k.webp",
+   "crowd/Male_Adult_04_k0.webp",
+   "crowd/Male_Adult_04_n.webp",
+   "crowd/Male_Adult_04_n0.webp",
+   "crowd/Male_Adult_04_s0.webp"
+  ],
+  "bytes": 840499,
+  "triangles": 13149,
+  "authors": [
+   "Microsoft"
+  ],
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox (commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9)",
+  "license": "MIT",
+  "notes": "baked by tools/crowd/bake.mjs + tools/crowd/atlas.py (mesh, poses of the walk and standing loops, colour atlas with the material slot in alpha, normal and specular tiles, hair cards; the umbrella in the mesh is generated by tools/crowd/umbrella.mjs)"
+ },
+ {
+  "id": "rocketbox_Female_Adult_04",
+  "kind": "model",
+  "files": [
+   "crowd/Female_Adult_04.binz",
+   "crowd/Female_Adult_04.json",
+   "crowd/Female_Adult_04.physics.json",
+   "crowd/Female_Adult_04_ao.binz",
+   "crowd/Female_Adult_04_c.webp",
+   "crowd/Female_Adult_04_c0.webp",
+   "crowd/Female_Adult_04_k.webp",
+   "crowd/Female_Adult_04_k0.webp",
+   "crowd/Female_Adult_04_n.webp",
+   "crowd/Female_Adult_04_n0.webp",
+   "crowd/Female_Adult_04_s0.webp"
+  ],
+  "bytes": 852867,
+  "triangles": 12850,
+  "authors": [
+   "Microsoft"
+  ],
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox (commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9)",
+  "license": "MIT",
+  "notes": "baked by tools/crowd/bake.mjs + tools/crowd/atlas.py (mesh, poses of the walk and standing loops, colour atlas with the material slot in alpha, normal and specular tiles, hair cards; the umbrella in the mesh is generated by tools/crowd/umbrella.mjs)"
+ },
+ {
+  "id": "rocketbox_Male_Adult_10",
+  "kind": "model",
+  "files": [
+   "crowd/Male_Adult_10.binz",
+   "crowd/Male_Adult_10.json",
+   "crowd/Male_Adult_10.physics.json",
+   "crowd/Male_Adult_10_ao.binz",
+   "crowd/Male_Adult_10_c.webp",
+   "crowd/Male_Adult_10_c0.webp",
+   "crowd/Male_Adult_10_k.webp",
+   "crowd/Male_Adult_10_k0.webp",
+   "crowd/Male_Adult_10_n.webp",
+   "crowd/Male_Adult_10_n0.webp",
+   "crowd/Male_Adult_10_s0.webp"
+  ],
+  "bytes": 716824,
+  "triangles": 11197,
+  "authors": [
+   "Microsoft"
+  ],
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox (commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9)",
+  "license": "MIT",
+  "notes": "baked by tools/crowd/bake.mjs + tools/crowd/atlas.py (mesh, poses of the walk and standing loops, colour atlas with the material slot in alpha, normal and specular tiles, hair cards; the umbrella in the mesh is generated by tools/crowd/umbrella.mjs)"
+ },
+ {
+  "id": "rocketbox_Female_Adult_07",
+  "kind": "model",
+  "files": [
+   "crowd/Female_Adult_07.binz",
+   "crowd/Female_Adult_07.json",
+   "crowd/Female_Adult_07.physics.json",
+   "crowd/Female_Adult_07_ao.binz",
+   "crowd/Female_Adult_07_c.webp",
+   "crowd/Female_Adult_07_c0.webp",
+   "crowd/Female_Adult_07_k.webp",
+   "crowd/Female_Adult_07_k0.webp",
+   "crowd/Female_Adult_07_n.webp",
+   "crowd/Female_Adult_07_n0.webp",
+   "crowd/Female_Adult_07_s0.webp"
+  ],
+  "bytes": 816916,
+  "triangles": 12773,
+  "authors": [
+   "Microsoft"
+  ],
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox (commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9)",
+  "license": "MIT",
+  "notes": "baked by tools/crowd/bake.mjs + tools/crowd/atlas.py (mesh, poses of the walk and standing loops, colour atlas with the material slot in alpha, normal and specular tiles, hair cards; the umbrella in the mesh is generated by tools/crowd/umbrella.mjs)"
+ },
+ {
+  "id": "rocketbox_Male_Adult_12",
+  "kind": "model",
+  "files": [
+   "crowd/Male_Adult_12.binz",
+   "crowd/Male_Adult_12.json",
+   "crowd/Male_Adult_12.physics.json",
+   "crowd/Male_Adult_12_ao.binz",
+   "crowd/Male_Adult_12_c.webp",
+   "crowd/Male_Adult_12_c0.webp",
+   "crowd/Male_Adult_12_n.webp",
+   "crowd/Male_Adult_12_n0.webp",
+   "crowd/Male_Adult_12_s0.webp"
+  ],
+  "bytes": 771232,
+  "triangles": 11187,
+  "authors": [
+   "Microsoft"
+  ],
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox (commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9)",
+  "license": "MIT",
+  "notes": "baked by tools/crowd/bake.mjs + tools/crowd/atlas.py (mesh, poses of the walk and standing loops, colour atlas with the material slot in alpha, normal and specular tiles, hair cards; the umbrella in the mesh is generated by tools/crowd/umbrella.mjs)"
+ },
+ {
+  "id": "rocketbox_Female_Adult_12",
+  "kind": "model",
+  "files": [
+   "crowd/Female_Adult_12.binz",
+   "crowd/Female_Adult_12.json",
+   "crowd/Female_Adult_12.physics.json",
+   "crowd/Female_Adult_12_ao.binz",
+   "crowd/Female_Adult_12_c.webp",
+   "crowd/Female_Adult_12_c0.webp",
+   "crowd/Female_Adult_12_k.webp",
+   "crowd/Female_Adult_12_k0.webp",
+   "crowd/Female_Adult_12_n.webp",
+   "crowd/Female_Adult_12_n0.webp",
+   "crowd/Female_Adult_12_s0.webp"
+  ],
+  "bytes": 771508,
+  "triangles": 13239,
+  "authors": [
+   "Microsoft"
+  ],
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox (commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9)",
+  "license": "MIT",
+  "notes": "baked by tools/crowd/bake.mjs + tools/crowd/atlas.py (mesh, poses of the walk and standing loops, colour atlas with the material slot in alpha, normal and specular tiles, hair cards; the umbrella in the mesh is generated by tools/crowd/umbrella.mjs)"
+ },
+ {
+  "id": "rocketbox_Male_Adult_18",
+  "kind": "model",
+  "files": [
+   "crowd/Male_Adult_18.binz",
+   "crowd/Male_Adult_18.json",
+   "crowd/Male_Adult_18.physics.json",
+   "crowd/Male_Adult_18_ao.binz",
+   "crowd/Male_Adult_18_c.webp",
+   "crowd/Male_Adult_18_c0.webp",
+   "crowd/Male_Adult_18_n.webp",
+   "crowd/Male_Adult_18_n0.webp",
+   "crowd/Male_Adult_18_s0.webp"
+  ],
+  "bytes": 507913,
+  "triangles": 9001,
+  "authors": [
+   "Microsoft"
+  ],
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox (commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9)",
+  "license": "MIT",
+  "notes": "baked by tools/crowd/bake.mjs + tools/crowd/atlas.py (mesh, poses of the walk and standing loops, colour atlas with the material slot in alpha, normal and specular tiles, hair cards; the umbrella in the mesh is generated by tools/crowd/umbrella.mjs)"
+ },
+ {
+  "id": "rocketbox_Chef_Female_01",
+  "kind": "model",
+  "files": [
+   "crowd/Chef_Female_01.binz",
+   "crowd/Chef_Female_01.json",
+   "crowd/Chef_Female_01.physics.json",
+   "crowd/Chef_Female_01_ao.binz",
+   "crowd/Chef_Female_01_c.webp",
+   "crowd/Chef_Female_01_c0.webp",
+   "crowd/Chef_Female_01_n.webp",
+   "crowd/Chef_Female_01_n0.webp"
+  ],
+  "bytes": 583023,
+  "triangles": 8428,
+  "authors": [
+   "Microsoft"
+  ],
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox (commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9)",
+  "license": "MIT",
+  "notes": "baked by tools/crowd/bake.mjs + tools/crowd/atlas.py (mesh, poses of the walk and standing loops, colour atlas with the material slot in alpha, normal and specular tiles, hair cards; the umbrella in the mesh is generated by tools/crowd/umbrella.mjs)"
+ },
+ {
+  "id": "rocketbox_Gardener_Male_01",
+  "kind": "model",
+  "files": [
+   "crowd/Gardener_Male_01.binz",
+   "crowd/Gardener_Male_01.json",
+   "crowd/Gardener_Male_01.physics.json",
+   "crowd/Gardener_Male_01_ao.binz",
+   "crowd/Gardener_Male_01_c.webp",
+   "crowd/Gardener_Male_01_c0.webp",
+   "crowd/Gardener_Male_01_k.webp",
+   "crowd/Gardener_Male_01_k0.webp",
+   "crowd/Gardener_Male_01_n.webp",
+   "crowd/Gardener_Male_01_n0.webp"
+  ],
+  "bytes": 790382,
+  "triangles": 8438,
+  "authors": [
+   "Microsoft"
+  ],
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox (commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9)",
+  "license": "MIT",
+  "notes": "baked by tools/crowd/bake.mjs + tools/crowd/atlas.py (mesh, poses of the walk and standing loops, colour atlas with the material slot in alpha, normal and specular tiles, hair cards; the umbrella in the mesh is generated by tools/crowd/umbrella.mjs)"
+ },
+ {
+  "id": "rocketbox_Business_Male_02",
+  "kind": "model",
+  "files": [
+   "crowd/Business_Male_02.binz",
+   "crowd/Business_Male_02.json",
+   "crowd/Business_Male_02.physics.json",
+   "crowd/Business_Male_02_ao.binz",
+   "crowd/Business_Male_02_c.webp",
+   "crowd/Business_Male_02_c0.webp",
+   "crowd/Business_Male_02_k.webp",
+   "crowd/Business_Male_02_k0.webp",
+   "crowd/Business_Male_02_n.webp",
+   "crowd/Business_Male_02_n0.webp"
+  ],
+  "bytes": 559961,
+  "triangles": 8416,
+  "authors": [
+   "Microsoft"
+  ],
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox (commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9)",
+  "license": "MIT",
+  "notes": "baked by tools/crowd/bake.mjs + tools/crowd/atlas.py (mesh, poses of the walk and standing loops, colour atlas with the material slot in alpha, normal and specular tiles, hair cards; the umbrella in the mesh is generated by tools/crowd/umbrella.mjs)"
+ },
+ {
+  "id": "rocketbox_Business_Male_03",
+  "kind": "model",
+  "files": [
+   "crowd/Business_Male_03.binz",
+   "crowd/Business_Male_03.json",
+   "crowd/Business_Male_03.physics.json",
+   "crowd/Business_Male_03_ao.binz",
+   "crowd/Business_Male_03_c.webp",
+   "crowd/Business_Male_03_c0.webp",
+   "crowd/Business_Male_03_k.webp",
+   "crowd/Business_Male_03_k0.webp",
+   "crowd/Business_Male_03_n.webp",
+   "crowd/Business_Male_03_n0.webp"
+  ],
+  "bytes": 640262,
+  "triangles": 8778,
+  "authors": [
+   "Microsoft"
+  ],
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox (commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9)",
+  "license": "MIT",
+  "notes": "baked by tools/crowd/bake.mjs + tools/crowd/atlas.py (mesh, poses of the walk and standing loops, colour atlas with the material slot in alpha, normal and specular tiles, hair cards; the umbrella in the mesh is generated by tools/crowd/umbrella.mjs)"
+ },
+ {
+  "id": "rocketbox_Business_Male_06",
+  "kind": "model",
+  "files": [
+   "crowd/Business_Male_06.binz",
+   "crowd/Business_Male_06.json",
+   "crowd/Business_Male_06.physics.json",
+   "crowd/Business_Male_06_ao.binz",
+   "crowd/Business_Male_06_c.webp",
+   "crowd/Business_Male_06_c0.webp",
+   "crowd/Business_Male_06_n.webp",
+   "crowd/Business_Male_06_n0.webp"
+  ],
+  "bytes": 487062,
+  "triangles": 7918,
+  "authors": [
+   "Microsoft"
+  ],
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox (commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9)",
+  "license": "MIT",
+  "notes": "baked by tools/crowd/bake.mjs + tools/crowd/atlas.py (mesh, poses of the walk and standing loops, colour atlas with the material slot in alpha, normal and specular tiles, hair cards; the umbrella in the mesh is generated by tools/crowd/umbrella.mjs)"
+ },
+ {
+  "id": "rocketbox_Business_Female_03",
+  "kind": "model",
+  "files": [
+   "crowd/Business_Female_03.binz",
+   "crowd/Business_Female_03.json",
+   "crowd/Business_Female_03.physics.json",
+   "crowd/Business_Female_03_ao.binz",
+   "crowd/Business_Female_03_c.webp",
+   "crowd/Business_Female_03_c0.webp",
+   "crowd/Business_Female_03_k.webp",
+   "crowd/Business_Female_03_k0.webp",
+   "crowd/Business_Female_03_n.webp",
+   "crowd/Business_Female_03_n0.webp"
+  ],
+  "bytes": 606949,
+  "triangles": 9406,
+  "authors": [
+   "Microsoft"
+  ],
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox (commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9)",
+  "license": "MIT",
+  "notes": "baked by tools/crowd/bake.mjs + tools/crowd/atlas.py (mesh, poses of the walk and standing loops, colour atlas with the material slot in alpha, normal and specular tiles, hair cards; the umbrella in the mesh is generated by tools/crowd/umbrella.mjs)"
+ },
+ {
+  "id": "rocketbox_Business_Female_04",
+  "kind": "model",
+  "files": [
+   "crowd/Business_Female_04.binz",
+   "crowd/Business_Female_04.json",
+   "crowd/Business_Female_04.physics.json",
+   "crowd/Business_Female_04_ao.binz",
+   "crowd/Business_Female_04_c.webp",
+   "crowd/Business_Female_04_c0.webp",
+   "crowd/Business_Female_04_k.webp",
+   "crowd/Business_Female_04_k0.webp",
+   "crowd/Business_Female_04_n.webp",
+   "crowd/Business_Female_04_n0.webp"
+  ],
+  "bytes": 577020,
+  "triangles": 9238,
+  "authors": [
+   "Microsoft"
+  ],
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox (commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9)",
+  "license": "MIT",
+  "notes": "baked by tools/crowd/bake.mjs + tools/crowd/atlas.py (mesh, poses of the walk and standing loops, colour atlas with the material slot in alpha, normal and specular tiles, hair cards; the umbrella in the mesh is generated by tools/crowd/umbrella.mjs)"
+ },
+ {
+  "id": "crowd_index",
+  "kind": "data",
+  "files": [
+   "crowd/index.json"
+  ],
+  "bytes": 273,
+  "authors": [
+   "Neon Rain project"
+  ],
+  "source": "written by tools/crowd/bake.mjs",
+  "license": "project file (no third-party content)",
+  "notes": "the list of avatars loadAvatars() reads"
+ },
+ {
+  "id": "buildings_concrete_wall_003",
+  "kind": "texture",
+  "files": [
+   "buildings/concrete_wall_003_diff.jpg",
+   "buildings/concrete_wall_003_nor.jpg",
+   "buildings/concrete_wall_003_rough.jpg"
+  ],
+  "bytes": 361181,
+  "authors": [
+   "Dimitrios Savva",
+   "Rico Cilliers"
+  ],
+  "source": "https://polyhaven.com/a/concrete_wall_003",
+  "license": "CC0",
+  "notes": "1k JPG recompressed with ffmpeg; roughness 512 px greyscale"
+ },
+ {
+  "id": "buildings_rounded_square_tiled_wall",
+  "kind": "texture",
+  "files": [
+   "buildings/rounded_square_tiled_wall_diff.jpg",
+   "buildings/rounded_square_tiled_wall_nor.jpg",
+   "buildings/rounded_square_tiled_wall_rough.jpg"
+  ],
+  "bytes": 339901,
+  "authors": [
+   "Charlotte Baglioni"
+  ],
+  "source": "https://polyhaven.com/a/rounded_square_tiled_wall",
+  "license": "CC0",
+  "notes": "1k JPG recompressed with ffmpeg; roughness 512 px greyscale"
+ },
+ {
+  "id": "street_kit",
+  "kind": "model",
+  "files": [
+   "street/kit/L00.webp",
+   "street/kit/L01.webp",
+   "street/kit/L02.webp",
+   "street/kit/L03.webp",
+   "street/kit/L04.webp",
+   "street/kit/L05.webp",
+   "street/kit/L06.webp",
+   "street/kit/L07.webp",
+   "street/kit/L08.webp",
+   "street/kit/L09.webp",
+   "street/kit/L10.webp",
+   "street/kit/L11.webp",
+   "street/kit/L12.webp",
+   "street/kit/L13.webp",
+   "street/kit/L14.webp",
+   "street/kit/L15.webp",
+   "street/kit/L16.webp",
+   "street/kit/L17.webp",
+   "street/kit/L18.webp",
+   "street/kit/L19.webp",
+   "street/kit/L20.webp",
+   "street/kit/L21.webp",
+   "street/kit/L22.webp",
+   "street/kit/kit.binz"
+  ],
+  "bytes": 2034069,
+  "triangles": 30296,
+  "authors": [
+   "evolveduk",
+   "evan.hiltz",
+   "evgenymur",
+   "FameProductions",
+   "PT34",
+   "Cyrus_JS",
+   "Gonçalo Felício",
+   "UM JOORIN",
+   "Stuart Attenborrow",
+   "Amal Kumar",
+   "Rob Tuytel, Rico Cilliers",
+   "eye-candy.xyz",
+   "Dimitrios Savva, Rico Cilliers"
+  ],
+  "source": "https://sketchfab.com/3d-models/11acf710e6c149daa8d6fb8cdc5d087f https://sketchfab.com/3d-models/26e787f2ff2e4c0fb004c3b0210805a3 https://sketchfab.com/3d-models/2fa12ba0af5442c9af8f9bead1a7d020 https://sketchfab.com/3d-models/38531afd86434987b1a0bf5968fe001f https://sketchfab.com/3d-models/a3998ee806264420b00c245df7c46f2f https://sketchfab.com/3d-models/bad8aa4988474919be8f48920dde7e3d https://sketchfab.com/3d-models/9b9db79ae21c4e118423efae658e7fb7 https://sketchfab.com/3d-models/6f4d6343a1bd466e9472340e967a0a06 https://sketchfab.com/3d-models/8cdac192abd044988c314eeb6377a3a0 https://sketchfab.com/3d-models/ce9d029fe1c14d01b9193b2c31f7c484 https://polyhaven.com/a/fire_hydrant https://polyhaven.com/a/korean_public_payphone_01 https://polyhaven.com/a/modular_street_seating https://polyhaven.com/a/concrete_road_barrier_02 https://polyhaven.com/a/anthurium_botany_01 https://polyhaven.com/a/calathea_orbifolia_01 https://polyhaven.com/a/wood_chips https://polyhaven.com/a/concrete_floor_worn_001",
+  "license": "CC BY 4.0 (Sketchfab models) and CC0 (Poly Haven sets), per source in tools/street/kit-report.json",
+  "notes": "built by tools/street/build_kit.mjs: two levels of detail; original seat and back timber retained in the near bench; textures resized to 512 px (256 px normal/roughness/occlusion) and stacked as array layers"
+ }
+]
