@@ -1,0 +1,182 @@
+{
+  "id": "lotus-esprit-turbo-1983",
+  "frame": "loader frame: nose +X, up +Y, right +Z, metres, origin = bbox centre on the ground; selectors are glTF node and material indices of the source file",
+  "length": 4.2643,
+  "scale": 0.001,
+  "scaleNote": "the author modelled in millimetres; scale 0.001 keeps the author's real size (length 4.264 m against the factory 4.320 m)",
+  "rotation": [
+    0,
+    1.5707963267948966,
+    0
+  ],
+  "excludeNodes": [],
+  "conversion": "every material uses KHR_materials_pbrSpecularGlossiness and the file lists it as required; three.js no longer reads it, so the materials load white. Convert to metal/rough first (glTF-Transform metalRough()); colours are factors, only three small images exist (lamp lenses, badge, plate).",
+  "hasCockpit": true,
+  "wheels": [
+    {
+      "name": "FR",
+      "front": true,
+      "nodes": [
+        210,
+        298
+      ],
+      "center": [
+        1.185,
+        0.2973,
+        0.7712
+      ],
+      "radius": 0.2973,
+      "tyreWidth": 0.2024,
+      "fit": {
+        "radius": 0.3075
+      }
+    },
+    {
+      "name": "FL",
+      "front": true,
+      "nodes": [
+        168,
+        307
+      ],
+      "center": [
+        1.185,
+        0.2973,
+        -0.7689
+      ],
+      "radius": 0.2973,
+      "tyreWidth": 0.2024,
+      "fit": {
+        "radius": 0.3075
+      }
+    },
+    {
+      "name": "RR",
+      "front": false,
+      "nodes": [
+        231,
+        301
+      ],
+      "center": [
+        -1.3267,
+        0.3156,
+        0.7705
+      ],
+      "radius": 0.3145,
+      "tyreWidth": 0.257,
+      "fit": {
+        "radius": 0.3315
+      }
+    },
+    {
+      "name": "RL",
+      "front": false,
+      "nodes": [
+        189,
+        304
+      ],
+      "center": [
+        -1.3267,
+        0.3156,
+        -0.7689
+      ],
+      "radius": 0.3145,
+      "tyreWidth": 0.257,
+      "fit": {
+        "radius": 0.3315
+      }
+    }
+  ],
+  "wheelNote": "each wheel is one group node (tyre, BBS rim, five bolts, cap) plus a separate cap badge node; all spin. No brake parts are modelled. No baked steer. Front 195-section and rear 235-section tyres differ in diameter as on the real car, so the rear axle sits 18 mm higher.",
+  "paintMaterials": [
+    3
+  ],
+  "paintMetalness": 0.5,
+  "roughnessFloor": {
+    "materials": [
+      3
+    ],
+    "paint": 0.5,
+    "metal": 0.5
+  },
+  "paintNote": "material 3 \"12_-_Car_Paint\" is a plain factor colour (1.000, 0.057, 0.000) with no texture; a recolour is clean. It also covers mirrors, spoilers, bumpers, fuel caps and the headlamp pods.",
+  "glassNodes": [
+    41,
+    77,
+    81,
+    95,
+    266
+  ],
+  "eye": [
+    -0.1,
+    0.88,
+    0.4
+  ],
+  "eyeNote": "right-hand drive. Estimated from geometry, not from a render: driver seat (mesh node 102) spans x -0.449..0.321, z 0.141..0.674, top y 0.935; steering wheel (mesh node 253) centre [0.450, 0.745, 0.375]; roof y 1.096.",
+  "headlamps": [
+    [
+      1.80515915,
+      0.47311924,
+      -0.60694898
+    ],
+    [
+      1.80515963,
+      0.47312001,
+      0.61085466
+    ]
+  ],
+  "headlampNote": "R1997: complete authored pods rotate around the adjusted pivot recorded in popupHeadlamps; this replaces the original source hinge position to clear the lower lens edges. Closed geometry remains unchanged; a small rear gap is visible when raised.",
+  "lamps": [
+    {
+      "nodes": [
+        5,
+        11
+      ],
+      "kind": "head",
+      "color": 16772548,
+      "intensity": 1.5
+    },
+    {
+      "nodes": [
+        158
+      ],
+      "kind": "popup-head",
+      "color": 16772548,
+      "intensity": 3.3600000000000003
+    },
+    {
+      "nodes": [
+        63
+      ],
+      "kind": "brake",
+      "color": 16720656,
+      "intensity": 0.55
+    },
+    {
+      "nodes": [
+        110
+      ],
+      "kind": "reverse",
+      "color": 16772570,
+      "intensity": 1.1
+    }
+  ],
+  "nodeMatrices": {},
+  "popupHeadlamps": {
+    "nodes": [
+      153,
+      156
+    ],
+    "pivot": [
+      1.6372,
+      0.6173,
+      0.00195283
+    ],
+    "angle": 0.7801621756414654
+  },
+  "garageAlbedoLift": {
+    "amount": 0.05,
+    "materials": [
+      "Lotus patterned tyre"
+    ]
+  }
+}
