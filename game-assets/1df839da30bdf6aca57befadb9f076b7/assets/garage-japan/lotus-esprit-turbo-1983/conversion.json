@@ -1,0 +1,1239 @@
+{
+  "id": "lotus-esprit-turbo-1983",
+  "source": "imports/sources/objaverse/886bcf8ce52f46e3b36115e01319ec44/source.glb",
+  "sourceBytes": 14081904,
+  "outputBytes": 14897820,
+  "triangles": 344950,
+  "textures": 9,
+  "meshSplits": [],
+  "materialRegions": [],
+  "simplification": [],
+  "textureReport": [
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        256,
+        256
+      ],
+      "outputSize": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        512
+      ],
+      "outputSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "transformations": "source geometry retained,source node poses corrected and specified background nodes excluded,moving parts separated with their original UVs,colour and scalar textures capped at 2048 and encoded WebP quality 92,meshopt compression,recorded material corrections applied,complete wheel assemblies fitted to recorded tyre diameters, widths and axle tracks at runtime Adds per-vertex cabin ambient occlusion only to the selected interior meshes; existing geometry, normals, UVs, materials, textures, instruments and headlamp pods remain unchanged. Adds ambientCG Leather037 normal detail to the selected cream cabin surfaces using an additional metre-scaled UV channel. Original triangle geometry, normals, UV0, cabin occlusion, base colour, roughness, instruments and other materials are retained. Replaces only the four tyre meshes with the licensed Equip03 tyre already used on the Hakosuka, fitted to the existing Lotus bead, sidewall profile and outer bounds. Original wheel rims, bolts, badges, adapter and all non-tyre geometry are retained; all donor bitmap payloads are unchanged.",
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ],
+  "materialPatch": {
+    "recipe": "09-neon-rain/development/japan-rebuild-20261215/tools/r1452-lotus-glass.json",
+    "inputPackedSha256": "c9b83b280959556ca5c8501a3d564fefdbe132cb90d0a235dd80c3f895a3e333",
+    "packedSha256": "af1d8770b3878e45e015f582604440c9063e1f665e1838cca2304e4f6747e294",
+    "decodedSha256": "c46cfcd81562fc6dc48a18b3ac6cd81ef4eb78c64207e86955b1c3d23f8ee6d7",
+    "outputBytes": 2743264,
+    "packedBytes": 1627756,
+    "binaryChunksUnchanged": true,
+    "otherJsonAndMaterialsUnchanged": true,
+    "materialEdits": [
+      {
+        "material": 6,
+        "name": "glass",
+        "baseColor": [
+          0,
+          0,
+          0,
+          0.63
+        ]
+      }
+    ]
+  },
+  "popupHeadlampPatch": {
+    "inputSha256": "af1d8770b3878e45e015f582604440c9063e1f665e1838cca2304e4f6747e294",
+    "outputSha256": "253da28ff7494efcad5d968d8a9c54424011684c90b4ea74899e9fa022a35e89",
+    "originalBinaryPrefixUnchanged": true,
+    "geometryAndNodeTransformsUnchanged": true,
+    "triangles": 338294,
+    "blackFascia": {
+      "left": {
+        "triangles": 102,
+        "areaM2": 0.04766983251236422,
+        "bounds": {
+          "min": [
+            1.7216086842374796,
+            0.3735053639840813,
+            -0.7088213004133805
+          ],
+          "max": [
+            1.8761732015273114,
+            0.5534880436971994,
+            -0.33046861572152114
+          ]
+        }
+      },
+      "right": {
+        "triangles": 102,
+        "areaM2": 0.04766983251236419,
+        "bounds": {
+          "min": [
+            1.7216089943735362,
+            0.3735058687857473,
+            0.33437438083173826
+          ],
+          "max": [
+            1.8761736820209534,
+            0.553488384630924,
+            0.7127270043475658
+          ]
+        }
+      }
+    },
+    "sourceBlack": {
+      "name": "black",
+      "extras": {
+        "sourceMaterial": 4
+      },
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.0036992896451196002,
+          0.0036992896451196002,
+          0.0036992896451196002,
+          1
+        ],
+        "roughnessFactor": 0.5,
+        "metallicFactor": 0
+      },
+      "extensions": {
+        "KHR_materials_ior": {
+          "ior": 1000
+        },
+        "KHR_materials_specular": {
+          "specularColorFactor": [
+            0.05,
+            0.05,
+            0.05
+          ]
+        }
+      }
+    },
+    "lensComponents": [
+      {
+        "triangles": 15,
+        "closedBounds": {
+          "min": [
+            1.748313401263252,
+            0.4153379642577799,
+            -0.518427481359372
+          ],
+          "max": [
+            1.8567360523680778,
+            0.5268134443407181,
+            -0.36117871059597606
+          ]
+        },
+        "originalOpenedBounds": {
+          "min": [
+            1.8567579762525181,
+            0.5118740862933436,
+            -0.518427481359372
+          ],
+          "max": [
+            1.8583208243170246,
+            0.6673747173378413,
+            -0.36117871059597606
+          ]
+        },
+        "correctedOpenedBounds": {
+          "min": [
+            1.8567846998246225,
+            0.5519020691119408,
+            -0.518427481359372
+          ],
+          "max": [
+            1.858347547889129,
+            0.7074027001564385,
+            -0.36117871059597606
+          ]
+        }
+      },
+      {
+        "triangles": 15,
+        "closedBounds": {
+          "min": [
+            1.7536399624372472,
+            0.42089401007631866,
+            -0.6802356562901651
+          ],
+          "max": [
+            1.8566500733946338,
+            0.525402237444347,
+            -0.5336672664274449
+          ]
+        },
+        "originalOpenedBounds": {
+          "min": [
+            1.8566836763946886,
+            0.5196304347012698,
+            -0.6802356562901651
+          ],
+          "max": [
+            1.8592345057040798,
+            0.6662507160145911,
+            -0.5336672664274449
+          ]
+        },
+        "correctedOpenedBounds": {
+          "min": [
+            1.8567103999667929,
+            0.5596584175198669,
+            -0.6802356562901651
+          ],
+          "max": [
+            1.8592612292761843,
+            0.7062786988331883,
+            -0.5336672664274449
+          ]
+        }
+      },
+      {
+        "triangles": 15,
+        "closedBounds": {
+          "min": [
+            1.7483137611488069,
+            0.4153385483383228,
+            0.36508441398142755
+          ],
+          "max": [
+            1.856736389011913,
+            0.5268139907008356,
+            0.5223331423542045
+          ]
+        },
+        "originalOpenedBounds": {
+          "min": [
+            1.8567578486542309,
+            0.5118747545990792,
+            0.36508441398142755
+          ],
+          "max": [
+            1.8583206518620636,
+            0.6673753424838158,
+            0.5223331423542045
+          ]
+        },
+        "correctedOpenedBounds": {
+          "min": [
+            1.8567845722263352,
+            0.5519027374176764,
+            0.36508441398142755
+          ],
+          "max": [
+            1.858347375434168,
+            0.707403325302413,
+            0.5223331423542045
+          ]
+        }
+      },
+      {
+        "triangles": 15,
+        "closedBounds": {
+          "min": [
+            1.7536404545675306,
+            0.4208947715973659,
+            0.5375729242618603
+          ],
+          "max": [
+            1.8566505412983787,
+            0.5254030340219478,
+            0.6841413534006836
+          ]
+        },
+        "originalOpenedBounds": {
+          "min": [
+            1.8566834447648375,
+            0.5196313060346667,
+            0.5375729242618603
+          ],
+          "max": [
+            1.8592343236824291,
+            0.6662516274597434,
+            0.6841413534006836
+          ]
+        },
+        "correctedOpenedBounds": {
+          "min": [
+            1.8567101683369418,
+            0.5596592888532639,
+            0.5375729242618603
+          ],
+          "max": [
+            1.8592610472545334,
+            0.7062796102783406,
+            0.6841413534006836
+          ]
+        }
+      }
+    ],
+    "donor": {
+      "id": "bmw-m3-e30",
+      "sourceMaterial": 9,
+      "uvBounds": {
+        "min": [
+          0.19121080338750285,
+          0.3689784084840162
+        ],
+        "max": [
+          0.5130693522545204,
+          0.6888990615701533
+        ]
+      },
+      "image": "bmw-lens-normal.webp",
+      "imageSha256": "b47d8146143c0668ab75d075254c43d6c3b8a8ae4f095e95bfdf6f37947b47a0",
+      "normalScale": 1,
+      "sourceTriangles": 288,
+      "packageSha256": "acff80fa26df3c2d758c4cac39e5f17f539865b0e49fa6b4b3b085f377cae9b8",
+      "author": "Martin Trafas",
+      "license": "CC BY 4.0"
+    },
+    "pivot": {
+      "before": [
+        1.68586475,
+        0.59725351,
+        0.00195283
+      ],
+      "after": [
+        1.6372,
+        0.6173,
+        0.00195283
+      ],
+      "angle": 0.7801621756414654
+    },
+    "bake": {
+      "donorOriginalSize": [
+        2048,
+        2048
+      ],
+      "donorPixelBox": [
+        391.59972533760583,
+        755.6677805752652,
+        1050.7660334172579,
+        1410.865278095674
+      ],
+      "outputSize": [
+        512,
+        512
+      ],
+      "normalDataLinear": true,
+      "normalVectorsRenormalized": true,
+      "emissionStoredAsSRGB": true,
+      "normalization": 1.12,
+      "adapterIntensity": 3.3600000000000003,
+      "linearCentre": 0.9999374497631781,
+      "linearCorner": 0.10714286727927137,
+      "formula": "(exp(-(r/0.33)^2) + 0.12) / 1.12; runtime intensity 3 * 1.12"
+    },
+    "outputBytes": 3075984,
+    "packedBytes": 1961665,
+    "rendered": false,
+    "visualAccepted": false,
+    "aaaPassed": false
+  },
+  "cabinOcclusion": {
+    "attribute": "_CABIN_OCCLUSION",
+    "nodes": [
+      53,
+      100,
+      102,
+      122,
+      255,
+      260,
+      264,
+      276,
+      253,
+      278,
+      280
+    ],
+    "vertices": 17966,
+    "samples": 64,
+    "inset": 0.2,
+    "offsetMetres": 0.005,
+    "weighting": "binary cosine-weighted hemisphere, averaged over incident nondegenerate faces",
+    "occluders": "all source opaque triangles, two-sided, no ground or distance falloff",
+    "sourceSha256": "253da28ff7494efcad5d968d8a9c54424011684c90b4ea74899e9fa022a35e89",
+    "perNodeBounce": [
+      {
+        "node": 53,
+        "bounce": 0.12
+      },
+      {
+        "node": 100,
+        "bounce": 0.12
+      },
+      {
+        "node": 102,
+        "bounce": 0.12
+      },
+      {
+        "node": 122,
+        "bounce": 0.12
+      },
+      {
+        "node": 255,
+        "bounce": 0.12
+      },
+      {
+        "node": 260,
+        "bounce": 0.12
+      },
+      {
+        "node": 264,
+        "bounce": 0.12
+      },
+      {
+        "node": 276,
+        "bounce": 0.12
+      },
+      {
+        "node": 253,
+        "bounce": 0.3
+      },
+      {
+        "node": 278,
+        "bounce": 0.12
+      },
+      {
+        "node": 280,
+        "bounce": 0.12
+      }
+    ],
+    "vertexLayout": "Existing values repeated at UV chart boundaries; no rebake."
+  },
+  "packedBytes": 12196409,
+  "packedSha256": "3250fedb8938f02a8b621494ce4ccd64e39511b239d0a2d8e236c5239e44c1bc",
+  "cabinGrain": {
+    "nodes": [
+      53,
+      100,
+      102,
+      122,
+      255,
+      260,
+      264,
+      276,
+      278,
+      280
+    ],
+    "sourceSha256": "12823f76f55295bf3eab78bde31a8cf095cbfd94b5290f159749e31bbe23c78f",
+    "tileMetres": 0.26,
+    "normalScale": 0.45,
+    "textureReport": {
+      "size": [
+        512,
+        512
+      ],
+      "normalRenormalized": true,
+      "roughnessUnchanged": true
+    },
+    "uv": "Additional TEXCOORD_1 projections along the nearest of 26 fixed directions in vehicle orientation with distances in metres; split chart boundaries preserve source triangle positions, normals, UV0 and cabin occlusion.",
+    "source": [
+      {
+        "name": "Leather037_1K-JPG_NormalGL.jpg",
+        "sha256": "b0684254670e067d88fa89d04b1dabb832e4652246c7e3878604c713eecd50f7"
+      }
+    ],
+    "textureBytes": {
+      "normal": 487332
+    },
+    "sourceOcclusionVertices": 14720
+  },
+  "tyreReplacement": {
+    "sourceModel": "89e3c9df7e29a3656119fcc75397ce6ac6c23b6c8dec88a58b3b8eea0f3770f7",
+    "sourceAdapter": "f8375b3014eb2a47d1e0d60164616930e6cbc20e60342defb959b7d35a121e65",
+    "donorModel": "5d7ca1bfc5efdc56e7c57faf49469b91c238653a7b0a279ce30fa7f37d668aaa",
+    "donorSourceNode": 10002,
+    "donorSourceMaterial": 20020,
+    "donorImages": [
+      "96ff6f789bbbeebbfa94861a2491da93f45dc8640fe729f9f10c82d3b24a8c5f",
+      "9202ac85463de6c9c75c7cfa1c1389a2bbf974db29cf6d9a329b8b41b3fc5a55",
+      "8957b8a9b81a1670e1009f7d61b816521aa5757437be176eff3ddf5cfcc76614"
+    ],
+    "originalImages": [
+      "133de4cbde6ebc93b07486b74270fb968379de0fd157fad80819f5423429a224",
+      "2cd8f7cd5416a849f6dc7ce8d9bb11fec9246c4201b1d97b8e99fb096c94be32",
+      "67451639545f4c254b8f8d29db832bd401615cf9351ac1ac0900da2b34e02d39",
+      "8e3ec5014e302acda5cf0da09130221d85e89404440af8730b8709e1169669ce",
+      "5b7d76d943d055b81d2abb5077100bfa959f47e28b809b14356ac53b61c57fd1",
+      "0a5920f31a150652cba636d2aca9fa01a7c06681a5062614c2623c2e814d9e4f"
+    ],
+    "outputImages": [
+      "133de4cbde6ebc93b07486b74270fb968379de0fd157fad80819f5423429a224",
+      "2cd8f7cd5416a849f6dc7ce8d9bb11fec9246c4201b1d97b8e99fb096c94be32",
+      "67451639545f4c254b8f8d29db832bd401615cf9351ac1ac0900da2b34e02d39",
+      "8e3ec5014e302acda5cf0da09130221d85e89404440af8730b8709e1169669ce",
+      "5b7d76d943d055b81d2abb5077100bfa959f47e28b809b14356ac53b61c57fd1",
+      "0a5920f31a150652cba636d2aca9fa01a7c06681a5062614c2623c2e814d9e4f",
+      "96ff6f789bbbeebbfa94861a2491da93f45dc8640fe729f9f10c82d3b24a8c5f",
+      "9202ac85463de6c9c75c7cfa1c1389a2bbf974db29cf6d9a329b8b41b3fc5a55",
+      "8957b8a9b81a1670e1009f7d61b816521aa5757437be176eff3ddf5cfcc76614"
+    ],
+    "fits": [
+      {
+        "wheel": 0,
+        "sourceNode": 230,
+        "sourceBounds": {
+          "min": [
+            0.8726763927042483,
+            0.0003130381107330771,
+            0.6673540553289109
+          ],
+          "max": [
+            1.4673519298136233,
+            0.5949885752201081,
+            0.8697655139726946
+          ]
+        },
+        "innerRadius": 0.1978799848441478,
+        "outerRadius": 0.2973807916132239,
+        "targetProfile": [
+          [
+            0.1978799848441478,
+            0.07714067111677603
+          ],
+          [
+            0.19789778425238796,
+            0.0834926849718216
+          ],
+          [
+            0.19823174522407483,
+            0.08759427106107975
+          ],
+          [
+            0.19882411202938283,
+            0.09009877938106914
+          ],
+          [
+            0.20229565062195237,
+            0.09837454600364293
+          ],
+          [
+            0.20317600554787688,
+            0.09986273210682506
+          ],
+          [
+            0.20430378944422548,
+            0.10073386543551699
+          ],
+          [
+            0.20559327090605997,
+            0.10116943209986307
+          ],
+          [
+            0.20688088839457539,
+            0.10120572932189187
+          ],
+          [
+            0.2069166712049103,
+            0.10120572932189187
+          ],
+          [
+            0.2548891635316084,
+            0.0994997598865367
+          ],
+          [
+            0.2621783108926976,
+            0.09920938211030605
+          ],
+          [
+            0.2678761655200278,
+            0.09873751822393129
+          ],
+          [
+            0.27233376490639666,
+            0.09815676267146989
+          ],
+          [
+            0.27584981311361867,
+            0.097503412674951
+          ],
+          [
+            0.27877792714291694,
+            0.09685006267843199
+          ],
+          [
+            0.28127382369780435,
+            0.09612411823785538
+          ],
+          [
+            0.28348110071559907,
+            0.09532557935322106
+          ],
+          [
+            0.2855857136860544,
+            0.09441814880250021
+          ],
+          [
+            0.28772943123627853,
+            0.09336552936366405
+          ],
+          [
+            0.28984627165063465,
+            0.09224031548077027
+          ],
+          [
+            0.2918617036085277,
+            0.0911151015978765
+          ],
+          [
+            0.29370804635180425,
+            0.09006248215904034
+          ],
+          [
+            0.2947264149530428,
+            0.08846540438977168
+          ],
+          [
+            0.29735221877268186,
+            0.0840371433022542
+          ],
+          [
+            0.2973522187726819,
+            0.08403714330225409
+          ],
+          [
+            0.2973733293589879,
+            0.04664193030704955
+          ],
+          [
+            0.2973807916132239,
+            0.012050677713572377
+          ]
+        ],
+        "boundsCorrection": [
+          0.9998561195961694,
+          0.999855868104748,
+          1.0000711450192676
+        ],
+        "reversedLocalWinding": false,
+        "triangles": 16384
+      },
+      {
+        "wheel": 1,
+        "sourceNode": 170,
+        "sourceBounds": {
+          "min": [
+            0.8726763927042483,
+            0.00031303811073302157,
+            -0.8727800999445267
+          ],
+          "max": [
+            1.4673519298136233,
+            0.5949885752201081,
+            -0.6703686413007429
+          ]
+        },
+        "innerRadius": 0.1978799848441479,
+        "outerRadius": 0.29738079161322395,
+        "targetProfile": [
+          [
+            0.1978799848441479,
+            0.07714067111677603
+          ],
+          [
+            0.19789778425238802,
+            0.0834926849718216
+          ],
+          [
+            0.19823174522407483,
+            0.08759427106107975
+          ],
+          [
+            0.19882411202938285,
+            0.09009877938106914
+          ],
+          [
+            0.20229565062195248,
+            0.09837454600364293
+          ],
+          [
+            0.20317600554787693,
+            0.09986273210682506
+          ],
+          [
+            0.20430378944422548,
+            0.10073386543551699
+          ],
+          [
+            0.20559327090606017,
+            0.10116943209986307
+          ],
+          [
+            0.20688088839457544,
+            0.10120572932189187
+          ],
+          [
+            0.20691667120491034,
+            0.10120572932189187
+          ],
+          [
+            0.2548891635316084,
+            0.0994997598865367
+          ],
+          [
+            0.2621783108926976,
+            0.09920938211030605
+          ],
+          [
+            0.26787616552002785,
+            0.09873751822393129
+          ],
+          [
+            0.27233376490639677,
+            0.09815676267146989
+          ],
+          [
+            0.2758498131136188,
+            0.097503412674951
+          ],
+          [
+            0.27877792714291694,
+            0.09685006267843199
+          ],
+          [
+            0.2812738236978044,
+            0.09612411823785538
+          ],
+          [
+            0.2834811007155991,
+            0.09532557935322106
+          ],
+          [
+            0.2855857136860544,
+            0.09441814880250021
+          ],
+          [
+            0.28772943123627853,
+            0.09336552936366405
+          ],
+          [
+            0.28984627165063465,
+            0.09224031548077027
+          ],
+          [
+            0.2918617036085277,
+            0.0911151015978765
+          ],
+          [
+            0.29370804635180436,
+            0.09006248215904034
+          ],
+          [
+            0.2947264149530429,
+            0.08846540438977168
+          ],
+          [
+            0.2973522187726819,
+            0.0840371433022542
+          ],
+          [
+            0.297352218772682,
+            0.08403714330225409
+          ],
+          [
+            0.29737332935898797,
+            0.04664193030704955
+          ],
+          [
+            0.29738079161322395,
+            0.012050677713572377
+          ]
+        ],
+        "boundsCorrection": [
+          0.9998561195961692,
+          0.9998558681047476,
+          1.0000711450192676
+        ],
+        "reversedLocalWinding": false,
+        "triangles": 16384
+      },
+      {
+        "wheel": 2,
+        "sourceNode": 251,
+        "sourceBounds": {
+          "min": [
+            -1.6561554457366072,
+            0.0014049057245648089,
+            0.6393269246091661
+          ],
+          "max": [
+            -1.0272036798656408,
+            0.6303566715955311,
+            0.8963243669519613
+          ]
+        },
+        "innerRadius": 0.1997234899960456,
+        "outerRadius": 0.31474128091550513,
+        "targetProfile": [
+          [
+            0.1997234899960456,
+            0.1147169478050426
+          ],
+          [
+            0.2000396952735166,
+            0.11932366870744537
+          ],
+          [
+            0.20120272241466117,
+            0.1217038078403535
+          ],
+          [
+            0.20370979258432861,
+            0.12277870938424751
+          ],
+          [
+            0.21471918601047335,
+            0.12435267235923508
+          ],
+          [
+            0.22295234365569722,
+            0.1254659632439824
+          ],
+          [
+            0.2320195079994723,
+            0.12661764346958315
+          ],
+          [
+            0.24116564407599664,
+            0.12757737699091698
+          ],
+          [
+            0.24961391518682352,
+            0.12819160644457073
+          ],
+          [
+            0.2573842897653827,
+            0.1284987211713976
+          ],
+          [
+            0.25742932242739547,
+            0.1284987211713976
+          ],
+          [
+            0.26452176516326176,
+            0.12846033183054417
+          ],
+          [
+            0.2709103868647871,
+            0.12819160644457073
+          ],
+          [
+            0.27660245536633166,
+            0.12773093435433047
+          ],
+          [
+            0.2816122720098166,
+            0.1270399262189701
+          ],
+          [
+            0.2859488186424596,
+            0.12619536072019621
+          ],
+          [
+            0.2896520543473874,
+            0.1252356271988624
+          ],
+          [
+            0.2927099824346046,
+            0.1241991149958217
+          ],
+          [
+            0.30434109695019695,
+            0.119707562115979
+          ],
+          [
+            0.3043410969501972,
+            0.11970756211597888
+          ],
+          [
+            0.3118200305767567,
+            0.11264392339896134
+          ],
+          [
+            0.3127359976144723,
+            0.1116841898776274
+          ],
+          [
+            0.3135709282051784,
+            0.06852497342324138
+          ],
+          [
+            0.31474128091550513,
+            0.0063342412408038395
+          ]
+        ],
+        "boundsCorrection": [
+          0.9991576395430816,
+          0.9991573650588684,
+          1.0001832777078306
+        ],
+        "reversedLocalWinding": false,
+        "triangles": 16384
+      },
+      {
+        "wheel": 3,
+        "sourceNode": 194,
+        "sourceBounds": {
+          "min": [
+            -1.6561554457366074,
+            0.0014049057245647534,
+            -0.9000730998048965
+          ],
+          "max": [
+            -1.027203679865641,
+            0.6303566715955312,
+            -0.6430756574621013
+          ]
+        },
+        "innerRadius": 0.19972348999604567,
+        "outerRadius": 0.3147412809155052,
+        "targetProfile": [
+          [
+            0.19972348999604567,
+            0.1147169478050426
+          ],
+          [
+            0.20003969527351664,
+            0.11932366870744537
+          ],
+          [
+            0.20120272241466128,
+            0.1217038078403535
+          ],
+          [
+            0.20370979258432867,
+            0.12277870938424751
+          ],
+          [
+            0.21471918601047343,
+            0.12435267235923508
+          ],
+          [
+            0.22295234365569733,
+            0.1254659632439824
+          ],
+          [
+            0.2320195079994723,
+            0.12661764346958315
+          ],
+          [
+            0.24116564407599683,
+            0.1275773769909171
+          ],
+          [
+            0.24961391518682352,
+            0.12819160644457084
+          ],
+          [
+            0.2573842897653828,
+            0.1284987211713976
+          ],
+          [
+            0.25742932242739547,
+            0.1284987211713976
+          ],
+          [
+            0.26452176516326176,
+            0.12846033183054428
+          ],
+          [
+            0.2709103868647871,
+            0.12819160644457084
+          ],
+          [
+            0.27660245536633166,
+            0.12773093435433047
+          ],
+          [
+            0.2816122720098166,
+            0.1270399262189701
+          ],
+          [
+            0.2859488186424595,
+            0.12619536072019621
+          ],
+          [
+            0.2896520543473874,
+            0.12523562719886228
+          ],
+          [
+            0.29270998243460467,
+            0.1241991149958217
+          ],
+          [
+            0.3043410969501972,
+            0.119707562115979
+          ],
+          [
+            0.31182003057675667,
+            0.11264392339896134
+          ],
+          [
+            0.3127359976144723,
+            0.1116841898776274
+          ],
+          [
+            0.31357092820517846,
+            0.06852497342324138
+          ],
+          [
+            0.3147412809155052,
+            0.0063342412408038395
+          ]
+        ],
+        "boundsCorrection": [
+          0.9991576395430816,
+          0.9991573650588687,
+          1.00018327770783
+        ],
+        "reversedLocalWinding": false,
+        "triangles": 16384
+      }
+    ],
+    "retainedMeshes": 123,
+    "indexStorageChanges": [],
+    "maximumMatrixDifference": 0,
+    "maximumWheelCentreDifference": 0,
+    "maximumTyreBoundsDifference": 4.198782099784637e-9,
+    "originalBinaryPrefixPreserved": true,
+    "originalGltfTablesPreserved": true,
+    "geometryPassed": true,
+    "bitmapPlaceholdersUsed": true,
+    "visualAcceptancePending": true,
+    "installed": false,
+    "aaaPassed": false
+  },
+  "normalPatch": {
+    "recipe": "tools/harden-lotus-rear-quarter.mjs",
+    "plan": "09-neon-rain/development/japan-rebuild-20261215/imports/R2225-lotus-normal-patch.json",
+    "passed": true,
+    "inputPackedSha256": "3250fedb8938f02a8b621494ce4ccd64e39511b239d0a2d8e236c5239e44c1bc",
+    "packedSha256": "fdc83f6eb0c609ff282a872a3685cb5c7c9f826fee45e410a2d65fa4d8757d6a",
+    "sourceNode": 67,
+    "triangles": [
+      199,
+      200,
+      204,
+      676,
+      677,
+      678,
+      683,
+      684,
+      685,
+      686,
+      2571,
+      2573,
+      2575,
+      2580,
+      2581,
+      2757,
+      2758,
+      2759,
+      2761,
+      2763
+    ],
+    "selectedVertices": [
+      137,
+      138,
+      141,
+      144,
+      146,
+      441,
+      3160,
+      3165,
+      3169,
+      3276,
+      3279,
+      3280
+    ],
+    "originalVertices": 5790,
+    "addedVertices": 12,
+    "changedCorners": 30,
+    "triangleCount": 4378,
+    "changes": [
+      {
+        "source": 137,
+        "created": 5790,
+        "corners": 2,
+        "normal": [
+          -0.154502060050865,
+          0.24982125793035231,
+          -0.9558862131687722
+        ],
+        "degrees": 22.409619314797098
+      },
+      {
+        "source": 138,
+        "created": 5791,
+        "corners": 2,
+        "normal": [
+          -0.1598706106142929,
+          0.24995497083149662,
+          -0.9549680101544967
+        ],
+        "degrees": 25.167145690361
+      },
+      {
+        "source": 141,
+        "created": 5792,
+        "corners": 4,
+        "normal": [
+          -0.14001108886919744,
+          0.28383572653414274,
+          -0.948595896752931
+        ],
+        "degrees": 26.05307129808331
+      },
+      {
+        "source": 144,
+        "created": 5793,
+        "corners": 3,
+        "normal": [
+          -0.13984880384082793,
+          0.32465235734418263,
+          -0.9354374158302386
+        ],
+        "degrees": 28.98815828747052
+      },
+      {
+        "source": 146,
+        "created": 5794,
+        "corners": 3,
+        "normal": [
+          -0.11964187567047989,
+          0.3294672147623474,
+          -0.9365560186036874
+        ],
+        "degrees": 32.66572183212044
+      },
+      {
+        "source": 441,
+        "created": 5795,
+        "corners": 1,
+        "normal": [
+          0.06626631980037798,
+          0.18644549511315434,
+          -0.9802279593095294
+        ],
+        "degrees": 25.126100029707036
+      },
+      {
+        "source": 3160,
+        "created": 5796,
+        "corners": 4,
+        "normal": [
+          -0.14001063302336064,
+          0.2838364050227746,
+          0.9485957610194898
+        ],
+        "degrees": 26.05307129808334
+      },
+      {
+        "source": 3165,
+        "created": 5797,
+        "corners": 2,
+        "normal": [
+          -0.15987015170634145,
+          0.2499556538778324,
+          0.9549679081979126
+        ],
+        "degrees": 25.16714569036093
+      },
+      {
+        "source": 3169,
+        "created": 5798,
+        "corners": 2,
+        "normal": [
+          -0.1545016007016717,
+          0.2498219416334364,
+          0.9558861087279806
+        ],
+        "degrees": 22.40961931479713
+      },
+      {
+        "source": 3276,
+        "created": 5799,
+        "corners": 3,
+        "normal": [
+          -0.11964142561039011,
+          0.3294678846393715,
+          0.936555840443682
+        ],
+        "degrees": 32.66572183212055
+      },
+      {
+        "source": 3279,
+        "created": 5800,
+        "corners": 1,
+        "normal": [
+          0.06626679084694312,
+          0.18644619622678285,
+          0.9802277941088037
+        ],
+        "degrees": 25.1261000297078
+      },
+      {
+        "source": 3280,
+        "created": 5801,
+        "corners": 3,
+        "normal": [
+          -0.13984835431828008,
+          0.32465302642112537,
+          0.9354372508244864
+        ],
+        "degrees": 28.988158287470483
+      }
+    ],
+    "coordinateFrame": "LicensedCarModel.body metres",
+    "originalBinaryPrefixUnchanged": true,
+    "geometryUvsMaterialsOtherMeshesUnchanged": true,
+    "normalsOutsideSelectedCornersUnchanged": true,
+    "adapterUnchanged": true,
+    "outputBytes": 14897820,
+    "packedBytes": 12252391,
+    "appendedBytes": 119100,
+    "method": "Area-weighted side-panel normals at the selected lower crease corners; duplicate vertices preserve adjoining step normals.",
+    "visualAccepted": false,
+    "aaaPassed": false
+  }
+}
