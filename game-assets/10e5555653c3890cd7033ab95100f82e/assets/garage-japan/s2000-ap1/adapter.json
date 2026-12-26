@@ -1,0 +1,125 @@
+{
+  "id": "s2000-ap1",
+  "length": 4.135,
+  "scale": 0.48803958,
+  "rotation": [
+    0,
+    1.5707963267948966,
+    0
+  ],
+  "anchorOrigin": "source",
+  "paintMaterials": [
+    "PaintBase"
+  ],
+  "glassNodes": [
+    91
+  ],
+  "eye": [
+    -0.45,
+    1.07,
+    0.3628
+  ],
+  "headlamps": [
+    [
+      1.936,
+      0.623,
+      -0.569
+    ],
+    [
+      1.936,
+      0.623,
+      0.569
+    ]
+  ],
+  "hasCockpit": true,
+  "wheels": [
+    {
+      "nodes": [
+        35,
+        36,
+        37
+      ],
+      "fixedNodes": [
+        38
+      ],
+      "front": true,
+      "center": [
+        1.2689,
+        0.3196,
+        -0.7088
+      ],
+      "radius": 0.3234,
+      "fit": {
+        "radius": 0.315,
+        "z": -0.735
+      }
+    },
+    {
+      "nodes": [
+        42,
+        43,
+        44
+      ],
+      "fixedNodes": [
+        45
+      ],
+      "front": true,
+      "center": [
+        1.2689,
+        0.3196,
+        0.7088
+      ],
+      "radius": 0.3234,
+      "fit": {
+        "radius": 0.315,
+        "z": 0.735
+      }
+    },
+    {
+      "nodes": [
+        49,
+        50,
+        51
+      ],
+      "fixedNodes": [
+        52
+      ],
+      "front": false,
+      "center": [
+        -1.1379,
+        0.3196,
+        -0.7215
+      ],
+      "radius": 0.3234,
+      "fit": {
+        "radius": 0.315,
+        "z": -0.755
+      }
+    },
+    {
+      "nodes": [
+        56,
+        57,
+        58
+      ],
+      "fixedNodes": [
+        59
+      ],
+      "front": false,
+      "center": [
+        -1.1379,
+        0.3196,
+        0.7215
+      ],
+      "radius": 0.3234,
+      "fit": {
+        "radius": 0.315,
+        "z": 0.755
+      }
+    }
+  ],
+  "lamps": [],
+  "nodeMatrices": {},
+  "excludeNodes": [],
+  "driverModel": "driver.glbz"
+}
