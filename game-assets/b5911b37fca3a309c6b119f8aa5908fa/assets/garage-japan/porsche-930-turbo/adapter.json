@@ -8,7 +8,10 @@
     1.5707963267948966,
     0
   ],
-  "excludeNodes": [],
+  "excludeNodes": [
+    6,
+    80
+  ],
   "nodeMatrices": {},
   "wheels": [
     {
@@ -255,7 +258,7 @@
       "lamp": {
         "kind": "brake",
         "color": 16721936,
-        "intensity": 0.5
+        "intensity": 8
       }
     },
     {
@@ -273,7 +276,7 @@
       "lamp": {
         "kind": "brake",
         "color": 16721936,
-        "intensity": 0.5
+        "intensity": 8
       }
     },
     {
@@ -291,7 +294,7 @@
       "lamp": {
         "kind": "brake",
         "color": 16721936,
-        "intensity": 0.5
+        "intensity": 18
       }
     },
     {
@@ -309,7 +312,7 @@
       "lamp": {
         "kind": "brake",
         "color": 16721936,
-        "intensity": 0.5
+        "intensity": 18
       }
     }
   ],
@@ -321,5 +324,6 @@
     "materials": [
       "930_tire"
     ]
-  }
+  },
+  "plateNote": "The original German front/rear plate meshes (preserved source nodes 6 and 80) are replaced at runtime by measured 330 × 165 mm Japanese registration. The original holders, BRD sticker, turbo badge, body and lamps are retained."
 }
