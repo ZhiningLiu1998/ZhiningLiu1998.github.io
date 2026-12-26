@@ -1,0 +1,372 @@
+{
+  "id": "ford-sierra-rs500-cosworth-1987",
+  "source": "imports/sources/texverse/4ce93fca01c2461fa27a6dcab7b01aaf/source.glb",
+  "sourceBytes": 47448752,
+  "outputBytes": 24991040,
+  "triangles": 26580,
+  "textures": 12,
+  "meshSplits": [],
+  "materialRegions": [],
+  "simplification": [],
+  "textureReport": [
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        4096,
+        4096
+      ],
+      "nearLossless": 80
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ],
+      "nearLossless": 80
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": true,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "",
+      "normal": true,
+      "lossless": false,
+      "sourceSize": [
+        4096,
+        4096
+      ],
+      "outputSize": [
+        4096,
+        4096
+      ],
+      "nearLossless": 80
+    }
+  ],
+  "transformations": [
+    "Source geometry retained except the twelve original UK registration-plate triangles; all remaining face indices, vertex attributes, node transforms, material factors and images are unchanged.",
+    "source node poses corrected and specified background nodes excluded",
+    "moving parts separated with their original UVs",
+    "colour and scalar textures capped at 2048 and encoded WebP quality 92",
+    "meshopt compression",
+    "Normal maps retain source resolution; three large normal maps use WebP near-lossless 80, with maximum decoded channel error 1/255 and maximum normal angle error below 0.8 degrees."
+  ],
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ],
+  "normalRepack": {
+    "date": "2026-12-15T18:34:30.016095+00:00",
+    "recipe": "development/japan-rebuild-20261215/tools/normal-repack.mjs",
+    "inputSha256": "1dcc584f1144309fe657174ef5057ff16e8f24872429e88103c2a89d03b9a673",
+    "outputSha256": "bf128bd5ad2f78252f274cc8ff9417c8ba71ff3f39be034b7e8ce80861100961",
+    "savedBytes": 12490268,
+    "images": [
+      {
+        "index": 2,
+        "width": 4096,
+        "height": 4096,
+        "originalMimeType": "image/webp",
+        "beforeBytes": 5523112,
+        "afterBytes": 3994566,
+        "options": {
+          "nearLossless": true,
+          "quality": 80,
+          "effort": 6
+        },
+        "originalSha256": "37d2745891beab17a2207cbe956a6e1309638ec266b8fd6bbdb50e2917b5372d",
+        "encodedSha256": "4766d3466882429032cae615b25ed871971af718b29c28bb2e9e842b231bc128",
+        "channelError": {
+          "mean": 0.13215762376785278,
+          "rms": 0.36353490034362973,
+          "maximum": 1
+        },
+        "normalAngleDegrees": {
+          "rms": 0.24267078542908385,
+          "p99UpperBound": 0.75,
+          "maximum": 0.7825074444241786
+        },
+        "file": "normal-2.webp"
+      },
+      {
+        "index": 5,
+        "width": 2048,
+        "height": 2048,
+        "originalMimeType": "image/webp",
+        "beforeBytes": 4845356,
+        "afterBytes": 3195862,
+        "options": {
+          "nearLossless": true,
+          "quality": 80,
+          "effort": 6
+        },
+        "originalSha256": "cb02ea8577c05c61f2b2a22b24179302e7608943b07785cbefa6bfb7c4015e9b",
+        "encodedSha256": "8516f467062f6cc60c71ba6fa69ed3c9787720b0e8ae5cda6220c2d8ba7d0146",
+        "channelError": {
+          "mean": 0.27369101842244464,
+          "rms": 0.5231548703992391,
+          "maximum": 1
+        },
+        "normalAngleDegrees": {
+          "rms": 0.34605732036889325,
+          "p99UpperBound": 0.8,
+          "maximum": 0.7823128785500976
+        },
+        "file": "normal-5.webp"
+      },
+      {
+        "index": 11,
+        "width": 4096,
+        "height": 4096,
+        "originalMimeType": "image/webp",
+        "beforeBytes": 24894802,
+        "afterBytes": 15582854,
+        "options": {
+          "nearLossless": true,
+          "quality": 80,
+          "effort": 6
+        },
+        "originalSha256": "ff4acf200226e9e1b4735a4a2f958725822734ccd835eca89ee35360b608ba16",
+        "encodedSha256": "f1595c14ca880b65f1999887719dac22ce02b963d96c6eae174146e15a5d214b",
+        "channelError": {
+          "mean": 0.41159331798553467,
+          "rms": 0.6415553896473278,
+          "maximum": 1
+        },
+        "normalAngleDegrees": {
+          "rms": 0.42260188337301324,
+          "p99UpperBound": 0.8,
+          "maximum": 0.7825074444241786
+        },
+        "file": "normal-11.webp"
+      }
+    ],
+    "geometry": "referenced geometry bytes, nodes, accessors and material factors unchanged"
+  },
+  "plateReplacement": {
+    "date": "2026-12-26T01:47:02.880777+00:00",
+    "recipe": "development/japan-rebuild-20261215/tools/sierra-plate-strip.mjs",
+    "inputSha256": "8ec4a6c32b0f5e3f609e51d3628053fbb6f37855eddeea0558de4f0bb8c78a9e",
+    "outputSha256": "59fd49adb9331adcaad529e8ba6ba3aaedabf40bee8c80c5e492a70440adf330",
+    "packedBytes": 24631600,
+    "removed": [
+      {
+        "node": 8,
+        "name": "BumperFront_low004_Exterior2_0",
+        "removedTriangles": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "beforeTriangles": 64,
+        "afterTriangles": 56
+      },
+      {
+        "node": 58,
+        "name": "Frame_low_Exterior1_0",
+        "removedTriangles": [
+          836,
+          837,
+          838,
+          839
+        ],
+        "beforeTriangles": 2402,
+        "afterTriangles": 2398
+      }
+    ],
+    "verifiedMeshes": 50,
+    "unchangedVertexAttributes": true,
+    "registration": "横浜 33 / 19-87",
+    "fit": {
+      "center": [
+        -2.123649411066115,
+        0.6690554926719023,
+        0
+      ],
+      "rotation": 0.2,
+      "backingSize": [
+        0.03159637105822155,
+        0.06,
+        0.31
+      ],
+      "backingCenter": [
+        -2.106192724206682,
+        0.6674924440603358,
+        0
+      ],
+      "front": {
+        "center": [
+          2.208339267978355,
+          0.406,
+          0
+        ],
+        "rotation": -0.239,
+        "backingSize": [
+          0.01324796888353068,
+          0.04,
+          0.31
+        ],
+        "backingCenter": [
+          2.2080339289251825,
+          0.43695209050824985,
+          0
+        ],
+        "minimumExactNormalClearance": 0.0029147255753096783,
+        "limitingSurface": {
+          "node": 12,
+          "point": [
+            2.2038085673176226,
+            0.3997178074628576,
+            -5.142307569071746e-05
+          ]
+        },
+        "backingSurfaceGap": [
+          0.003440281037406889,
+          0.00924796888353068
+        ],
+        "supportSamples": 153,
+        "supportNodes": [
+          12
+        ],
+        "lowerEdge": 0.32584504667898384,
+        "upperEdge": 0.48615495332101616
+      }
+    },
+    "visualAcceptance": "pending",
+    "fitEvidence": "qa/r2286n-plate-fit/fits.json"
+  }
+}
