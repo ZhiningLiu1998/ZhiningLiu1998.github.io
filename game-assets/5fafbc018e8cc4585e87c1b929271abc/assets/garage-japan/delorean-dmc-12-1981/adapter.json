@@ -1,0 +1,641 @@
+{
+  "id": "delorean-dmc-12-1981",
+  "frame": "loader frame: nose +X, up +Y, right +Z, metres, origin = bbox centre on the ground; selectors are glTF node and material indices of the source file",
+  "length": 4.267,
+  "scale": 0.428034,
+  "rotation": [
+    0,
+    2.3541898702882826,
+    0
+  ],
+  "rotationNote": "the car stands 44.885° off axis in the author's scene (nose along source −X/+Z); this yaw (134.885°) turns the nose to +X. Scale and all positions below were measured after this rotation and after excludeNodes.",
+  "excludeNodes": [
+    77
+  ],
+  "excludeNote": "the author's backdrop: sky dome f_12 (26), ground outline (28), seven fog cards (30–42), mountains (72) and their outline (74), sun (90), terrain (92). 7,045 triangles; materials 2–4 and 6–9 and images 7–9, 12–15 belong to it only.",
+  "hasCockpit": false,
+  "wheels": [
+    {
+      "name": "FR",
+      "front": true,
+      "nodes": [
+        98
+      ],
+      "center": [
+        1.218,
+        0.3048,
+        0.8541
+      ],
+      "radius": 0.3048,
+      "tyreWidth": 0.282,
+      "fit": {
+        "radius": 0.2948,
+        "z": 0.795,
+        "width": 0.195
+      }
+    },
+    {
+      "name": "FL",
+      "front": true,
+      "nodes": [
+        100
+      ],
+      "center": [
+        1.218,
+        0.3048,
+        -0.8541
+      ],
+      "radius": 0.3048,
+      "tyreWidth": 0.282,
+      "fit": {
+        "radius": 0.2948,
+        "z": -0.795,
+        "width": 0.195
+      }
+    },
+    {
+      "name": "RR",
+      "front": false,
+      "nodes": [
+        104
+      ],
+      "center": [
+        -1.1966,
+        0.3338,
+        0.8541
+      ],
+      "radius": 0.3261,
+      "tyreWidth": 0.282,
+      "fit": {
+        "radius": 0.3315,
+        "z": 0.794,
+        "width": 0.235
+      }
+    },
+    {
+      "name": "RL",
+      "front": false,
+      "nodes": [
+        102
+      ],
+      "center": [
+        -1.1966,
+        0.3338,
+        -0.8541
+      ],
+      "radius": 0.3261,
+      "tyreWidth": 0.282,
+      "fit": {
+        "radius": 0.3315,
+        "z": -0.794,
+        "width": 0.235
+      }
+    }
+  ],
+  "wheelNote": "one node per wheel (tyre, rim, hub and turbine fins in one mesh, 21,704 triangles, all spin; no brake parts). Node origins are not the wheel centres: three wheels share the car origin, so use the centres given here. Rear tyres sit 8 mm above the ground plane of the front tyres.",
+  "paintMaterials": [],
+  "paintNote": "material 1 \"base\" is one 4096 texture set for the brushed stainless body, black trim and the grey side stripe; no separate paint. Offer in stainless only, as the car was sold. Its roughness/metal map uses TEXCOORD_1 and its normal map TEXCOORD_2: keep all UV sets.",
+  "finish": {
+    "adopted": "cars/delorean-dmc-12-1981/finish/base-stainless-lifted.png",
+    "sha256": "e678c4ae444c155cbd5ba5b5ee50331f66b2f20732c2f47755545d572290bd34",
+    "bytes": 3719783,
+    "replaces": "image 4, the base colour of material 1 \"base\" (4096 × 4096 PNG, sha256 732065b1a42f531d5625cded59f1bdfab8b07f436e81ef86b707ed0f90bd259b)",
+    "change": "only the stainless panel colour is brightened, from sRGB (156, 161, 169) to a mean of (199, 203, 207); 32.60% of the pixels differ, none of them neutral grey or dark, none darker than before. Trim, side stripe, underside, geometry, UV sets and every other image are unchanged.",
+    "roughnessFactor": 0.75,
+    "reason": "R6 review: the body read as dull grey paint. The source colour is linear 0.36 where stainless steel reflects about 0.6.",
+    "decidedBy": "manager, 2026-12-15",
+    "data": "corrections/r6-fleet-detail-02.json",
+    "credit": "base colour texture changed: stainless panels brightened"
+  },
+  "glassNodes": [
+    47
+  ],
+  "glassNote": "material 5 \"glass\" is opaque (textured dark, metallic 0.95): nothing is visible behind the windows and the file has no interior.",
+  "eye": [
+    -0.25,
+    0.98,
+    -0.4
+  ],
+  "eyeNote": "left-hand drive. No cabin geometry to measure from; a seated-eye estimate inside the window volume (glass spans x −1.580..0.725, y 0.818..1.151, |z| ≤ 0.870).",
+  "headlamps": [
+    [
+      2.02,
+      0.606,
+      -0.565
+    ],
+    [
+      2.02,
+      0.606,
+      0.565
+    ]
+  ],
+  "lampNote": "every lamp is in material 0 \"details\", which carries an emissive texture at emissiveStrength 2.18 (clearcoat 0.21): lamp colours are in the base colour and emissive maps. Tail clusters are a 5 × 3 grid of cells per side, from outside: two amber columns, two red, one white. Keep the emissive map and drive its intensity per region.",
+  "plateNote": "The California plate mesh number_44 (preserved source node 77) is replaced at runtime by measured 330 × 165 mm Japanese rear registration. A backing inside the new face bridges the original opening and contacts its side flanges. No front plate is added; node 25, the DMC grille badge, and the embossed DE LOREAN rear bumper remain unchanged.",
+  "lampRegions": [
+    {
+      "node": 49,
+      "min": [
+        1.898,
+        0.5336,
+        -0.7596
+      ],
+      "max": [
+        1.9963,
+        0.6784,
+        -0.5644
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16772558,
+        "intensity": 2.8
+      }
+    },
+    {
+      "node": 49,
+      "min": [
+        1.898,
+        0.5336,
+        0.5644
+      ],
+      "max": [
+        1.9963,
+        0.6784,
+        0.7596
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16772558,
+        "intensity": 2.8
+      }
+    },
+    {
+      "node": 49,
+      "min": [
+        1.9752,
+        0.5476,
+        -0.753
+      ],
+      "max": [
+        1.9908,
+        0.6677,
+        -0.5787
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16772558,
+        "intensity": 2.8
+      }
+    },
+    {
+      "node": 49,
+      "min": [
+        1.9752,
+        0.5476,
+        0.5787
+      ],
+      "max": [
+        1.9908,
+        0.6677,
+        0.753
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16772558,
+        "intensity": 2.8
+      }
+    },
+    {
+      "node": 51,
+      "min": [
+        1.9245,
+        0.5336,
+        -0.5652
+      ],
+      "max": [
+        2.0227,
+        0.6784,
+        -0.3699
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16772558,
+        "intensity": 2.8
+      }
+    },
+    {
+      "node": 51,
+      "min": [
+        1.9245,
+        0.5336,
+        0.3699
+      ],
+      "max": [
+        2.0227,
+        0.6784,
+        0.5652
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16772558,
+        "intensity": 2.8
+      }
+    },
+    {
+      "node": 51,
+      "min": [
+        2.0017,
+        0.5476,
+        -0.5586
+      ],
+      "max": [
+        2.0173,
+        0.6677,
+        -0.3843
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16772558,
+        "intensity": 2.8
+      }
+    },
+    {
+      "node": 51,
+      "min": [
+        2.0017,
+        0.5476,
+        0.3843
+      ],
+      "max": [
+        2.0173,
+        0.6677,
+        0.5586
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16772558,
+        "intensity": 2.8
+      }
+    },
+    {
+      "node": 53,
+      "min": [
+        2.0195,
+        0.4427,
+        -0.6718
+      ],
+      "max": [
+        2.0851,
+        0.5031,
+        -0.387
+      ],
+      "lamp": {
+        "kind": "indicator",
+        "color": 16753459,
+        "intensity": 0.3
+      }
+    },
+    {
+      "node": 53,
+      "min": [
+        2.0195,
+        0.4427,
+        0.387
+      ],
+      "max": [
+        2.0851,
+        0.5031,
+        0.6718
+      ],
+      "lamp": {
+        "kind": "indicator",
+        "color": 16753459,
+        "intensity": 0.3
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.046,
+        0.7451,
+        -0.7159
+      ],
+      "max": [
+        -2.0182,
+        0.7921,
+        -0.6807
+      ],
+      "lamp": {
+        "kind": "indicator",
+        "color": 16753459,
+        "intensity": 0.3
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.0624,
+        0.6171,
+        -0.7609
+      ],
+      "max": [
+        -2.0326,
+        0.6782,
+        -0.6808
+      ],
+      "lamp": {
+        "kind": "indicator",
+        "color": 16753459,
+        "intensity": 0.3
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.046,
+        0.7451,
+        0.6807
+      ],
+      "max": [
+        -2.0182,
+        0.7921,
+        0.7159
+      ],
+      "lamp": {
+        "kind": "indicator",
+        "color": 16753459,
+        "intensity": 0.3
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.0624,
+        0.6171,
+        0.6808
+      ],
+      "max": [
+        -2.0326,
+        0.6782,
+        0.7609
+      ],
+      "lamp": {
+        "kind": "indicator",
+        "color": 16753459,
+        "intensity": 0.3
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.0542,
+        0.6808,
+        -0.7491
+      ],
+      "max": [
+        -2.0244,
+        0.7421,
+        -0.6807
+      ],
+      "lamp": {
+        "kind": "indicator",
+        "color": 16753459,
+        "intensity": 0.3
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.0542,
+        0.6808,
+        0.6807
+      ],
+      "max": [
+        -2.0244,
+        0.7421,
+        0.7491
+      ],
+      "lamp": {
+        "kind": "indicator",
+        "color": 16753459,
+        "intensity": 0.3
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.0457,
+        0.7452,
+        -0.6752
+      ],
+      "max": [
+        -2.0163,
+        0.8061,
+        -0.6148
+      ],
+      "lamp": {
+        "kind": "indicator",
+        "color": 16753459,
+        "intensity": 0.3
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.0539,
+        0.6809,
+        -0.6752
+      ],
+      "max": [
+        -2.0244,
+        0.7418,
+        -0.6148
+      ],
+      "lamp": {
+        "kind": "indicator",
+        "color": 16753459,
+        "intensity": 0.3
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.062,
+        0.6171,
+        -0.6752
+      ],
+      "max": [
+        -2.0326,
+        0.678,
+        -0.6148
+      ],
+      "lamp": {
+        "kind": "indicator",
+        "color": 16753459,
+        "intensity": 0.3
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.0457,
+        0.7452,
+        0.6148
+      ],
+      "max": [
+        -2.0163,
+        0.8061,
+        0.6752
+      ],
+      "lamp": {
+        "kind": "indicator",
+        "color": 16753459,
+        "intensity": 0.3
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.0539,
+        0.6809,
+        0.6148
+      ],
+      "max": [
+        -2.0244,
+        0.7418,
+        0.6752
+      ],
+      "lamp": {
+        "kind": "indicator",
+        "color": 16753459,
+        "intensity": 0.3
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.062,
+        0.6171,
+        0.6148
+      ],
+      "max": [
+        -2.0326,
+        0.678,
+        0.6752
+      ],
+      "lamp": {
+        "kind": "indicator",
+        "color": 16753459,
+        "intensity": 0.3
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.0457,
+        0.7452,
+        -0.4099
+      ],
+      "max": [
+        -2.0163,
+        0.8061,
+        -0.3494
+      ],
+      "lamp": {
+        "kind": "reverse",
+        "color": 16773085,
+        "intensity": 1
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.0539,
+        0.6809,
+        -0.4099
+      ],
+      "max": [
+        -2.0244,
+        0.7418,
+        -0.3494
+      ],
+      "lamp": {
+        "kind": "reverse",
+        "color": 16773085,
+        "intensity": 1
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.062,
+        0.6171,
+        -0.4099
+      ],
+      "max": [
+        -2.0326,
+        0.678,
+        -0.3494
+      ],
+      "lamp": {
+        "kind": "reverse",
+        "color": 16773085,
+        "intensity": 1
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.0457,
+        0.7452,
+        0.3494
+      ],
+      "max": [
+        -2.0163,
+        0.8061,
+        0.4099
+      ],
+      "lamp": {
+        "kind": "reverse",
+        "color": 16773085,
+        "intensity": 1
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.0539,
+        0.6809,
+        0.3494
+      ],
+      "max": [
+        -2.0244,
+        0.7418,
+        0.4099
+      ],
+      "lamp": {
+        "kind": "reverse",
+        "color": 16773085,
+        "intensity": 1
+      }
+    },
+    {
+      "node": 97,
+      "min": [
+        -2.062,
+        0.6171,
+        0.3494
+      ],
+      "max": [
+        -2.0326,
+        0.678,
+        0.4099
+      ],
+      "lamp": {
+        "kind": "reverse",
+        "color": 16773085,
+        "intensity": 1
+      }
+    }
+  ],
+  "nodeMatrices": {}
+}
