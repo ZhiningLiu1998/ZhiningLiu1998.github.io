@@ -1,0 +1,406 @@
+{
+  "id": "lamborghini-countach-1985",
+  "frame": "loader frame: nose +X, up +Y, right +Z, metres, origin = bbox centre on the ground; selectors are glTF node and material indices of the source file",
+  "length": 4.14,
+  "rotation": [
+    0,
+    1.5707963267948966,
+    0
+  ],
+  "excludeNodes": [],
+  "hasCockpit": true,
+  "wheels": [
+    {
+      "name": "FR",
+      "front": true,
+      "nodes": [
+        "wheel_FR_tyre",
+        "wheel_FR_spin"
+      ],
+      "center": [
+        1.1224,
+        0.3338,
+        0.7577
+      ],
+      "radius": 0.3338,
+      "tyreWidth": 0.2636,
+      "fixedNodes": [
+        "wheel_FR_fixed"
+      ],
+      "fit": {
+        "radius": 0.303,
+        "z": 0.75
+      }
+    },
+    {
+      "name": "FL",
+      "front": true,
+      "nodes": [
+        "wheel_FL_tyre",
+        "wheel_FL_spin"
+      ],
+      "center": [
+        1.1224,
+        0.3338,
+        -0.7591
+      ],
+      "radius": 0.3338,
+      "tyreWidth": 0.2636,
+      "fixedNodes": [
+        "wheel_FL_fixed"
+      ],
+      "fit": {
+        "radius": 0.303,
+        "z": -0.75
+      }
+    },
+    {
+      "name": "RR",
+      "front": false,
+      "nodes": [
+        "wheel_RR_tyre",
+        "wheel_RR_spin"
+      ],
+      "center": [
+        -1.3312,
+        0.3338,
+        0.7394
+      ],
+      "radius": 0.3338,
+      "tyreWidth": 0.3837,
+      "fixedNodes": [
+        "wheel_RR_fixed"
+      ],
+      "fit": {
+        "radius": 0.3115,
+        "z": 0.803
+      }
+    },
+    {
+      "name": "RL",
+      "front": false,
+      "nodes": [
+        "wheel_RL_tyre",
+        "wheel_RL_spin"
+      ],
+      "center": [
+        -1.3312,
+        0.3338,
+        -0.7407
+      ],
+      "radius": 0.3338,
+      "tyreWidth": 0.3837,
+      "fixedNodes": [
+        "wheel_RL_fixed"
+      ],
+      "fit": {
+        "radius": 0.3115,
+        "z": -0.803
+      }
+    }
+  ],
+  "paintMaterials": [],
+  "paintNote": "material 3 carcase_texture is one 2048 atlas with the black paint, wear and black trim baked together; a colour multiply would tint trim and dirt too. Offer this car in the author's black only.",
+  "glassNodes": [
+    "cabin_glass"
+  ],
+  "glassNote": "mesh node 16 (material 4 glass_texture, alpha blend, 8,208 triangles) holds the windows and every lamp lens; if glass is hidden or re-shaded as a group, the lamp lenses in lampParts must first be split off.",
+  "eye": [
+    -0.1,
+    0.88,
+    -0.353
+  ],
+  "eyeNote": "left-hand drive. Estimated from geometry, not from a render: driver seat spans x -0.29..0.41, z -0.59..-0.12, headrest top y 0.954; steering wheel (mesh node 6) centre [0.464, 0.647, -0.352]; cabin roof y 1.06.",
+  "headlamps": [
+    [
+      1.644,
+      0.666,
+      -0.647
+    ],
+    [
+      1.644,
+      0.666,
+      0.647
+    ]
+  ],
+  "lampNote": "The source pop-up pods remain raised. The four original dished lamp backs provide headlamp emission; the transparent lenses retain their source textures with lower opacity and emission. Front rectangular lamps, tail lamps and reverse lamps retain their existing settings.",
+  "lamps": [
+    {
+      "nodes": [
+        "lamp_head_left_0"
+      ],
+      "kind": "head",
+      "color": 16773074,
+      "intensity": 0.6,
+      "lensOpacity": 0.5
+    },
+    {
+      "nodes": [
+        "lamp_head_left_1"
+      ],
+      "kind": "head",
+      "color": 16773074,
+      "intensity": 0.6,
+      "lensOpacity": 0.5
+    },
+    {
+      "nodes": [
+        "lamp_head_right_2"
+      ],
+      "kind": "head",
+      "color": 16773074,
+      "intensity": 0.6,
+      "lensOpacity": 0.5
+    },
+    {
+      "nodes": [
+        "lamp_head_right_3"
+      ],
+      "kind": "head",
+      "color": 16773074,
+      "intensity": 0.6,
+      "lensOpacity": 0.5
+    },
+    {
+      "nodes": [
+        "lamp_frontFog_left_16"
+      ],
+      "kind": "head",
+      "color": 16773074,
+      "intensity": 1.2
+    },
+    {
+      "nodes": [
+        "lamp_frontFog_right_17"
+      ],
+      "kind": "head",
+      "color": 16773074,
+      "intensity": 1.2
+    },
+    {
+      "nodes": [
+        "lamp_tailBrake_left_20"
+      ],
+      "kind": "brake",
+      "color": 16725269,
+      "intensity": 0.6
+    },
+    {
+      "nodes": [
+        "lamp_tailBrake_right_21"
+      ],
+      "kind": "brake",
+      "color": 16725269,
+      "intensity": 0.6
+    },
+    {
+      "nodes": [
+        "lamp_reverse_left_22"
+      ],
+      "kind": "reverse",
+      "color": 16773074,
+      "intensity": 1.2
+    },
+    {
+      "nodes": [
+        "lamp_reverse_right_23"
+      ],
+      "kind": "reverse",
+      "color": 16773074,
+      "intensity": 1.2
+    }
+  ],
+  "nodeMatrices": {},
+  "lampRegions": [
+    {
+      "node": 18,
+      "min": [
+        1.557,
+        0.6255,
+        -0.7719
+      ],
+      "max": [
+        1.578,
+        0.7055,
+        -0.6919
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16773074,
+        "intensity": 6,
+        "useBaseMap": false
+      }
+    },
+    {
+      "node": 18,
+      "min": [
+        1.58,
+        0.6485,
+        -0.7459
+      ],
+      "max": [
+        1.593,
+        0.6765,
+        -0.7179
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16773074,
+        "intensity": 6,
+        "useBaseMap": false
+      }
+    },
+    {
+      "node": 18,
+      "min": [
+        1.58,
+        0.6095,
+        -0.7879
+      ],
+      "max": [
+        1.5844,
+        0.7215,
+        -0.6759
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16773074,
+        "intensity": 2.2,
+        "useBaseMap": false
+      }
+    },
+    {
+      "node": 18,
+      "min": [
+        1.557,
+        0.6255,
+        -0.6028
+      ],
+      "max": [
+        1.578,
+        0.7055,
+        -0.5228
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16773074,
+        "intensity": 6,
+        "useBaseMap": false
+      }
+    },
+    {
+      "node": 18,
+      "min": [
+        1.58,
+        0.6485,
+        -0.5768
+      ],
+      "max": [
+        1.593,
+        0.6765,
+        -0.5488
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16773074,
+        "intensity": 6,
+        "useBaseMap": false
+      }
+    },
+    {
+      "node": 18,
+      "min": [
+        1.58,
+        0.6095,
+        -0.6188
+      ],
+      "max": [
+        1.5844,
+        0.7215,
+        -0.5068
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16773074,
+        "intensity": 2.2,
+        "useBaseMap": false
+      }
+    },
+    {
+      "node": 18,
+      "min": [
+        1.557,
+        0.6255,
+        0.6906
+      ],
+      "max": [
+        1.578,
+        0.7055,
+        0.7706
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16773074,
+        "intensity": 6,
+        "useBaseMap": false
+      }
+    },
+    {
+      "node": 18,
+      "min": [
+        1.58,
+        0.6095,
+        0.6746
+      ],
+      "max": [
+        1.5844,
+        0.7215,
+        0.7866
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16773074,
+        "intensity": 2.2,
+        "useBaseMap": false
+      }
+    },
+    {
+      "node": 18,
+      "min": [
+        1.557,
+        0.6255,
+        0.5215
+      ],
+      "max": [
+        1.578,
+        0.7055,
+        0.6015
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16773074,
+        "intensity": 6,
+        "useBaseMap": false
+      }
+    },
+    {
+      "node": 18,
+      "min": [
+        1.58,
+        0.6095,
+        0.5055
+      ],
+      "max": [
+        1.5844,
+        0.7215,
+        0.6175
+      ],
+      "lamp": {
+        "kind": "head",
+        "color": 16773074,
+        "intensity": 2.2,
+        "useBaseMap": false
+      }
+    }
+  ]
+}
