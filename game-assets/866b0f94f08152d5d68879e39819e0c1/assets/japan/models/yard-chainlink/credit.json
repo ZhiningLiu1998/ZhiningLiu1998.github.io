@@ -1,0 +1,16 @@
+{
+  "id": "yard-chainlink",
+  "name": "Modular Chainlink Fence",
+  "authors": {
+    "James Ray Cock": "All",
+    "Amal Kumar": "Fence Wire Material"
+  },
+  "source": "https://polyhaven.com/a/modular_chainlink_fence",
+  "license": "CC0-1.0",
+  "licenseURL": "https://polyhaven.com/license",
+  "modifications": [
+    "Selected the supplied two-metre panel and end post; retained a separate post root for gate ends.",
+    "Preserved metre scale and source wire geometry; simplified only opaque metal parts.",
+    "Retained 1K PBR textures and texture transforms; restored original opacity in lossless RGBA with eight-pixel colour extension."
+  ]
+}
