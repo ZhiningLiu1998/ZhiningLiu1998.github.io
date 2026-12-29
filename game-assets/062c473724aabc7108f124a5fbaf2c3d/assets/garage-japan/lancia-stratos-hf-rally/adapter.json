@@ -1,0 +1,163 @@
+{
+  "id": "lancia-stratos-hf-rally",
+  "frame": "Vehicle metres: front +X, up +Y, right +Z; exact source scale .01, rotation Y PI, referenced-triangle bounds centred in X/Z and grounded in Y.",
+  "length": 3.8141401672363284,
+  "scale": 0.01,
+  "rotation": [
+    0,
+    3.141592653589793,
+    0
+  ],
+  "hasCockpit": true,
+  "paintMaterials": [
+    0
+  ],
+  "paintMetalness": 0,
+  "roughnessFloor": {
+    "materials": [
+      0
+    ],
+    "paint": 0.12,
+    "metal": 0.12
+  },
+  "wheels": [
+    {
+      "name": "FL",
+      "front": true,
+      "nodes": [
+        "Stratos_FL_tyre",
+        "Stratos_FL_spin"
+      ],
+      "fixedNodes": [
+        "Stratos_FL_fixed"
+      ],
+      "center": [
+        1.0464135742187501,
+        0.3065665928726621,
+        -0.751723404760094
+      ],
+      "radius": 0.3065665817260701,
+      "tyreWidth": 0.18086077096052955
+    },
+    {
+      "name": "FR",
+      "front": true,
+      "nodes": [
+        "Stratos_FR_tyre",
+        "Stratos_FR_spin"
+      ],
+      "fixedNodes": [
+        "Stratos_FR_fixed"
+      ],
+      "center": [
+        1.0464136123657224,
+        0.30656686022113916,
+        0.7536043160357007
+      ],
+      "radius": 0.30656658172607015,
+      "tyreWidth": 0.18086069466659982
+    },
+    {
+      "name": "RL",
+      "front": false,
+      "nodes": [
+        "Stratos_RL_tyre",
+        "Stratos_RL_spin"
+      ],
+      "fixedNodes": [
+        "Stratos_RL_fixed"
+      ],
+      "center": [
+        -1.1290432357788087,
+        0.30656659126281327,
+        -0.7608125313470098
+      ],
+      "radius": 0.30656659126281327,
+      "tyreWidth": 0.2995170819956875
+    },
+    {
+      "name": "RR",
+      "front": false,
+      "nodes": [
+        "Stratos_RR_tyre",
+        "Stratos_RR_spin"
+      ],
+      "fixedNodes": [
+        "Stratos_RR_fixed"
+      ],
+      "center": [
+        -1.1290432357788087,
+        0.3065668809044604,
+        0.7626934426226112
+      ],
+      "radius": 0.30656659126281327,
+      "tyreWidth": 0.29951715828963876
+    }
+  ],
+  "glassNodes": [
+    "Stratos_glass_0",
+    "Stratos_glass_1",
+    "Stratos_glass_2",
+    "Stratos_glass_3"
+  ],
+  "eye": [
+    -0.15,
+    0.98,
+    -0.32
+  ],
+  "headlamps": [
+    [
+      1.7273786926269532,
+      0.6068787556021195,
+      -0.5482535382203012
+    ],
+    [
+      1.727378692626953,
+      0.6068789338786689,
+      0.5460001257964078
+    ]
+  ],
+  "lamps": [
+    {
+      "nodes": [
+        "Stratos_front_7",
+        "Stratos_front_22"
+      ],
+      "kind": "head",
+      "color": 16771007,
+      "intensity": 2.6
+    },
+    {
+      "nodes": [
+        "Stratos_front_8",
+        "Stratos_front_9",
+        "Stratos_front_23",
+        "Stratos_front_24"
+      ],
+      "kind": "head",
+      "color": 16771007,
+      "intensity": 2.1
+    },
+    {
+      "nodes": [
+        "Stratos_tail_59",
+        "Stratos_tail_64"
+      ],
+      "kind": "brake",
+      "color": 16720656,
+      "intensity": 0.6
+    },
+    {
+      "nodes": [
+        "Stratos_reverse_60",
+        "Stratos_reverse_65"
+      ],
+      "kind": "reverse",
+      "color": 16772558,
+      "intensity": 1.1
+    }
+  ],
+  "livery": "Rally model in a plain game paint colour. The body colour image with sponsorship, names, numbers and source registration is removed; mechanical atlas retained.",
+  "wheelNote": "Four source tyres plus sixteen spinning mechanical components; sixteen fixed mechanical components follow wheel steering and suspension. Two transverse axle bars stay with the body.",
+  "lampNote": "Six fixed front lenses, two red tail/brake lenses and two inferred reverse lamps reuse the adopted Audi optical normal and radial emission. Pop-up covers remain closed; no invented opening geometry."
+}
