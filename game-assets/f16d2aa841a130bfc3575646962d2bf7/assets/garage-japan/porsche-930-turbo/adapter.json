@@ -314,6 +314,48 @@
         "color": 16721936,
         "intensity": 18
       }
+    },
+    {
+      "node": 132,
+      "min": [
+        -1.981,
+        0.488,
+        -0.447
+      ],
+      "max": [
+        -1.952,
+        0.568,
+        0.447
+      ],
+      "finish": "porsche-tail-red"
+    },
+    {
+      "node": 132,
+      "min": [
+        -1.933,
+        0.488,
+        0.537
+      ],
+      "max": [
+        -1.711,
+        0.57,
+        0.718
+      ],
+      "finish": "porsche-tail-amber"
+    },
+    {
+      "node": 132,
+      "min": [
+        -1.933,
+        0.488,
+        -0.718
+      ],
+      "max": [
+        -1.711,
+        0.57,
+        -0.537
+      ],
+      "finish": "porsche-tail-amber"
     }
   ],
   "hideNodes": [
@@ -325,5 +367,7 @@
       "930_tire"
     ]
   },
-  "plateNote": "The original German front/rear plate meshes (preserved source nodes 6 and 80) are replaced at runtime by measured 330 × 165 mm Japanese registration. The original holders, BRD sticker, turbo badge, body and lamps are retained."
+  "plateNote": "The original German front/rear plate meshes (preserved source nodes 6 and 80) are replaced at runtime by measured 330 × 165 mm Japanese registration. The original holders, BRD sticker, turbo badge, body and lamps are retained.",
+  "lampNote": "Only the five rear lens regions on source node 132 receive a chroma-gated non-metallic albedo lift. Preserve grayscale letters and divider texels, source textures, alpha and clearcoat. Source node 84, lower lens triangles and all lamp emission controls remain unchanged.",
+  "driverModel": "driver.glbz"
 }
