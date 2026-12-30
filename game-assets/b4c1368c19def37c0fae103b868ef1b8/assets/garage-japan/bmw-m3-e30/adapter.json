@@ -116,7 +116,7 @@
       0.5
     ]
   ],
-  "lampNote": "material 6 BMW_E30_M3_TAILLIGHT_REFLECTOR is dark grey (0.2) with an emissive texture and emissiveStrength 10: the amber, red and white of the tail cluster and bumper indicators exist only in that emissive map. Keep the map and drive its intensity; do not replace it with the base colour.",
+  "lampNote": "Material 6 BMW_E30_M3_TAILLIGHT_REFLECTOR uses a grayscale emissive map: the sampled brake regions are grayscale and the reverse regions are black; runtime lamp tint supplies the brake red. Keep the map and existing emission controls. Only node 10 brake partitions use a red non-metallic reflector finish; lens material 9, reverse regions and inactive portions retain their source finish. Rear reverse cells use neutral 0.12 albedo; the two 407-triangle corner sections use non-emitting amber finish. Lens, brake emission and front lamps are unchanged.",
   "lamps": [],
   "lampRegions": [
     {
@@ -266,6 +266,34 @@
         "intensity": 2,
         "lensOpacity": 1
       }
+    },
+    {
+      "node": 10,
+      "min": [
+        -2.065,
+        0.575,
+        -0.764
+      ],
+      "max": [
+        -1.988,
+        0.73,
+        -0.665
+      ],
+      "finish": "bmw-tail-amber"
+    },
+    {
+      "node": 10,
+      "min": [
+        -2.065,
+        0.575,
+        0.665
+      ],
+      "max": [
+        -1.988,
+        0.73,
+        0.764
+      ],
+      "finish": "bmw-tail-amber"
     }
   ],
   "driverModel": "driver.glbz"
