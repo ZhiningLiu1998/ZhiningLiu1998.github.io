@@ -1,0 +1,189 @@
+{
+  "source": "GSI DEM PNG z13",
+  "date": "2026-12-15",
+  "layoutRevision": 30,
+  "tiles": {
+    "z": 13,
+    "x": [
+      7249,
+      7256
+    ],
+    "y": [
+      3231,
+      3238
+    ]
+  },
+  "minimum": 74.23,
+  "maximum": 3773.04,
+  "missing": 0,
+  "sourceTriangles": 606816,
+  "triangles": 109226,
+  "bytes": 7268104,
+  "transform": {
+    "x": "x = -7450 + E/2",
+    "z": "z = -1000 - N/2",
+    "y": "y = 11 + (h - 1272)/2",
+    "where": "E、N 为相对火口中心的东、北向米数；h 为真实海拔；1272 m 等高线落在湖面高度"
+  },
+  "colourModelRevision": 7,
+  "albedoLinear": {
+    "forest": [
+      0.04,
+      0.062,
+      0.058
+    ],
+    "scoria": [
+      0.038,
+      0.044,
+      0.047
+    ],
+    "snow": [
+      0.92,
+      0.94,
+      0.97
+    ],
+    "note": "林带原为 (0.05,0.09,0.07)，按现有光照算出来就是原图的绿；远山的蓝靠雾色，不靠反照率",
+    "scoriaNote": "r4 为 (0.16,0.13,0.13)，实机是粉带 (147,139,143)；r10 改 (0.055,0.044,0.047)，实机（qa/lake-r34-01）是 (121,120,133)，仍偏粉紫；r20 改 (0.038,0.044,0.047)，预计 (103–107,120,129–133)，见 round13.fuji；没有实机"
+  },
+  "sourceLayout": "tools/fuji-job.json",
+  "treeLine": {
+    "centre": 575,
+    "wavelength": 600,
+    "variation": 45,
+    "gullyRise": 60
+  },
+  "snow": {
+    "design": "country/layout.json round19",
+    "curvatureRadiiTexels": [
+      3,
+      8
+    ],
+    "radialNoisePeriods": [
+      138,
+      295
+    ],
+    "heightRange": [
+      560,
+      930
+    ],
+    "transitionHeight": 22.2
+  },
+  "normalDetail": {
+    "radiusTexels": 4,
+    "blurPasses": 3,
+    "strength": 2.2,
+    "meshUnchanged": true
+  },
+  "errorFractionOfMeshRadius": 0.00015,
+  "textures": "2048px DEM-aligned fine cross-slope gullies in external lossless albedo; original model and world-normal image unchanged",
+  "seam": {
+    "west": 36.8164629838692,
+    "east": 23.447643658268277,
+    "gridEdge": 23.447643658268277
+  },
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ],
+  "surfaceRevision": {
+    "design": "country/R1909-fuji-surface-readback.json",
+    "angularBins": 1024,
+    "curvatureBand": [
+      440,
+      640
+    ],
+    "angularSmoothBins": 5,
+    "rawSnowlineRange": [
+      420,
+      630
+    ],
+    "coveragePreservingOffset": 21.485328674316406,
+    "oldCoverage": 61586.95924317287,
+    "coverageBeforeSpeckRemoval": 61587.080313589744,
+    "newCoverage": 61449.49959037165,
+    "minimumCorePixels": 12,
+    "removedComponents": 108,
+    "retainedComponents": 20,
+    "removedCorePixels": 99,
+    "retainedFineSnowField": true,
+    "forestNormalization": 1.0287041082563333,
+    "forestCurvatureRadii": [
+      8,
+      18
+    ],
+    "forestCurvatureScales": [
+      8,
+      18
+    ],
+    "amplitude": 1,
+    "transitionHeight": 44.4
+  },
+  "fineReliefRevision": {
+    "design": "country/R2697a-fuji-design.json",
+    "radiusTexels": 3,
+    "saturationHeightUnits": 1,
+    "heightFade": [
+      200,
+      430
+    ],
+    "maximumValleyReduction": 0.3,
+    "maximumRidgeIncrease": 0.12,
+    "normalizationBand": {
+      "hemisphere": "east: texture x >= crater centre x",
+      "height": [
+        200,
+        600
+      ],
+      "snow": 0,
+      "pixels": 141194,
+      "meanLinearRGBBefore": [
+        0.038034251347369936,
+        0.05933079049959217,
+        0.05503772674382638
+      ],
+      "meanLinearRGBAfter": [
+        0.0380418121916339,
+        0.05930502228184942,
+        0.0550089955174589
+      ],
+      "ratios": [
+        1.0001987904059135,
+        0.9995656855820432,
+        0.9994779721462479
+      ]
+    },
+    "fineCurvaturePercentiles": {
+      "50": -0.2153308401728964,
+      "90": 2.0712267032844807,
+      "99": 6.263399378611268
+    },
+    "absoluteFineCurvaturePercentiles": {
+      "50": 0.9055327264634627,
+      "90": 3.243445389213605,
+      "99": 7.042772510806685
+    },
+    "normalizationOffset": -0.004112123048398643,
+    "minimumGain": 0.7041121111274697,
+    "maximumGain": 1.12,
+    "changedPixels": 212067,
+    "snowPixelsUnchanged": true,
+    "below200Unchanged": true,
+    "outsideDomainUnchanged": true,
+    "deepMediumGulliesUnchanged": true,
+    "addedNoise": false,
+    "sourceDecodedPixelsRetained": true
+  },
+  "albedoOverride": {
+    "file": "fine-albedo.webp",
+    "bytes": 1974174,
+    "sha256": "fdcc1abf842bfa2e8b63b00979eeeab6a73b8fe0e41ea6864160a596898e06e1",
+    "sourceModelSha256": "a754f7fe98e662fed63581f7284c97c5c70e765bb7b82186522b6edeb68991c4",
+    "sourceImage": 0,
+    "anisotropy": 4,
+    "baseModelSha256": "3df848c5ed59fbc63101a8191100eed1b3b24bee4503576a04e35d768795532e",
+    "baseModelUnchanged": true
+  }
+}
