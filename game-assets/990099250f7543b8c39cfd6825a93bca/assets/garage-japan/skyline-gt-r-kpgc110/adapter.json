@@ -1,0 +1,263 @@
+{
+  "id": "skyline-gt-r-kpgc110",
+  "length": 4.46,
+  "scale": 0.00224679,
+  "rotation": [
+    0,
+    -1.5707963267948966,
+    0
+  ],
+  "anchorOrigin": "source",
+  "paintMaterials": [
+    "Paint"
+  ],
+  "glassNodes": [
+    65
+  ],
+  "eye": [
+    -0.08939721134529227,
+    1.1448039260194116,
+    0.3709992772538086
+  ],
+  "headlamps": [
+    [
+      2.071,
+      0.618,
+      -0.523
+    ],
+    [
+      2.071,
+      0.618,
+      0.523
+    ]
+  ],
+  "hasCockpit": true,
+  "wheels": [
+    {
+      "nodes": [
+        10
+      ],
+      "fixedNodes": [],
+      "front": true,
+      "center": [
+        1.455,
+        0.28215623388013333,
+        -0.7529
+      ],
+      "radius": 0.3304,
+      "fit": {
+        "radius": 0.314,
+        "width": 0.225,
+        "z": -0.722
+      }
+    },
+    {
+      "nodes": [
+        24
+      ],
+      "fixedNodes": [],
+      "front": true,
+      "center": [
+        1.455,
+        0.28215623388013333,
+        0.7529
+      ],
+      "radius": 0.3304,
+      "fit": {
+        "radius": 0.314,
+        "width": 0.225,
+        "z": 0.722
+      }
+    },
+    {
+      "nodes": [
+        3
+      ],
+      "fixedNodes": [],
+      "front": false,
+      "center": [
+        -1.1445,
+        0.28215623388013333,
+        -0.7529
+      ],
+      "radius": 0.3304,
+      "fit": {
+        "radius": 0.314,
+        "width": 0.225,
+        "z": -0.722
+      }
+    },
+    {
+      "nodes": [
+        17
+      ],
+      "fixedNodes": [],
+      "front": false,
+      "center": [
+        -1.1445,
+        0.28215623388013333,
+        0.7529
+      ],
+      "radius": 0.3304,
+      "fit": {
+        "radius": 0.314,
+        "width": 0.225,
+        "z": 0.722
+      }
+    }
+  ],
+  "lamps": [],
+  "nodeMatrices": {},
+  "excludeNodes": [],
+  "lampRegions": [
+    {
+      "node": 46,
+      "min": [
+        -2.136,
+        0.6324437661198667,
+        -0.72
+      ],
+      "max": [
+        -2.08,
+        0.7924437661198667,
+        -0.55
+      ],
+      "lamp": {
+        "kind": "brake",
+        "color": 16720656,
+        "intensity": 2
+      }
+    },
+    {
+      "node": 46,
+      "min": [
+        -2.136,
+        0.6324437661198667,
+        0.55
+      ],
+      "max": [
+        -2.08,
+        0.7924437661198667,
+        0.72
+      ],
+      "lamp": {
+        "kind": "brake",
+        "color": 16720656,
+        "intensity": 2
+      }
+    },
+    {
+      "node": 46,
+      "min": [
+        -2.1268,
+        0.6424437661198666,
+        -0.48
+      ],
+      "max": [
+        -2.08,
+        0.7874437661198667,
+        -0.33
+      ],
+      "lamp": {
+        "kind": "brake",
+        "color": 16720656,
+        "intensity": 2
+      }
+    },
+    {
+      "node": 46,
+      "min": [
+        -2.1268,
+        0.6424437661198666,
+        0.33
+      ],
+      "max": [
+        -2.08,
+        0.7874437661198667,
+        0.48
+      ],
+      "lamp": {
+        "kind": "brake",
+        "color": 16720656,
+        "intensity": 2
+      }
+    },
+    {
+      "node": 44,
+      "min": [
+        2.085,
+        0.6,
+        0.591
+      ],
+      "max": [
+        2.102,
+        0.732,
+        0.722
+      ],
+      "lamp": {
+        "kind": "head-night",
+        "color": 16769713,
+        "intensity": 1.5,
+        "nightOnly": true
+      }
+    },
+    {
+      "node": 44,
+      "min": [
+        2.085,
+        0.6,
+        0.423
+      ],
+      "max": [
+        2.102,
+        0.732,
+        0.554
+      ],
+      "lamp": {
+        "kind": "head-night",
+        "color": 16769713,
+        "intensity": 1.5,
+        "nightOnly": true
+      }
+    },
+    {
+      "node": 44,
+      "min": [
+        2.085,
+        0.6,
+        -0.722
+      ],
+      "max": [
+        2.102,
+        0.732,
+        -0.591
+      ],
+      "lamp": {
+        "kind": "head-night",
+        "color": 16769713,
+        "intensity": 1.5,
+        "nightOnly": true
+      }
+    },
+    {
+      "node": 44,
+      "min": [
+        2.085,
+        0.6,
+        -0.554
+      ],
+      "max": [
+        2.102,
+        0.732,
+        -0.423
+      ],
+      "lamp": {
+        "kind": "head-night",
+        "color": 16769713,
+        "intensity": 1.5,
+        "nightOnly": true
+      }
+    }
+  ],
+  "driverModel": "driver.glbz"
+}
