@@ -1,0 +1,2928 @@
+{
+  "id": "alpine-a310-v6-1977",
+  "source": "imports/sources/texverse/97d7336f9d9d47b3b4f8d292e23d0d16/source.glb",
+  "sourceBytes": 113305748,
+  "outputBytes": 9960828,
+  "triangles": 796233,
+  "textures": 10,
+  "meshSplits": [
+    {
+      "sourceNode": 13,
+      "name": "wheel_13_0",
+      "triangles": 480,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 13,
+      "name": "wheel_13_1",
+      "triangles": 480,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 13,
+      "name": "wheel_13_2",
+      "triangles": 50442,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 13,
+      "name": "wheel_13_3",
+      "triangles": 480,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 14,
+      "name": "wheel_14_2",
+      "triangles": 39973,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 14,
+      "name": "wheel_14_3",
+      "triangles": 15933,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 15,
+      "name": "wheel_15_0",
+      "triangles": 23499,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 15,
+      "name": "wheel_15_1",
+      "triangles": 22095,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 15,
+      "name": "wheel_15_3",
+      "triangles": 10325,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 16,
+      "name": "wheel_16_0",
+      "triangles": 14435,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 16,
+      "name": "wheel_16_1",
+      "triangles": 43701,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 16,
+      "name": "wheel_16_3",
+      "triangles": 641,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 17,
+      "name": "wheel_17_0",
+      "triangles": 12176,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 17,
+      "name": "wheel_17_1",
+      "triangles": 27088,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 17,
+      "name": "wheel_17_2",
+      "triangles": 2951,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 17,
+      "name": "wheel_17_3",
+      "triangles": 12661,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 18,
+      "name": "wheel_18_0",
+      "triangles": 42774,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 18,
+      "name": "wheel_18_3",
+      "triangles": 10450,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 19,
+      "name": "wheel_19_3",
+      "triangles": 42876,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 45,
+      "name": "wheel_45_0",
+      "triangles": 15104,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 45,
+      "name": "wheel_45_1",
+      "triangles": 15104,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 45,
+      "name": "wheel_45_2",
+      "triangles": 15104,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 45,
+      "name": "wheel_45_3",
+      "triangles": 15104,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 46,
+      "name": "wheel_46_0",
+      "triangles": 16128,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 46,
+      "name": "wheel_46_1",
+      "triangles": 16128,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 46,
+      "name": "wheel_46_2",
+      "triangles": 16128,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 46,
+      "name": "wheel_46_3",
+      "triangles": 16128,
+      "wheelIndex": 3,
+      "fixed": false
+    },
+    {
+      "sourceNode": 47,
+      "name": "wheel_47_0",
+      "triangles": 6144,
+      "wheelIndex": 0,
+      "fixed": false
+    },
+    {
+      "sourceNode": 47,
+      "name": "wheel_47_1",
+      "triangles": 6144,
+      "wheelIndex": 1,
+      "fixed": false
+    },
+    {
+      "sourceNode": 47,
+      "name": "wheel_47_2",
+      "triangles": 6144,
+      "wheelIndex": 2,
+      "fixed": false
+    },
+    {
+      "sourceNode": 47,
+      "name": "wheel_47_3",
+      "triangles": 6144,
+      "wheelIndex": 3,
+      "fixed": false
+    }
+  ],
+  "materialRegions": [
+    {
+      "node": 66,
+      "material": 0,
+      "triangles": 176
+    },
+    {
+      "node": 66,
+      "material": 0,
+      "triangles": 176
+    }
+  ],
+  "simplification": [
+    {
+      "node": 4,
+      "mesh": "Acces_Joint_0",
+      "before": 104040,
+      "after": 15188,
+      "ratio": 0.146
+    },
+    {
+      "node": 5,
+      "mesh": "Acces_Joint_0",
+      "before": 93834,
+      "after": 13699,
+      "ratio": 0.146
+    },
+    {
+      "node": 6,
+      "mesh": "Acces_Noir brillant_0",
+      "before": 115128,
+      "after": 57564,
+      "ratio": 0.5
+    },
+    {
+      "node": 7,
+      "mesh": "Acces_Noir brillant_0",
+      "before": 4904,
+      "after": 715,
+      "ratio": 0.146
+    },
+    {
+      "node": 8,
+      "mesh": "Acces_Chrome_0",
+      "before": 22910,
+      "after": 3343,
+      "ratio": 0.146
+    },
+    {
+      "node": 9,
+      "mesh": "Acces_Blanc_0",
+      "before": 1728,
+      "after": 417,
+      "ratio": 0.146
+    },
+    {
+      "node": 10,
+      "mesh": "Acces_Rouge_0",
+      "before": 2560,
+      "after": 372,
+      "ratio": 0.146
+    },
+    {
+      "node": 11,
+      "mesh": "Acces_Argent_0",
+      "before": 31808,
+      "after": 4642,
+      "ratio": 0.146
+    },
+    {
+      "node": 21,
+      "mesh": "Volant_Joint_0",
+      "before": 23040,
+      "after": 3363,
+      "ratio": 0.146
+    },
+    {
+      "node": 22,
+      "mesh": "Volant_Argent_0",
+      "before": 22432,
+      "after": 3275,
+      "ratio": 0.146
+    },
+    {
+      "node": 23,
+      "mesh": "Volant_Noir brillant_0",
+      "before": 54528,
+      "after": 7960,
+      "ratio": 0.146
+    },
+    {
+      "node": 25,
+      "mesh": "Indicateurs_Joint_0",
+      "before": 112114,
+      "after": 16367,
+      "ratio": 0.146
+    },
+    {
+      "node": 26,
+      "mesh": "Indicateurs_Joint_0",
+      "before": 27070,
+      "after": 3951,
+      "ratio": 0.146
+    },
+    {
+      "node": 27,
+      "mesh": "Indicateurs_Blanc_0",
+      "before": 3688,
+      "after": 538,
+      "ratio": 0.146
+    },
+    {
+      "node": 29,
+      "mesh": "Pommeau_Joint_0",
+      "before": 9472,
+      "after": 2703,
+      "ratio": 0.146
+    },
+    {
+      "node": 30,
+      "mesh": "Pommeau_Cuir_0",
+      "before": 5504,
+      "after": 2414,
+      "ratio": 0.146
+    },
+    {
+      "node": 31,
+      "mesh": "Pommeau_Noir brillant_0",
+      "before": 800,
+      "after": 218,
+      "ratio": 0.146
+    },
+    {
+      "node": 32,
+      "mesh": "Pommeau_Chrome_0",
+      "before": 640,
+      "after": 160,
+      "ratio": 0.146
+    },
+    {
+      "node": 33,
+      "mesh": "Pommeau_Blanc_0",
+      "before": 6244,
+      "after": 908,
+      "ratio": 0.146
+    },
+    {
+      "node": 35,
+      "mesh": "Levitre_Noir brillant_0",
+      "before": 2976,
+      "after": 721,
+      "ratio": 0.146
+    },
+    {
+      "node": 36,
+      "mesh": "Levitre_Joint_0",
+      "before": 9120,
+      "after": 2106,
+      "ratio": 0.146
+    },
+    {
+      "node": 37,
+      "mesh": "Levitre_Blanc_0",
+      "before": 1849,
+      "after": 269,
+      "ratio": 0.146
+    },
+    {
+      "node": 39,
+      "mesh": "Sieges_Siege_0",
+      "before": 112251,
+      "after": 16386,
+      "ratio": 0.146
+    },
+    {
+      "node": 40,
+      "mesh": "Sieges_Siege_0",
+      "before": 72709,
+      "after": 10615,
+      "ratio": 0.146
+    },
+    {
+      "node": 41,
+      "mesh": "Sieges_Joint_0",
+      "before": 3648,
+      "after": 531,
+      "ratio": 0.146
+    },
+    {
+      "node": 42,
+      "mesh": "Sieges_Noir brillant_0",
+      "before": 24256,
+      "after": 3540,
+      "ratio": 0.146
+    },
+    {
+      "node": 43,
+      "mesh": "Sieges_Blanc_0",
+      "before": 560,
+      "after": 81,
+      "ratio": 0.146
+    },
+    {
+      "node": 49,
+      "mesh": "Pares-choc_Noir brillant_0",
+      "before": 64744,
+      "after": 32372,
+      "ratio": 0.5
+    },
+    {
+      "node": 50,
+      "mesh": "Pares-choc_Cligno-avt_0",
+      "before": 1664,
+      "after": 1664,
+      "ratio": 1
+    },
+    {
+      "node": 51,
+      "mesh": "Pares-choc_Feu arr_0",
+      "before": 2880,
+      "after": 2880,
+      "ratio": 1
+    },
+    {
+      "node": 52,
+      "mesh": "Pares-choc_Blanc_0",
+      "before": 8086,
+      "after": 2127,
+      "ratio": 0.146
+    },
+    {
+      "node": 53,
+      "mesh": "Pares-choc_Bleu_0",
+      "before": 2784,
+      "after": 405,
+      "ratio": 0.146
+    },
+    {
+      "node": 54,
+      "mesh": "Pares-choc_Rouge_0",
+      "before": 47887,
+      "after": 6991,
+      "ratio": 0.146
+    },
+    {
+      "node": 55,
+      "mesh": "Pares-choc_Jaune_0",
+      "before": 11709,
+      "after": 1709,
+      "ratio": 0.146
+    },
+    {
+      "node": 57,
+      "mesh": "Echap_Argent_0",
+      "before": 74496,
+      "after": 10875,
+      "ratio": 0.146
+    },
+    {
+      "node": 58,
+      "mesh": "Echap_Chrome_0",
+      "before": 15872,
+      "after": 2317,
+      "ratio": 0.146
+    },
+    {
+      "node": 60,
+      "mesh": "Plancher_Joint_0",
+      "before": 38336,
+      "after": 5597,
+      "ratio": 0.146
+    },
+    {
+      "node": 62,
+      "mesh": "Tapis_Moket noire_0",
+      "before": 7520,
+      "after": 1096,
+      "ratio": 0.146
+    },
+    {
+      "node": 63,
+      "mesh": "Tapis_Rouge_0",
+      "before": 10944,
+      "after": 1597,
+      "ratio": 0.146
+    },
+    {
+      "node": 65,
+      "mesh": "Ciel_Chrome_0",
+      "before": 23488,
+      "after": 3428,
+      "ratio": 0.146
+    },
+    {
+      "node": 66,
+      "mesh": "Ciel_Blanc_0",
+      "before": 12184,
+      "after": 1983,
+      "ratio": 0.146
+    },
+    {
+      "node": 67,
+      "mesh": "Ciel_Siege_0",
+      "before": 6656,
+      "after": 971,
+      "ratio": 0.146
+    },
+    {
+      "node": 68,
+      "mesh": "Ciel_Pneu_0",
+      "before": 2848,
+      "after": 414,
+      "ratio": 0.146
+    },
+    {
+      "node": 69,
+      "mesh": "Ciel_Joint_0",
+      "before": 10752,
+      "after": 1569,
+      "ratio": 0.146
+    },
+    {
+      "node": 70,
+      "mesh": "Ciel_Noir brillant_0",
+      "before": 8448,
+      "after": 1232,
+      "ratio": 0.146
+    },
+    {
+      "node": 71,
+      "mesh": "Ciel_Vitre_0",
+      "before": 384,
+      "after": 384,
+      "ratio": 1
+    },
+    {
+      "node": 72,
+      "mesh": "Ciel_Moket noire_0",
+      "before": 4416,
+      "after": 726,
+      "ratio": 0.146
+    },
+    {
+      "node": 74,
+      "mesh": "Pares-sol_Moket_0",
+      "before": 14800,
+      "after": 2160,
+      "ratio": 0.146
+    },
+    {
+      "node": 75,
+      "mesh": "Pares-sol_Plaf_0",
+      "before": 768,
+      "after": 337,
+      "ratio": 0.146
+    },
+    {
+      "node": 76,
+      "mesh": "Pares-sol_Siege_0",
+      "before": 15360,
+      "after": 2242,
+      "ratio": 0.146
+    },
+    {
+      "node": 77,
+      "mesh": "Pares-sol_Joint_0",
+      "before": 30880,
+      "after": 4508,
+      "ratio": 0.146
+    },
+    {
+      "node": 78,
+      "mesh": "Pares-sol_Argent_0",
+      "before": 19456,
+      "after": 2840,
+      "ratio": 0.146
+    },
+    {
+      "node": 80,
+      "mesh": "Portes_Blanc_0",
+      "before": 21440,
+      "after": 3129,
+      "ratio": 0.146
+    },
+    {
+      "node": 81,
+      "mesh": "Portes_Carros_0",
+      "before": 31280,
+      "after": 31280,
+      "ratio": 1
+    },
+    {
+      "node": 82,
+      "mesh": "Portes_Chrome_0",
+      "before": 11121,
+      "after": 5559,
+      "ratio": 0.5
+    },
+    {
+      "node": 83,
+      "mesh": "Portes_Joint_0",
+      "before": 25120,
+      "after": 3666,
+      "ratio": 0.146
+    },
+    {
+      "node": 84,
+      "mesh": "Portes_Noir brillant_0",
+      "before": 41813,
+      "after": 20905,
+      "ratio": 0.5
+    },
+    {
+      "node": 85,
+      "mesh": "Portes_Moket_0",
+      "before": 5248,
+      "after": 766,
+      "ratio": 0.146
+    },
+    {
+      "node": 86,
+      "mesh": "Portes_Vitre_0",
+      "before": 1920,
+      "after": 1920,
+      "ratio": 1
+    },
+    {
+      "node": 88,
+      "mesh": "Tabord_Siege_0",
+      "before": 51344,
+      "after": 7495,
+      "ratio": 0.146
+    },
+    {
+      "node": 89,
+      "mesh": "Tabord_Noir brillant_0",
+      "before": 111129,
+      "after": 16223,
+      "ratio": 0.146
+    },
+    {
+      "node": 90,
+      "mesh": "Tabord_Noir brillant_0",
+      "before": 38839,
+      "after": 5669,
+      "ratio": 0.146
+    },
+    {
+      "node": 91,
+      "mesh": "Tabord_Argent_0",
+      "before": 6976,
+      "after": 1017,
+      "ratio": 0.146
+    },
+    {
+      "node": 92,
+      "mesh": "Tabord_Joint_0",
+      "before": 109805,
+      "after": 16030,
+      "ratio": 0.146
+    },
+    {
+      "node": 93,
+      "mesh": "Tabord_Joint_0",
+      "before": 110384,
+      "after": 16115,
+      "ratio": 0.146
+    },
+    {
+      "node": 94,
+      "mesh": "Tabord_Joint_0",
+      "before": 107958,
+      "after": 15761,
+      "ratio": 0.146
+    },
+    {
+      "node": 95,
+      "mesh": "Tabord_Joint_0",
+      "before": 85541,
+      "after": 12487,
+      "ratio": 0.146
+    },
+    {
+      "node": 96,
+      "mesh": "Tabord_Compteur_0",
+      "before": 640,
+      "after": 112,
+      "ratio": 0.146
+    },
+    {
+      "node": 97,
+      "mesh": "Tabord_Blanc_0",
+      "before": 6119,
+      "after": 893,
+      "ratio": 0.146
+    },
+    {
+      "node": 98,
+      "mesh": "Tabord_Orange_0",
+      "before": 2208,
+      "after": 412,
+      "ratio": 0.146
+    },
+    {
+      "node": 99,
+      "mesh": "Tabord_Rouge_0",
+      "before": 6336,
+      "after": 924,
+      "ratio": 0.146
+    },
+    {
+      "node": 100,
+      "mesh": "Tabord_Vert_0",
+      "before": 2560,
+      "after": 1626,
+      "ratio": 0.146
+    },
+    {
+      "node": 101,
+      "mesh": "Tabord_Chrome_0",
+      "before": 4160,
+      "after": 606,
+      "ratio": 0.146
+    },
+    {
+      "node": 102,
+      "mesh": "Tabord_POGO_0",
+      "before": 1120,
+      "after": 163,
+      "ratio": 0.146
+    },
+    {
+      "node": 104,
+      "mesh": "Parebrise_Vitre_0",
+      "before": 2688,
+      "after": 2688,
+      "ratio": 1
+    },
+    {
+      "node": 105,
+      "mesh": "Parebrise_Chrome_0",
+      "before": 11520,
+      "after": 5760,
+      "ratio": 0.5
+    },
+    {
+      "node": 107,
+      "mesh": "Caisse_Carros_0",
+      "before": 65338,
+      "after": 65338,
+      "ratio": 1
+    },
+    {
+      "node": 108,
+      "mesh": "Caisse_Noir brillant_0",
+      "before": 52320,
+      "after": 26160,
+      "ratio": 0.5
+    },
+    {
+      "node": 109,
+      "mesh": "Caisse_Vitre_0",
+      "before": 1536,
+      "after": 1536,
+      "ratio": 1
+    },
+    {
+      "node": 111,
+      "mesh": "Phares avt_Noir brillant_0",
+      "before": 4656,
+      "after": 2328,
+      "ratio": 0.5
+    },
+    {
+      "node": 112,
+      "mesh": "Phares avt_Phares_0",
+      "before": 5760,
+      "after": 5760,
+      "ratio": 1
+    },
+    {
+      "node": 113,
+      "mesh": "Phares avt_Blanc_0",
+      "before": 2304,
+      "after": 1152,
+      "ratio": 0.5
+    },
+    {
+      "node": 114,
+      "mesh": "Phares avt_Vitre_0",
+      "before": 768,
+      "after": 768,
+      "ratio": 1
+    },
+    {
+      "node": 115,
+      "mesh": "Phares avt_Chrome_0",
+      "before": 4589,
+      "after": 689,
+      "ratio": 0.146
+    },
+    {
+      "node": 117,
+      "mesh": "Hayon_Chrome_0",
+      "before": 65664,
+      "after": 32832,
+      "ratio": 0.5
+    },
+    {
+      "node": 118,
+      "mesh": "Hayon_Noir brillant_0",
+      "before": 4608,
+      "after": 672,
+      "ratio": 0.146
+    },
+    {
+      "node": 119,
+      "mesh": "Hayon_Vitre_0",
+      "before": 4032,
+      "after": 4032,
+      "ratio": 1
+    },
+    {
+      "node": 120,
+      "mesh": "Hayon_Brun_0",
+      "before": 5312,
+      "after": 775,
+      "ratio": 0.146
+    },
+    {
+      "node": 13,
+      "mesh": "wheel_13_0",
+      "before": 480,
+      "after": 70,
+      "ratio": 0.146
+    },
+    {
+      "node": 13,
+      "mesh": "wheel_13_1",
+      "before": 480,
+      "after": 70,
+      "ratio": 0.146
+    },
+    {
+      "node": 13,
+      "mesh": "wheel_13_2",
+      "before": 50442,
+      "after": 26901,
+      "ratio": 0.146
+    },
+    {
+      "node": 13,
+      "mesh": "wheel_13_3",
+      "before": 480,
+      "after": 70,
+      "ratio": 0.146
+    },
+    {
+      "node": 14,
+      "mesh": "wheel_14_2",
+      "before": 39973,
+      "after": 21566,
+      "ratio": 0.146
+    },
+    {
+      "node": 14,
+      "mesh": "wheel_14_3",
+      "before": 15933,
+      "after": 8956,
+      "ratio": 0.146
+    },
+    {
+      "node": 15,
+      "mesh": "wheel_15_0",
+      "before": 23499,
+      "after": 12697,
+      "ratio": 0.146
+    },
+    {
+      "node": 15,
+      "mesh": "wheel_15_1",
+      "before": 22095,
+      "after": 12261,
+      "ratio": 0.146
+    },
+    {
+      "node": 15,
+      "mesh": "wheel_15_3",
+      "before": 10325,
+      "after": 6979,
+      "ratio": 0.146
+    },
+    {
+      "node": 16,
+      "mesh": "wheel_16_0",
+      "before": 14435,
+      "after": 4691,
+      "ratio": 0.146
+    },
+    {
+      "node": 16,
+      "mesh": "wheel_16_1",
+      "before": 43701,
+      "after": 22105,
+      "ratio": 0.146
+    },
+    {
+      "node": 16,
+      "mesh": "wheel_16_3",
+      "before": 641,
+      "after": 350,
+      "ratio": 0.146
+    },
+    {
+      "node": 17,
+      "mesh": "wheel_17_0",
+      "before": 12176,
+      "after": 6630,
+      "ratio": 0.146
+    },
+    {
+      "node": 17,
+      "mesh": "wheel_17_1",
+      "before": 27088,
+      "after": 14944,
+      "ratio": 0.146
+    },
+    {
+      "node": 17,
+      "mesh": "wheel_17_2",
+      "before": 2951,
+      "after": 1106,
+      "ratio": 0.146
+    },
+    {
+      "node": 17,
+      "mesh": "wheel_17_3",
+      "before": 12661,
+      "after": 4084,
+      "ratio": 0.146
+    },
+    {
+      "node": 18,
+      "mesh": "wheel_18_0",
+      "before": 42774,
+      "after": 23187,
+      "ratio": 0.146
+    },
+    {
+      "node": 18,
+      "mesh": "wheel_18_3",
+      "before": 10450,
+      "after": 5869,
+      "ratio": 0.146
+    },
+    {
+      "node": 19,
+      "mesh": "wheel_19_3",
+      "before": 42876,
+      "after": 23245,
+      "ratio": 0.146
+    },
+    {
+      "node": 45,
+      "mesh": "wheel_45_0",
+      "before": 15104,
+      "after": 2205,
+      "ratio": 0.146
+    },
+    {
+      "node": 45,
+      "mesh": "wheel_45_1",
+      "before": 15104,
+      "after": 2204,
+      "ratio": 0.146
+    },
+    {
+      "node": 45,
+      "mesh": "wheel_45_2",
+      "before": 15104,
+      "after": 2205,
+      "ratio": 0.146
+    },
+    {
+      "node": 45,
+      "mesh": "wheel_45_3",
+      "before": 15104,
+      "after": 2204,
+      "ratio": 0.146
+    },
+    {
+      "node": 46,
+      "mesh": "wheel_46_0",
+      "before": 16128,
+      "after": 2354,
+      "ratio": 0.146
+    },
+    {
+      "node": 46,
+      "mesh": "wheel_46_1",
+      "before": 16128,
+      "after": 2354,
+      "ratio": 0.146
+    },
+    {
+      "node": 46,
+      "mesh": "wheel_46_2",
+      "before": 16128,
+      "after": 2354,
+      "ratio": 0.146
+    },
+    {
+      "node": 46,
+      "mesh": "wheel_46_3",
+      "before": 16128,
+      "after": 2354,
+      "ratio": 0.146
+    },
+    {
+      "node": 47,
+      "mesh": "wheel_47_0",
+      "before": 6144,
+      "after": 1144,
+      "ratio": 0.146
+    },
+    {
+      "node": 47,
+      "mesh": "wheel_47_1",
+      "before": 6144,
+      "after": 1110,
+      "ratio": 0.146
+    },
+    {
+      "node": 47,
+      "mesh": "wheel_47_2",
+      "before": 6144,
+      "after": 1142,
+      "ratio": 0.146
+    },
+    {
+      "node": 47,
+      "mesh": "wheel_47_3",
+      "before": 6144,
+      "after": 1104,
+      "ratio": 0.146
+    }
+  ],
+  "textureReport": [
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        512
+      ],
+      "outputSize": [
+        1024,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        512
+      ],
+      "outputSize": [
+        1024,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        256
+      ],
+      "outputSize": [
+        1024,
+        256
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        512
+      ],
+      "outputSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "outputSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        256,
+        128
+      ],
+      "outputSize": [
+        256,
+        128
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        256
+      ],
+      "outputSize": [
+        1024,
+        256
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        512
+      ],
+      "outputSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        512,
+        256
+      ],
+      "outputSize": [
+        512,
+        256
+      ]
+    },
+    {
+      "name": "alpine-a310-v6-1977-lamp-zones",
+      "normal": false,
+      "lossless": false,
+      "sourceSize": [
+        1024,
+        256
+      ],
+      "outputSize": [
+        1024,
+        256
+      ]
+    }
+  ],
+  "transformations": [
+    "geometry simplified from 2844295 to 796233 triangles; named body, glass and lamp nodes retained",
+    "source node poses corrected and specified background nodes excluded",
+    "moving parts separated with their original UVs",
+    "colour and scalar textures capped at 2048 and encoded WebP quality 92",
+    "meshopt compression",
+    "recorded material corrections applied",
+    "Darkens only the 19 wheel-only Joint tyre meshes through a cloned rubber material, preserving the original fine tread geometry, wheel hardware, body and cabin. Garage-only albedo compensation restores the original tyre base colour in the showroom. No donor textures or geometry are added."
+  ],
+  "packages": [
+    "@gltf-transform/core@4.5.1",
+    "@gltf-transform/extensions@4.5.1",
+    "@gltf-transform/functions@4.5.1",
+    "meshoptimizer@1.3.0",
+    "sharp@0.35.6"
+  ],
+  "tyreMaterialCorrection": {
+    "sourceModel": "26367291ae7bf6c628377c955893b4d932b82ab65281e8af119ed4c4b1cf1745",
+    "sourceAdapter": "ec1b498c235d9192a62cb1c456309f97a29049b4cf654fe8ff2666640d42818c",
+    "outputModel": "b7c4adf07d0702a76f2cefeef5b689fea3d6cce97b58d37df37060cf2b902aaa",
+    "tyreIds": [
+      121,
+      127,
+      130,
+      133,
+      137,
+      122,
+      128,
+      131,
+      134,
+      123,
+      125,
+      135,
+      124,
+      126,
+      129,
+      132,
+      136,
+      138,
+      139
+    ],
+    "sourceMaterial": 0,
+    "outputMaterial": 22311,
+    "originalColour": [
+      0.0352175,
+      0.0352175,
+      0.0352175,
+      1
+    ],
+    "outdoorColour": [
+      0.012,
+      0.012,
+      0.012,
+      1
+    ],
+    "garageLift": 0.0232175,
+    "originalBinaryUnchanged": true,
+    "originalImagesUnchanged": true,
+    "originalGltfTablesPreserved": true,
+    "renderedMeshesPreserved": 118,
+    "tyreMeshes": 19,
+    "wheelCentresUnchanged": true,
+    "allGeometryBoundsAndTransformsUnchanged": true,
+    "nonTyreMaterialsUnchanged": true,
+    "garageAlbedoMatchesOriginal": true,
+    "geometryPassed": true,
+    "bitmapPlaceholdersUsed": true,
+    "packedBytesBefore": 7793858,
+    "packedBytesAfter": 7788469,
+    "visualAcceptancePending": true,
+    "installed": false,
+    "aaaPassed": false
+  },
+  "packedBytes": 7788469,
+  "packedSha256": "b7c4adf07d0702a76f2cefeef5b689fea3d6cce97b58d37df37060cf2b902aaa",
+  "cabinOcclusion": {
+    "round": "R2733E2",
+    "sourcePackedBytes": 7788469,
+    "sourcePackedSha256": "b7c4adf07d0702a76f2cefeef5b689fea3d6cce97b58d37df37060cf2b902aaa",
+    "bakeReport": "09-neon-rain/development/japan-rebuild-20261215/qa/r2733d2-cabin-bake/result.json",
+    "bakeReportSha256": "d2552083a92ecf2d0f2ecc60a99483791f6237613d4f9111e52f1373344de492",
+    "attribute": "_CABIN_OCCLUSION",
+    "nodes": [
+      21,
+      22,
+      23,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      35,
+      36,
+      37,
+      39,
+      40,
+      41,
+      42,
+      43,
+      60,
+      62,
+      63,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      72,
+      74,
+      75,
+      76,
+      77,
+      78,
+      80,
+      83,
+      85,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102
+    ],
+    "primitives": [
+      {
+        "node": 21,
+        "sourceMesh": 8,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 8,
+        "name": "Volant_Joint_0",
+        "vertices": 2160,
+        "triangles": 3363,
+        "protected": false,
+        "valuesSha256": "f2ee00a71e998b5e4d1576d482ec93f871dcd05fd85026c69c2e0f74343834b8",
+        "values": {
+          "mean": 0.4765916945481742,
+          "p10": 0.3109374940395355,
+          "p50": 0.453125,
+          "p90": 0.7046874761581421,
+          "min": 0.30000001192092896,
+          "max": 0.9781249761581421
+        }
+      },
+      {
+        "node": 22,
+        "sourceMesh": 9,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 9,
+        "name": "Volant_Argent_0",
+        "vertices": 1641,
+        "triangles": 3275,
+        "protected": false,
+        "valuesSha256": "538d44c095b066974a2bd688d7afedf305acfb305ac346b9742869b941c43001",
+        "values": {
+          "mean": 0.40396278313861106,
+          "p10": 0.30000001192092896,
+          "p50": 0.37812501192092896,
+          "p90": 0.5296875238418579,
+          "min": 0.30000001192092896,
+          "max": 0.715624988079071
+        }
+      },
+      {
+        "node": 23,
+        "sourceMesh": 10,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 10,
+        "name": "Volant_Noir_brillant_0",
+        "vertices": 4237,
+        "triangles": 7960,
+        "protected": false,
+        "valuesSha256": "9aab265fa9db7b250885383348ce2831f879df393da4eba57b9f00a841a57b8a",
+        "values": {
+          "mean": 0.42552572047060494,
+          "p10": 0.30000001192092896,
+          "p50": 0.40937501192092896,
+          "p90": 0.5700000047683716,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 25,
+        "sourceMesh": 11,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 11,
+        "name": "Indicateurs_Joint_0",
+        "vertices": 11251,
+        "triangles": 16367,
+        "protected": false,
+        "valuesSha256": "f0646df8015e70b678d8c2d0a5a08630c47a858faf0f4ed016745dda7d96a657",
+        "values": {
+          "mean": 0.4333431906577651,
+          "p10": 0.30000001192092896,
+          "p50": 0.3984375,
+          "p90": 0.6171875,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 26,
+        "sourceMesh": 12,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 12,
+        "name": "Indicateurs_Joint_0_1",
+        "vertices": 4083,
+        "triangles": 3951,
+        "protected": false,
+        "valuesSha256": "58627bcfea0cd09870be9d0a87a5c159ec843a7ca40bfdd67939437b696a4744",
+        "values": {
+          "mean": 0.43487980376409896,
+          "p10": 0.30000001192092896,
+          "p50": 0.3984375,
+          "p90": 0.6390625238418579,
+          "min": 0.30000001192092896,
+          "max": 0.770312488079071
+        }
+      },
+      {
+        "node": 27,
+        "sourceMesh": 13,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 13,
+        "name": "Indicateurs_Blanc_0",
+        "vertices": 477,
+        "triangles": 538,
+        "protected": false,
+        "valuesSha256": "6a99ac8d0ac12faa16c8ccb9867761eafcceeb7f30c52787f8277c55d7e36d5d",
+        "values": {
+          "mean": 0.43042981037303835,
+          "p10": 0.39406249523162845,
+          "p50": 0.44218748807907104,
+          "p90": 0.453125,
+          "min": 0.30000001192092896,
+          "max": 0.46406251192092896
+        }
+      },
+      {
+        "node": 29,
+        "sourceMesh": 14,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 14,
+        "name": "Pommeau_Joint_0",
+        "vertices": 1762,
+        "triangles": 2703,
+        "protected": false,
+        "valuesSha256": "354e7e5a94788321127e7c22ee07103bb4657299a74c132d5ae73013ae0dd951",
+        "values": {
+          "mean": 0.43285520648780396,
+          "p10": 0.30000001192092896,
+          "p50": 0.40937501192092896,
+          "p90": 0.6078906416893007,
+          "min": 0.30000001192092896,
+          "max": 0.710156261920929
+        }
+      },
+      {
+        "node": 30,
+        "sourceMesh": 15,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 15,
+        "name": "Pommeau_Cuir_0",
+        "vertices": 1740,
+        "triangles": 2414,
+        "protected": false,
+        "valuesSha256": "24abd58b5d483a33879fa673ec05bdd3bed5eca5239ffa5198221fb281b43772",
+        "values": {
+          "mean": 0.41555193986358313,
+          "p10": 0.3109374940395355,
+          "p50": 0.4166666567325592,
+          "p90": 0.5078125,
+          "min": 0.30000001192092896,
+          "max": 0.5953124761581421
+        }
+      },
+      {
+        "node": 31,
+        "sourceMesh": 16,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 16,
+        "name": "Pommeau_Noir_brillant_0",
+        "vertices": 205,
+        "triangles": 218,
+        "protected": false,
+        "valuesSha256": "d88a5aea031f0bcd4369617423899caf2a0e2ab1e8b999b94991c818043077ef",
+        "values": {
+          "mean": 0.6687900115803974,
+          "p10": 0.6499999761581421,
+          "p50": 0.671875,
+          "p90": 0.682812511920929,
+          "min": 0.6390625238418579,
+          "max": 0.7010416984558105
+        }
+      },
+      {
+        "node": 32,
+        "sourceMesh": 17,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 17,
+        "name": "Pommeau_Chrome_0",
+        "vertices": 160,
+        "triangles": 160,
+        "protected": false,
+        "valuesSha256": "2a99f89250345805786338f270a107cdefd2ddcd7b936902afa9a5e65412ff4c",
+        "values": {
+          "mean": 0.6702799458056689,
+          "p10": 0.6499999761581421,
+          "p50": 0.671875,
+          "p90": 0.6937500238418579,
+          "min": 0.6390625238418579,
+          "max": 0.7046874761581421
+        }
+      },
+      {
+        "node": 33,
+        "sourceMesh": 18,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 18,
+        "name": "Pommeau_Blanc_0",
+        "vertices": 775,
+        "triangles": 908,
+        "protected": false,
+        "valuesSha256": "62a5aea542fad6e12384878801b2b09c2eef4a0e280a84ca700a003271178221",
+        "values": {
+          "mean": 0.6606041038805439,
+          "p10": 0.3656249940395355,
+          "p50": 0.671875,
+          "p90": 1,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 35,
+        "sourceMesh": 19,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 19,
+        "name": "Levitre_Noir_brillant_0",
+        "vertices": 540,
+        "triangles": 721,
+        "protected": false,
+        "valuesSha256": "169e83b0746f73d3c212c17b2e8502a8c6f4995967f3d5ae662f53e9abf501e0",
+        "values": {
+          "mean": 0.4487949937582016,
+          "p10": 0.3656249940395355,
+          "p50": 0.44218748807907104,
+          "p90": 0.551562488079071,
+          "min": 0.3218750059604645,
+          "max": 0.606249988079071
+        }
+      },
+      {
+        "node": 36,
+        "sourceMesh": 20,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 20,
+        "name": "Levitre_Joint_0",
+        "vertices": 1321,
+        "triangles": 2106,
+        "protected": false,
+        "valuesSha256": "4516d8c8b88cba02ddea7c166f5b04a2f0ace7ed114d11510ae53c05e500163c",
+        "values": {
+          "mean": 0.41397525452466555,
+          "p10": 0.30000001192092896,
+          "p50": 0.4312500059604645,
+          "p90": 0.5406249761581421,
+          "min": 0.30000001192092896,
+          "max": 0.606249988079071
+        }
+      },
+      {
+        "node": 37,
+        "sourceMesh": 21,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 21,
+        "name": "Levitre_Blanc_0",
+        "vertices": 277,
+        "triangles": 269,
+        "protected": false,
+        "valuesSha256": "d409eab26677f52524a31e1d877699498c8eee2abfa07cec9c3a2537e5dc878e",
+        "values": {
+          "mean": 0.5470423895314283,
+          "p10": 0.38749998807907104,
+          "p50": 0.4749999940395355,
+          "p90": 1,
+          "min": 0.38749998807907104,
+          "max": 1
+        }
+      },
+      {
+        "node": 39,
+        "sourceMesh": 22,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 22,
+        "name": "Sieges_Siege_0",
+        "vertices": 11656,
+        "triangles": 16386,
+        "protected": false,
+        "valuesSha256": "89c38f35f5096d1fa58308b22c790ee196d7a03d76a0708fc4b40c29729db109",
+        "values": {
+          "mean": 0.3705912687334404,
+          "p10": 0.30000001192092896,
+          "p50": 0.33281248807907104,
+          "p90": 0.49687498807907104,
+          "min": 0.30000001192092896,
+          "max": 0.9671875238418579
+        }
+      },
+      {
+        "node": 40,
+        "sourceMesh": 23,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 23,
+        "name": "Sieges_Siege_0_1",
+        "vertices": 8512,
+        "triangles": 10615,
+        "protected": false,
+        "valuesSha256": "da03093acc0ce45bf54fd64245753e9cc782a8be45b36c5ab1092009cc9f4bda",
+        "values": {
+          "mean": 0.40635667269685327,
+          "p10": 0.30000001192092896,
+          "p50": 0.35468751192092896,
+          "p90": 0.5665560007095339,
+          "min": 0.30000001192092896,
+          "max": 0.989062488079071
+        }
+      },
+      {
+        "node": 41,
+        "sourceMesh": 24,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 24,
+        "name": "Sieges_Joint_0",
+        "vertices": 367,
+        "triangles": 531,
+        "protected": false,
+        "valuesSha256": "d65a7be0b781b7b58fca24fc23e8f6d5d2a12602b53d70475734a02ca4ffef41",
+        "values": {
+          "mean": 0.5049935670249793,
+          "p10": 0.30000001192092896,
+          "p50": 0.46406251192092896,
+          "p90": 0.7885416626930238,
+          "min": 0.30000001192092896,
+          "max": 0.9234374761581421
+        }
+      },
+      {
+        "node": 42,
+        "sourceMesh": 25,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 25,
+        "name": "Sieges_Noir_brillant_0",
+        "vertices": 2589,
+        "triangles": 3540,
+        "protected": false,
+        "valuesSha256": "12b40e9f3442f54c6c46c2d99adf5680d9078746e9b99bf3312058dbe420df96",
+        "values": {
+          "mean": 0.48882183852735384,
+          "p10": 0.30000001192092896,
+          "p50": 0.453125,
+          "p90": 0.7265625,
+          "min": 0.30000001192092896,
+          "max": 0.901562511920929
+        }
+      },
+      {
+        "node": 43,
+        "sourceMesh": 26,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 26,
+        "name": "Sieges_Blanc_0",
+        "vertices": 86,
+        "triangles": 81,
+        "protected": false,
+        "valuesSha256": "e3d81b28c368d7a0f16f1dc1b042c4741df799da777cb08da29f3c4747ec57d6",
+        "values": {
+          "mean": 0.5752434640429741,
+          "p10": 0.30000001192092896,
+          "p50": 0.6937500238418579,
+          "p90": 1,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 60,
+        "sourceMesh": 36,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 32,
+        "name": "Plancher_Joint_0",
+        "vertices": 3552,
+        "triangles": 5597,
+        "protected": false,
+        "valuesSha256": "227aeb858314faf839060a4b769c93f87a9e6a9e0413ebd04776bff2264e2663",
+        "values": {
+          "mean": 0.32615999355576597,
+          "p10": 0.30000001192092896,
+          "p50": 0.30000001192092896,
+          "p90": 0.3656249940395355,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 62,
+        "sourceMesh": 37,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 33,
+        "name": "Tapis_Moket_noire_0",
+        "vertices": 1035,
+        "triangles": 1096,
+        "protected": false,
+        "valuesSha256": "57a986decd442721f611ba15b30b4216e114a12729b5a9797718b51fc602b0e6",
+        "values": {
+          "mean": 0.3199209601694835,
+          "p10": 0.30000001192092896,
+          "p50": 0.3109374940395355,
+          "p90": 0.34375,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 63,
+        "sourceMesh": 38,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 34,
+        "name": "Tapis_Rouge_0",
+        "vertices": 1154,
+        "triangles": 1597,
+        "protected": false,
+        "valuesSha256": "5015c832bfd8b49b602e024ea4ed62e697c75fee7a9eec6ffc2bb539a3c250d7",
+        "values": {
+          "mean": 0.3095936036089264,
+          "p10": 0.30000001192092896,
+          "p50": 0.30000001192092896,
+          "p90": 0.326031243801117,
+          "min": 0.30000001192092896,
+          "max": 0.628125011920929
+        }
+      },
+      {
+        "node": 65,
+        "sourceMesh": 39,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 35,
+        "name": "Ciel_Chrome_0",
+        "vertices": 2435,
+        "triangles": 3428,
+        "protected": false,
+        "valuesSha256": "faab01b0ee6d501fb1108f12eee0735d897c667cde6c1cb609163457fe62436f",
+        "values": {
+          "mean": 0.31624570927091206,
+          "p10": 0.30000001192092896,
+          "p50": 0.3109374940395355,
+          "p90": 0.34375,
+          "min": 0.30000001192092896,
+          "max": 0.4440104067325592
+        }
+      },
+      {
+        "node": 66,
+        "sourceMesh": 40,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 36,
+        "name": "Ciel_Blanc_0_1",
+        "vertices": 1237,
+        "triangles": 1727,
+        "protected": false,
+        "valuesSha256": "b6cad02ecc5f0b49355cea888a1b7892d6f7162358788e7764ca7d9ca9ecef46",
+        "values": {
+          "mean": 0.3372532656429849,
+          "p10": 0.30000001192092896,
+          "p50": 0.30000001192092896,
+          "p90": 0.38749998807907104,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 66,
+        "sourceMesh": 40,
+        "sourcePrimitive": 1,
+        "runtimePrimitive": 37,
+        "name": "Ciel_Blanc_0_2",
+        "vertices": 94,
+        "triangles": 128,
+        "protected": false,
+        "valuesSha256": "0f6d60ecdeb58b9f12ef181fa74424fd464e06ae4d4b05b061af342d917743d7",
+        "values": {
+          "mean": 0.32047581862896046,
+          "p10": 0.30000001192092896,
+          "p50": 0.30292968451976776,
+          "p90": 0.3765625059604645,
+          "min": 0.30000001192092896,
+          "max": 0.46406251192092896
+        }
+      },
+      {
+        "node": 66,
+        "sourceMesh": 40,
+        "sourcePrimitive": 2,
+        "runtimePrimitive": 38,
+        "name": "Ciel_Blanc_0_3",
+        "vertices": 94,
+        "triangles": 128,
+        "protected": false,
+        "valuesSha256": "a83a49eece8914e851fe793daca81fb4fbfdce4ed7e034cbff0d3c4805e6dad9",
+        "values": {
+          "mean": 0.32023936605199854,
+          "p10": 0.30000001192092896,
+          "p50": 0.3038736879825592,
+          "p90": 0.3650781184434891,
+          "min": 0.30000001192092896,
+          "max": 0.46953123807907104
+        }
+      },
+      {
+        "node": 67,
+        "sourceMesh": 41,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 39,
+        "name": "Ciel_Siege_0",
+        "vertices": 865,
+        "triangles": 971,
+        "protected": false,
+        "valuesSha256": "12c15061145f42123ec33f0dcf7dcb99c1e0a79b1a2e78829277ad6030755410",
+        "values": {
+          "mean": 0.3231100039330521,
+          "p10": 0.30000001192092896,
+          "p50": 0.3218750059604645,
+          "p90": 0.34375,
+          "min": 0.30000001192092896,
+          "max": 0.46406251192092896
+        }
+      },
+      {
+        "node": 68,
+        "sourceMesh": 42,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 40,
+        "name": "Ciel_Pneu_0",
+        "vertices": 396,
+        "triangles": 414,
+        "protected": false,
+        "valuesSha256": "22406b599c966fc55474a6bab42fa1266e930863f7660812e47d74b3eadf0083",
+        "values": {
+          "mean": 0.3178963494872806,
+          "p10": 0.30000001192092896,
+          "p50": 0.3109374940395355,
+          "p90": 0.34375,
+          "min": 0.30000001192092896,
+          "max": 0.40937501192092896
+        }
+      },
+      {
+        "node": 69,
+        "sourceMesh": 43,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 41,
+        "name": "Ciel_Joint_0",
+        "vertices": 1140,
+        "triangles": 1569,
+        "protected": false,
+        "valuesSha256": "fa3ad2e2d3fee3facb38761a56d10b109344647739dba4017d6cfb33ec9636fe",
+        "values": {
+          "mean": 0.3129278094360703,
+          "p10": 0.30000001192092896,
+          "p50": 0.30000001192092896,
+          "p90": 0.34375,
+          "min": 0.30000001192092896,
+          "max": 0.40937501192092896
+        }
+      },
+      {
+        "node": 70,
+        "sourceMesh": 44,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 42,
+        "name": "Ciel_Noir_brillant_0",
+        "vertices": 977,
+        "triangles": 1232,
+        "protected": false,
+        "valuesSha256": "fda0fbc7c126db4b353a6e6749263245b80e1d6651143dc6c83e64b9c08f214e",
+        "values": {
+          "mean": 0.3158354279084728,
+          "p10": 0.30000001192092896,
+          "p50": 0.30000001192092896,
+          "p90": 0.35468751192092896,
+          "min": 0.30000001192092896,
+          "max": 0.4203124940395355
+        }
+      },
+      {
+        "node": 72,
+        "sourceMesh": 46,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 43,
+        "name": "Ciel_Moket_noire_0",
+        "vertices": 563,
+        "triangles": 726,
+        "protected": false,
+        "valuesSha256": "5799163df0b1b57d902a01e43c204b3c481d72294fc6853d0d5aab5e6cdf1514",
+        "values": {
+          "mean": 0.5384848045836969,
+          "p10": 0.42416666746139525,
+          "p50": 0.5160156488418579,
+          "p90": 0.7061458349227906,
+          "min": 0.30000001192092896,
+          "max": 0.881054699420929
+        }
+      },
+      {
+        "node": 74,
+        "sourceMesh": 47,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 44,
+        "name": "Pares-sol_Moket_0",
+        "vertices": 1709,
+        "triangles": 2160,
+        "protected": false,
+        "valuesSha256": "3c34aafa1eafac268e84b0795677db208983c622a7f6c661545cd54d5201a6c0",
+        "values": {
+          "mean": 0.36724217779249946,
+          "p10": 0.30000001192092896,
+          "p50": 0.34375,
+          "p90": 0.4749999940395355,
+          "min": 0.30000001192092896,
+          "max": 0.7637500166893005
+        }
+      },
+      {
+        "node": 75,
+        "sourceMesh": 48,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 45,
+        "name": "Pares-sol_Plaf_0",
+        "vertices": 235,
+        "triangles": 337,
+        "protected": false,
+        "valuesSha256": "9b2075cf2019721816f75964242ee477d48a25126e51785a363404cc6bd02f27",
+        "values": {
+          "mean": 0.34755430082057387,
+          "p10": 0.3218750059604645,
+          "p50": 0.34375,
+          "p90": 0.3765625059604645,
+          "min": 0.30000001192092896,
+          "max": 0.3984375
+        }
+      },
+      {
+        "node": 76,
+        "sourceMesh": 49,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 46,
+        "name": "Pares-sol_Siege_0",
+        "vertices": 1563,
+        "triangles": 2242,
+        "protected": false,
+        "valuesSha256": "cdfe63f8b0c12a4b234c22a4c7592db2b8c8390010dc67f7064493eddb1f8af5",
+        "values": {
+          "mean": 0.36969480448553216,
+          "p10": 0.30000001192092896,
+          "p50": 0.3492187559604645,
+          "p90": 0.48046875,
+          "min": 0.30000001192092896,
+          "max": 0.6664062738418579
+        }
+      },
+      {
+        "node": 77,
+        "sourceMesh": 50,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 47,
+        "name": "Pares-sol_Joint_0",
+        "vertices": 2921,
+        "triangles": 4508,
+        "protected": false,
+        "valuesSha256": "17423835f6a8b826dcaf148f2a6c235113120d2996ec6e1279204b10a310edc7",
+        "values": {
+          "mean": 0.3358132864301721,
+          "p10": 0.30000001192092896,
+          "p50": 0.3109374940395355,
+          "p90": 0.41593751311302185,
+          "min": 0.30000001192092896,
+          "max": 0.518750011920929
+        }
+      },
+      {
+        "node": 78,
+        "sourceMesh": 51,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 48,
+        "name": "Pares-sol_Argent_0",
+        "vertices": 1990,
+        "triangles": 2840,
+        "protected": false,
+        "valuesSha256": "626945c6a19694ae6a685a19c37cd5a4ccf504ee0ba73b4ee7c9ca83990d765c",
+        "values": {
+          "mean": 0.33815173042479474,
+          "p10": 0.30000001192092896,
+          "p50": 0.30000001192092896,
+          "p90": 0.453125,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 80,
+        "sourceMesh": 52,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 49,
+        "name": "Portes_Blanc_0",
+        "vertices": 2117,
+        "triangles": 3129,
+        "protected": false,
+        "valuesSha256": "0a6dd000419c8027d68ed4a25c95a652fdc753d3c7ba36878b19e5cb90c4488f",
+        "values": {
+          "mean": 0.3326937785450445,
+          "p10": 0.30000001192092896,
+          "p50": 0.33281248807907104,
+          "p90": 0.3656249940395355,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 83,
+        "sourceMesh": 55,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 52,
+        "name": "Portes_Joint_0",
+        "vertices": 2711,
+        "triangles": 3666,
+        "protected": false,
+        "valuesSha256": "7e4e8f432ec27e91cc260b7deead01df4eb36791488749686e7b4bc8a47c265c",
+        "values": {
+          "mean": 0.34375833072199763,
+          "p10": 0.30000001192092896,
+          "p50": 0.3109374940395355,
+          "p90": 0.42578125,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 85,
+        "sourceMesh": 57,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 54,
+        "name": "Portes_Moket_0",
+        "vertices": 592,
+        "triangles": 766,
+        "protected": false,
+        "valuesSha256": "128496a54d6752b76a7ec47fbb060f112a5764be37887ecfa04a414f7df84a0a",
+        "values": {
+          "mean": 0.3107824114629546,
+          "p10": 0.30000001192092896,
+          "p50": 0.30000001192092896,
+          "p90": 0.33645832538604736,
+          "min": 0.30000001192092896,
+          "max": 0.40937501192092896
+        }
+      },
+      {
+        "node": 88,
+        "sourceMesh": 59,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 55,
+        "name": "Tabord_Siege_0",
+        "vertices": 5231,
+        "triangles": 7495,
+        "protected": false,
+        "valuesSha256": "20f311805e786aa667b8f5a58a35d5e50c8fa9137b9169b72dbc1a8bff4f2abe",
+        "values": {
+          "mean": 0.3759985244073596,
+          "p10": 0.30000001192092896,
+          "p50": 0.32499998807907104,
+          "p90": 0.5078125,
+          "min": 0.30000001192092896,
+          "max": 0.9781249761581421
+        }
+      },
+      {
+        "node": 89,
+        "sourceMesh": 60,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 56,
+        "name": "Tabord_Noir_brillant_0",
+        "vertices": 11540,
+        "triangles": 16223,
+        "protected": false,
+        "valuesSha256": "0395e80d589c1edd040462b64925e17bfa1a3b5bb5e500e13d9033249d338b80",
+        "values": {
+          "mean": 0.33716537727227036,
+          "p10": 0.30000001192092896,
+          "p50": 0.3218750059604645,
+          "p90": 0.3984375,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 90,
+        "sourceMesh": 61,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 57,
+        "name": "Tabord_Noir_brillant_0_1",
+        "vertices": 4864,
+        "triangles": 5669,
+        "protected": false,
+        "valuesSha256": "f5fe6dad5077df00c61360722b8fd75424f39f1ffa02fe280c19e916c590d9f7",
+        "values": {
+          "mean": 0.35004423940431717,
+          "p10": 0.30000001192092896,
+          "p50": 0.33281248807907104,
+          "p90": 0.40937501192092896,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 91,
+        "sourceMesh": 62,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 58,
+        "name": "Tabord_Argent_0",
+        "vertices": 898,
+        "triangles": 1017,
+        "protected": false,
+        "valuesSha256": "0484f37807ccfd1666181badfd437e175e5d8158ce92e3a974df271872c4c5a6",
+        "values": {
+          "mean": 0.3662402182817459,
+          "p10": 0.30000001192092896,
+          "p50": 0.3656249940395355,
+          "p90": 0.40937501192092896,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 92,
+        "sourceMesh": 63,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 59,
+        "name": "Tabord_Joint_0",
+        "vertices": 12150,
+        "triangles": 16030,
+        "protected": false,
+        "valuesSha256": "972f7caa472395e86e20b3596db94adefbe8c8997d3cda063c377650162990e5",
+        "values": {
+          "mean": 0.4570076397024555,
+          "p10": 0.30000001192092896,
+          "p50": 0.34375,
+          "p90": 0.7593749761581421,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 93,
+        "sourceMesh": 64,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 60,
+        "name": "Tabord_Joint_0_1",
+        "vertices": 12317,
+        "triangles": 16115,
+        "protected": false,
+        "valuesSha256": "8c56e7b157c3f481e21dfc9a40a29ef688850fb33545920ccba9a36a1b1c3e23",
+        "values": {
+          "mean": 0.4151111696170427,
+          "p10": 0.30000001192092896,
+          "p50": 0.3218750059604645,
+          "p90": 0.6937500238418579,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 94,
+        "sourceMesh": 65,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 61,
+        "name": "Tabord_Joint_0_2",
+        "vertices": 11706,
+        "triangles": 15761,
+        "protected": false,
+        "valuesSha256": "365771344e22da6143fa66e0f2fdc41322ffe17fff35eb37000963914890f2b7",
+        "values": {
+          "mean": 0.39968298301266214,
+          "p10": 0.30000001192092896,
+          "p50": 0.34375,
+          "p90": 0.573437511920929,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 95,
+        "sourceMesh": 66,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 62,
+        "name": "Tabord_Joint_0_3",
+        "vertices": 9714,
+        "triangles": 12487,
+        "protected": false,
+        "valuesSha256": "c86ff31fc8bb09f5f86fc170a4701e3a61a88753dcd4e5ffd0fa3249a83e78ac",
+        "values": {
+          "mean": 0.44822203167149477,
+          "p10": 0.30000001192092896,
+          "p50": 0.3109374940395355,
+          "p90": 0.78125,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 96,
+        "sourceMesh": 67,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 63,
+        "name": "Tabord_Compteur_0",
+        "vertices": 121,
+        "triangles": 112,
+        "protected": true,
+        "valuesSha256": "179df8d6926d9886b5cad601d78931cfc1d7adaa081379d0b5aecaf004a1fcef",
+        "values": {
+          "mean": 1,
+          "p10": 1,
+          "p50": 1,
+          "p90": 1,
+          "min": 1,
+          "max": 1
+        }
+      },
+      {
+        "node": 97,
+        "sourceMesh": 68,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 64,
+        "name": "Tabord_Blanc_0",
+        "vertices": 996,
+        "triangles": 893,
+        "protected": false,
+        "valuesSha256": "6e754dde5a3ab3c569b1984d887c04766931dd29db0f8067f52833349494275f",
+        "values": {
+          "mean": 0.6644782955687208,
+          "p10": 0.34375,
+          "p50": 0.4476562440395355,
+          "p90": 1,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 98,
+        "sourceMesh": 69,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 65,
+        "name": "Tabord_Orange_0",
+        "vertices": 329,
+        "triangles": 412,
+        "protected": false,
+        "valuesSha256": "3414548ce64904b555af25e9f4219f90bb9dfc271ad276bf4e50ae24e4f28387",
+        "values": {
+          "mean": 0.37016809838158743,
+          "p10": 0.30000001192092896,
+          "p50": 0.3656249940395355,
+          "p90": 0.44218748807907104,
+          "min": 0.30000001192092896,
+          "max": 0.4859375059604645
+        }
+      },
+      {
+        "node": 99,
+        "sourceMesh": 70,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 66,
+        "name": "Tabord_Rouge_0",
+        "vertices": 727,
+        "triangles": 924,
+        "protected": false,
+        "valuesSha256": "1da6667b26dba23743597509013e4ca0206a7db15018cbe84b2fd1a4f00a2c0d",
+        "values": {
+          "mean": 0.3651049397014686,
+          "p10": 0.30000001192092896,
+          "p50": 0.35468751192092896,
+          "p90": 0.44218748807907104,
+          "min": 0.30000001192092896,
+          "max": 0.5406249761581421
+        }
+      },
+      {
+        "node": 100,
+        "sourceMesh": 71,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 67,
+        "name": "Tabord_Vert_0",
+        "vertices": 893,
+        "triangles": 1626,
+        "protected": false,
+        "valuesSha256": "709ad20fd00235802a75bb3570406d6ba1e46f97c0b51e1f2677f71224111db7",
+        "values": {
+          "mean": 0.379241481106332,
+          "p10": 0.30000001192092896,
+          "p50": 0.35468751192092896,
+          "p90": 0.518750011920929,
+          "min": 0.30000001192092896,
+          "max": 0.606249988079071
+        }
+      },
+      {
+        "node": 101,
+        "sourceMesh": 72,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 68,
+        "name": "Tabord_Chrome_0",
+        "vertices": 435,
+        "triangles": 606,
+        "protected": false,
+        "valuesSha256": "8a9f9d5922adaecc086740aee53f59948beac61de97fc4ea945fd5c4c8cd836e",
+        "values": {
+          "mean": 0.355324300678297,
+          "p10": 0.30000001192092896,
+          "p50": 0.33281248807907104,
+          "p90": 0.4203124940395355,
+          "min": 0.30000001192092896,
+          "max": 1
+        }
+      },
+      {
+        "node": 102,
+        "sourceMesh": 73,
+        "sourcePrimitive": 0,
+        "runtimePrimitive": 69,
+        "name": "Tabord_POGO_0",
+        "vertices": 126,
+        "triangles": 163,
+        "protected": true,
+        "valuesSha256": "33ed40dd39d6eabb74955a13f377db56b3047e13e2c67013066e73d29ef0acba",
+        "values": {
+          "mean": 1,
+          "p10": 1,
+          "p50": 1,
+          "p90": 1,
+          "min": 1,
+          "max": 1
+        }
+      }
+    ],
+    "method": {
+      "samples": 64,
+      "triangleInset": 0.2,
+      "normalOffsetMetres": 0.005,
+      "bounce": 0.3,
+      "protectedNodes": [
+        96,
+        102
+      ],
+      "occluderTriangles": 763528,
+      "glassExcluded": true,
+      "twoSidedOccluders": true,
+      "distanceFalloff": false
+    },
+    "preserved": "The public pre-bake model is reused byte for byte. The reviewed Float32 cabin values are copied unchanged into per-instance attributes through adapter.nodeAttributes.",
+    "storage": "adapter.nodeAttributes",
+    "runtimeAttribute": "_cabin_occlusion",
+    "embeddedAttribute": false,
+    "packaging": {
+      "round": "R2733Q",
+      "priorPackedSha256": "75167ce4c9372d0c28e74d24beed7d16f6f02a8bb45317e20bf88eb9e5543e69",
+      "runtimeGroups": 54,
+      "arrayBytes": 613064,
+      "geometryAndMaterialEquivalence": true
+    }
+  },
+  "driverSeatPatch": {
+    "round": "R2758",
+    "storage": "adapter.json/nodeAttributes",
+    "modelUnchanged": true,
+    "modelBytes": 7788469,
+    "modelSha256": "b7c4adf07d0702a76f2cefeef5b689fea3d6cce97b58d37df37060cf2b902aaa",
+    "attributes": [
+      {
+        "node": 39,
+        "nodeName": "Sieges_Siege_0",
+        "name": "position",
+        "bytes": 139872,
+        "sha256": "4f1827b8ad60d2300a7c058055df30919dec4e648e641a5320fd931bdaa2dc4e"
+      },
+      {
+        "node": 39,
+        "nodeName": "Sieges_Siege_0",
+        "name": "normal",
+        "bytes": 139872,
+        "sha256": "bcfa95950ba173399523c8361dabeb3d2bfaa46ad1e3957f29c51464110356c8"
+      },
+      {
+        "node": 40,
+        "nodeName": "Sieges_Siege_0_1",
+        "name": "position",
+        "bytes": 102144,
+        "sha256": "3e43227bbd142d5af50955798ff3c04128d5fffda9ab04def886ba1a702a6a38"
+      },
+      {
+        "node": 40,
+        "nodeName": "Sieges_Siege_0_1",
+        "name": "normal",
+        "bytes": 102144,
+        "sha256": "9acff9ce1fee4cbebac5a1d23ed97115cb3ef190d8b2a7570a966d4121e1416e"
+      },
+      {
+        "node": 41,
+        "nodeName": "Sieges_Joint_0",
+        "name": "position",
+        "bytes": 4404,
+        "sha256": "bafcebe955f47a72c7f19859d24493a75dc7c0d263c17cb032c9b36edfdc4d1f"
+      },
+      {
+        "node": 41,
+        "nodeName": "Sieges_Joint_0",
+        "name": "normal",
+        "bytes": 4404,
+        "sha256": "20f3035626f17620119197d86873678ce44dba76c7fc10f6ca0444bc3e4f6699"
+      },
+      {
+        "node": 42,
+        "nodeName": "Sieges_Noir_brillant_0",
+        "name": "position",
+        "bytes": 31068,
+        "sha256": "c69fcad1d689442f90bea494fa46877185437129a3fc179fbdced945ac9b02dd"
+      },
+      {
+        "node": 42,
+        "nodeName": "Sieges_Noir_brillant_0",
+        "name": "normal",
+        "bytes": 31068,
+        "sha256": "ede5b1893f2d80e8ffe83fb67d0f9e2f5c65fdb9a6158420229fc51c6d72c061"
+      },
+      {
+        "node": 43,
+        "nodeName": "Sieges_Blanc_0",
+        "name": "position",
+        "bytes": 1032,
+        "sha256": "29f6b4fd13c790bfda92bc914b3339e99784af3eeb75c9f63ab4d36d3681ada1"
+      },
+      {
+        "node": 43,
+        "nodeName": "Sieges_Blanc_0",
+        "name": "normal",
+        "bytes": 1032,
+        "sha256": "53f373047b0d3cc96de9a3b640baa4d6d1419b41b8956d3d89f43a4a05824a9d"
+      }
+    ],
+    "shapeEvidence": "development/japan-rebuild-20261215/qa/r2708g-seat-attributes/result.json",
+    "mergeEvidence": "development/japan-rebuild-20261215/qa/r2758e-seat-merge.json",
+    "geometryClearanceAccepted": false,
+    "cabinOcclusionRecomputed": false,
+    "nativeVisualReviewPending": true
+  },
+  "driverPose": {
+    "round": "R2758",
+    "storage": "adapter.json/nodeAttributes",
+    "driverModel": "../lotus-esprit-turbo-1983/driver.glbz",
+    "driverSha256": "225571577e96b5527a846bc49a63b61d584867d213f577169df05d9af4ded899",
+    "driverBytes": 2377332,
+    "sourceTriangles": 8684,
+    "deletedTriangles": 0,
+    "attributes": [
+      {
+        "node": 269300,
+        "referenceNode": 275800,
+        "name": "position",
+        "bytes": 171360,
+        "sha256": "3331f51f0a1a5c0a0a6610b0718261dd1228e99e361b805be86dd6249b4ddc79"
+      },
+      {
+        "node": 269300,
+        "referenceNode": 275800,
+        "name": "normal",
+        "bytes": 171360,
+        "sha256": "c0886bd94d2fe29bc231686fbaf05a4ec1334d2af8d6bbb188554f6f3695da90"
+      },
+      {
+        "node": 269301,
+        "referenceNode": 275801,
+        "name": "position",
+        "bytes": 116496,
+        "sha256": "a0743597a9657bcb29dad50f12df9d714c6935393dee610f1e9fb8ef0abc628a"
+      },
+      {
+        "node": 269301,
+        "referenceNode": 275801,
+        "name": "normal",
+        "bytes": 116496,
+        "sha256": "4fa80841aee8c1c0b26801bcc8337a269baab2999e356618fafc4ec9f61ce174"
+      },
+      {
+        "node": 269302,
+        "referenceNode": 275802,
+        "name": "position",
+        "bytes": 24768,
+        "sha256": "e0929cb90a1461387a6eb95df61761dfcd163ab8e5b45a04ad58d5dd1dc40e4a"
+      },
+      {
+        "node": 269302,
+        "referenceNode": 275802,
+        "name": "normal",
+        "bytes": 24768,
+        "sha256": "4fba0f22f402bf0d3a84e667fcd0f2cd450736f054202ac15a6199abbce8317f"
+      }
+    ],
+    "assemblyEvidence": "development/japan-rebuild-20261215/qa/r2758h-assembly/assembly.json",
+    "equivalenceEvidence": "development/japan-rebuild-20261215/qa/r2758i-attributes/result.json",
+    "contactEvidence": "development/japan-rebuild-20261215/qa/r2758g-driver-fit/readback.json",
+    "dependency": "Requires the unchanged Lotus driver vertex order and UV layout.",
+    "nativeVisualReviewPending": true
+  },
+  "cockpitBodyDisplay": {
+    "round": "R2832Z",
+    "storage": "adapter.json/cockpitDriverBody",
+    "adapter": {
+      "bodyNode": 269300,
+      "viewFade": true,
+      "fullDownEndDegrees": 8
+    },
+    "adapterBytes": 2405109,
+    "adapterSha256": "7d5e136d2ec012860903cd93a481206f3018eed8e6a8d8c8ded3c082f65bb368",
+    "previousAdapterBytes": 2405005,
+    "previousAdapterSha256": "efd4ab76cacf59ec9254547b9f3c5717232fb9e562af93d0bb37d436aff33335",
+    "addedBytes": 104,
+    "otherAdapterValuesChanged": false,
+    "eye": [
+      -0.15,
+      0.97,
+      -0.278
+    ],
+    "eyeChanged": false,
+    "licenseEntry": "alpine-a310-v6-1977-driver",
+    "source": "Microsoft Rocketbox Male_Adult_04, MIT, commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9",
+    "driverModel": "../lotus-esprit-turbo-1983/driver.glbz",
+    "driverSha256": "225571577e96b5527a846bc49a63b61d584867d213f577169df05d9af4ded899",
+    "driverBytes": 2377332,
+    "modelUnchanged": true,
+    "modelBytes": 7788469,
+    "modelSha256": "b7c4adf07d0702a76f2cefeef5b689fea3d6cce97b58d37df37060cf2b902aaa",
+    "bodyNode": 269300,
+    "copiedTriangles": 4760,
+    "sourceTriangles": 8684,
+    "deletedTriangles": 0,
+    "notCopied": [
+      {
+        "node": 269301,
+        "part": "head",
+        "triangles": 3236
+      },
+      {
+        "node": 269302,
+        "part": "hair",
+        "triangles": 688
+      }
+    ],
+    "geometry": "Run-time copy of the posed body mesh, not cut. Positions, normals, indices, UV layout and image payloads are those of the exterior figure after driverPose. No figure or model file is added or changed; the exterior figure keeps all 8,684 triangles, its pose and its source file.",
+    "view": {
+      "rule": "src/actors/cockpitBodyView.js, shared with ford-sierra-rs500-cosworth-1987. This step adds one per-car value, fullDownEndDegrees; a car that does not set it keeps the previous rule unchanged (20 degrees at full look-down).",
+      "shown": "cockpit view outside the garage",
+      "notDrawn": [
+        "garage",
+        "exterior views",
+        "field-of-view setting above its default"
+      ],
+      "angle": "absolute look yaw in degrees (orbit yaw x 0.9), same on both sides",
+      "pitchStops": [
+        0,
+        0.4,
+        0.6,
+        0.8
+      ],
+      "endDegrees": [
+        30,
+        25,
+        22.5,
+        8
+      ],
+      "sharedRuleEndDegrees": [
+        30,
+        25,
+        22.5,
+        20
+      ],
+      "fullDownEndDegrees": 8,
+      "fullDownTransition": "Linear between look-down 0.6 and 0.8 rad; identical to the shared rule up to 0.6.",
+      "fadeWidthDegrees": 10,
+      "curve": "smoothstep",
+      "cameraRetreat": {
+        "thresholdMetres": 0.026,
+        "maximumMetres": 0.048,
+        "degreesPerMetre": 600
+      },
+      "endAtOrBelowZero": "When camera retreat brings the end angle to zero or below, the body is not drawn at any yaw, straight ahead included."
+    },
+    "blend": "Inside the fade band the same game frame is drawn twice with the same camera, first without and then with the body, each through the whole post-processing chain; the two finished images are mixed by the body opacity. Fully shown and fully hidden keep one scene pass. The installed Sierra cockpit body already uses the same two-frame fade; the other cars keep their existing paths.",
+    "code": [
+      {
+        "path": "src/actors/cockpitBodyView.js",
+        "sha256": "29ef65de4a8c081aeed4144e4ddeefd7474892ea08fffe437b4307eb05820ae6",
+        "change": "per-car fullDownEndDegrees; default 20"
+      },
+      {
+        "path": "src/actors/licensedCarModel.js",
+        "sha256": "56501c42d4270c946989070e25624fb2979b2c02f95192900afd578f1edd8814",
+        "change": "passes the adapter value to the body view; the 0.2.1018 Kenmeri cockpit lines are kept"
+      }
+    ],
+    "design": [
+      "development/japan-rebuild-20261215/imports/R2832e-alpine-eye-ruling.json",
+      "development/japan-rebuild-20261215/imports/R2832q-partial-collar-review.json",
+      "development/japan-rebuild-20261215/imports/R2832t-margin-ruling.json"
+    ],
+    "candidate": "development/japan-rebuild-20261215/qa/r2832z-code-candidate.json",
+    "candidateCheck": "development/japan-rebuild-20261215/qa/r2832z-merge-check.json",
+    "cpuCheck": {
+      "shared": {
+        "result": "development/japan-rebuild-20261215/qa/r2832d2-eye-check/result.json",
+        "readback": "development/japan-rebuild-20261215/qa/r2832d2-root-readback.json",
+        "scope": "CPU geometry only, run before this car's value was added: static, level car; 80 views in 10-degree steps. With the body forced visible at every angle, the collar opening is first sampled 30 degrees to the left at full look-down. Its flat-colour diagrams are not game frames.",
+        "previousFailure": "development/japan-rebuild-20261215/qa/r2832d-root-readback.json"
+      },
+      "thisCar": {
+        "result": "development/japan-rebuild-20261215/qa/r2832s-margin-result.json",
+        "readback": "development/japan-rebuild-20261215/qa/r2832s-root-readback.json",
+        "ruling": "development/japan-rebuild-20261215/imports/R2832t-margin-ruling.json",
+        "scope": "CPU geometry only, with this car's value: the turn at which the collar interior first enters the frame against the turn at which the body has faded out, over 640 combinations of acceleration, field of view, look-down, side and body pitch. In 38 of them the margin is under 2 degrees; the ruling sent the candidate to native capture without a rule change. Not game frames."
+      }
+    },
+    "nativeFramesCaptured": true,
+    "nativeVisualReviewPending": false,
+    "writtenBeforeInstallation": true,
+    "native": {
+      "build": "0.2.1016 + R2832R. Its cockpitBodyView.js and adapter.json are byte-identical to this candidate; licensedCarModel.js carries the same single change, here replayed on 0.2.1018. No native frames exist on 0.2.1018 or on this rebased build.",
+      "acceleration": {
+        "round": "R2832V",
+        "record": "development/japan-rebuild-20261215/qa/alpine-collar-r2832v-native-01/browser/alpine-collar.json",
+        "readback": "development/japan-rebuild-20261215/qa/r2832v-root-readback.json",
+        "mainCheck": "development/japan-rebuild-20261215/qa/r2832v-main-check.json",
+        "clips": "Full look-down, view turning left from 0 to 20 degrees, once without and once with nitro; first gear and full throttle in every frame in which the body is drawn.",
+        "framesWithBodyDrawn": [
+          12,
+          8
+        ],
+        "jobExitCode": 1,
+        "jobNote": "The job is kept as failed: its third clip, the stationary one, began with a damaged car and is not used. The two acceleration clips completed."
+      },
+      "stationary": {
+        "round": "R2832V3",
+        "record": "development/japan-rebuild-20261215/qa/alpine-collar-r2832v3-native-01/browser/alpine-collar.json",
+        "readback": "development/japan-rebuild-20261215/qa/r2832v3-root-readback.json",
+        "mainCheck": "development/japan-rebuild-20261215/qa/r2832v3-main-check.json",
+        "decodedFrames": "development/japan-rebuild-20261215/qa/r2832x-stationary-review/readback.json",
+        "clip": "Car stationary at full look-down; view swept to about 20 degrees right and released, then to about 20 degrees left and released.",
+        "samples": 157,
+        "decodedFrameCount": 159
+      },
+      "otherFailedRuns": {
+        "note": "Kept as failed: R2832P (exit code 1, earlier candidate) and R2832V2 (stopped before the game loaded).",
+        "records": [
+          "development/japan-rebuild-20261215/qa/alpine-collar-r2832p-native-01/browser/alpine-collar.json",
+          "development/japan-rebuild-20261215/qa/r2832v2-main-check.json"
+        ]
+      },
+      "videoPlayed": false,
+      "run": "shared"
+    },
+    "earlierCandidate": {
+      "round": "R2832F",
+      "rule": "shared rule only; not installed",
+      "native": [
+        "development/japan-rebuild-20261215/qa/alpine-body-r2832i-native-01/browser/alpine-body.json",
+        "development/japan-rebuild-20261215/qa/alpine-collar-r2832p-native-01/browser/alpine-collar.json"
+      ],
+      "result": "Stills and decoded frames of level views, night, outside the fade band and the exterior were reviewed on 0.2.1014 + R2832F. In an acceleration run at full look-down on 0.2.1016 + R2832F the collar interior was seen between about 14 and 18 degrees of left turn; the full look-down value of 8 degrees was set for that reason.",
+      "carriesOver": "Up to a look-down of 0.6 rad this candidate computes the same opacity as that one."
+    },
+    "artReview": "development/japan-rebuild-20261215/imports/R2832y-stationary-final-ruling.json",
+    "earlierArtReviews": [
+      "development/japan-rebuild-20261215/imports/R2832w-collar-native-review.json",
+      "development/japan-rebuild-20261215/imports/R2832q-partial-collar-review.json",
+      "development/japan-rebuild-20261215/imports/R2832k-alpine-body-native-review.json"
+    ],
+    "artReviewResult": "Still frames only. Viewed: the 20 acceleration frames in which the body is drawn, each as a full frame and as a native-pixel crop of the lower edge; and 29 full frames and 9 contact sheets decoded from the stationary clip. No collar interior, garment inner face or neck section was seen, and the body fades as a whole. On that basis this increment was ruled installable. It is not a visual result for the whole car and not a result for real-time playback: no clip was played.",
+    "visibleShortcomings": [
+      "At full look-down the body is half transparent at a head turn of two or three degrees and gone before eight; the steering wheel is then in the middle of the view with no hands on it.",
+      "At full look-down the chest sits to the lower left of the wheel centre.",
+      "Clothing textures are soft at this distance."
+    ],
+    "notChecked": [
+      "whether the body pops back in on return to centre (undetermined)",
+      "playback at normal speed: smoothness of the fade, flicker",
+      "acceleration while turning right, braking, slopes",
+      "field of view of 72 degrees or more",
+      "night views with the full look-down value",
+      "sweeps at look-down between 0.6 and 0.8 rad",
+      "the body reappearing after a gear change or when nitro ends",
+      "full look-down with the camera retreated by more than about 39.3 mm (about 9.8 metres per second squared of acceleration): the body is then fully hidden straight ahead as well, and crossing that point while looking straight ahead does not pass through a fade; the largest retreat in the native captures is 30.41 mm, there is no native sample of this state, and whether the car can reach it has not been checked",
+      "steering",
+      "native frames on 0.2.1018 or on this rebased build"
+    ],
+    "performance": "shared run, performance unmeasured",
+    "aaaPassed": false
+  },
+  "visorCloth": {
+    "round": "R2851Q3",
+    "storage": "run time only; no packed file is added or changed",
+    "node": 76,
+    "mesh": "Pares-sol_Siege_0",
+    "part": "the two folded sun visors, both in this one mesh",
+    "triangles": 2242,
+    "licenseEntry": "alpine-a310-v6-1977",
+    "modelUnchanged": true,
+    "modelBytes": 7788469,
+    "modelSha256": "b7c4adf07d0702a76f2cefeef5b689fea3d6cce97b58d37df37060cf2b902aaa",
+    "adapterUnchanged": true,
+    "adapterBytes": 2405109,
+    "adapterSha256": "7d5e136d2ec012860903cd93a481206f3018eed8e6a8d8c8ded3c082f65bb368",
+    "texture": {
+      "file": "../skyline-gt-r-r34-interior/roof-fleece.webp",
+      "bytes": 430388,
+      "sha256": "0475eadf89127a9b776bb61b08518fa745883815a18c4cf4b5088a17e8b1a04c",
+      "size": [
+        1024,
+        1017
+      ],
+      "unchanged": true,
+      "copied": false,
+      "licenseEntry": "skyline-gt-r-r34-interior-roof-fleece",
+      "source": "Polar Fleece, Poly Haven, colormass (photography) and Rico Cilliers (processing), CC0-1.0; the file already shipped for the Skyline GT-R R34 roof lining. No new download, author or licence.",
+      "linearMean": 0.2196,
+      "tileMillimetres": [
+        273.3,
+        271.5
+      ],
+      "object": "A separate texture object (Alpine_visor_fleece): sRGB, repeat 1 x 1, repeat wrapping, anisotropy 4. The R34 roof texture object and its repeat are not changed."
+    },
+    "uv": {
+      "sourceUvUsed": false,
+      "space": "vehicle body frame, metres",
+      "rule": "Each triangle is projected along the axis of the largest absolute component of its face normal: y uses (x, z), x uses (z, y), z uses (x, y).",
+      "divisorMetres": [
+        0.2733,
+        0.2715
+      ],
+      "trianglesByAxis": {
+        "x": 569,
+        "y": 1156,
+        "z": 517
+      },
+      "maximumDensityRatio": 1.66,
+      "degenerateFaces": 0,
+      "geometry": "A non-indexed copy of the mesh made for each car (6,726 vertices). Positions, normals and the other vertex attributes keep their source values; only the texture coordinates are new. The cached source geometry is not modified, and the copy is released with the car."
+    },
+    "material": {
+      "name": "Alpine_visor_cloth",
+      "copyOf": "Siege",
+      "sourceColourLinear": [
+        0.019,
+        0.032,
+        0.107
+      ],
+      "colourFactorLinear": [
+        0.0865,
+        0.1457,
+        0.4872
+      ],
+      "colourRule": "source colour divided by textureMean, so the average colour is that of the source material",
+      "roughness": 0.95,
+      "metalness": 0,
+      "doubleSided": true,
+      "normalMap": null,
+      "roughnessMap": null,
+      "otherNodesOnSourceMaterial": [
+        39,
+        40,
+        67,
+        88
+      ],
+      "otherNodesOnSourceMaterialChanged": false
+    },
+    "contrast": {
+      "gain": 3.0,
+      "textureMean": 0.2196,
+      "formula": "colour = source colour x (1 + 3.0 x (texel / 0.2196 - 1)), not below 0; applied in shading to this material only",
+      "clippedTexelFraction": 9.6e-07,
+      "meanFactor": 1.00004,
+      "basis": "decoded base level of the image; lighting, filtering and mipmaps are not included"
+    },
+    "notChanged": [
+      "source node 74 (the grey trim piece beside the visors)",
+      "every other mesh, material and embedded image of this car",
+      "eye point, cockpit body and mirrors",
+      "the Skyline GT-R R34 roof lining"
+    ],
+    "code": [
+      {
+        "path": "src/actors/alpineVisor.js",
+        "sha256": "84c9fd1c814f807f9785a4a71e3685bf676e08147f3f3d8fd0b5c2de04a175fe",
+        "bytes": 1900,
+        "change": "new: node 76 projection and the contrast term"
+      },
+      {
+        "path": "src/actors/licensedCarModel.js",
+        "sha256": "19bee1fb3667b34cb8f655a89b0eed84daf4cceaa1aaf2bbc51c64c4911abdff",
+        "bytes": 56805,
+        "change": "gives node 76 its own geometry and material copy on this car only"
+      },
+      {
+        "path": "src/actors/vehicleVisuals.js",
+        "sha256": "fb15025c42f04472c3a6c61c8fed3c047070652b81eb419a8b339c8aaddab3e1",
+        "bytes": 5760,
+        "change": "also loads the cloth image for this car, as a separate texture object with repeat 1"
+      }
+    ],
+    "candidate": "development/japan-rebuild-20261215/qa/r2851q3-candidate.json",
+    "design": [
+      "development/japan-rebuild-20261215/imports/R2851a-next-visible-art-start.json",
+      "development/japan-rebuild-20261215/imports/R2851c-material-scope-ruling.json"
+    ],
+    "cpuCheck": {
+      "round": "R2851R2",
+      "result": "development/japan-rebuild-20261215/qa/r2851r2-visor-check/k30/result.json",
+      "texture": "development/japan-rebuild-20261215/qa/r2851r2-visor-check/texture.json",
+      "readback": "development/japan-rebuild-20261215/qa/r2851r2-root-readback.json",
+      "previousFailure": "development/japan-rebuild-20261215/qa/r2851r-failure.json",
+      "scope": "CPU model construction and vertex and material comparisons; no native rendering, and the shader was not compiled.",
+      "unchangedMeshes": 93,
+      "otherVertexAttributesExact": true,
+      "originalCacheUntouched": true,
+      "instancesIndependent": true,
+      "otherMaterialProgramsUnchanged": true,
+      "missingTextureRejected": true
+    },
+    "nativeFramesCaptured": true,
+    "writtenBeforeInstallation": true,
+    "native": {
+      "round": "R2851T",
+      "build": "0.2.1023 + R2851Q3, captured in one job with 0.2.1023 and with 0.2.1023 + R2851Q (gain 2.1). Not recaptured on 0.2.1024.",
+      "record": "development/japan-rebuild-20261215/qa/alpine-visor-r2851t-native-01/browser/alpine-visor.json",
+      "readback": "development/japan-rebuild-20261215/qa/r2851t-root-readback.json",
+      "mainCheck": "development/japan-rebuild-20261215/qa/r2851t-main-check.json",
+      "reviewSet": "development/japan-rebuild-20261215/qa/r2851u-visor-review/readback.json",
+      "readings": "development/japan-rebuild-20261215/qa/r2851w-followup.json",
+      "views": [
+        "cockpit, level, day",
+        "cockpit, level, night",
+        "cockpit, looking right, day",
+        "exterior, day",
+        "Skyline GT-R R34 cockpit, level, day (control)"
+      ],
+      "drive": "One full-throttle straight acceleration from about 2 to 50 km/h; 24 samples, no contacts.",
+      "comparisons": "In the four Alpine views the camera and body matrices are identical to the 0.2.1023 frames, and the other materials and the mirrors are unchanged; in the R34 control the materials are unchanged.",
+      "videoPlayed": false
+    },
+    "artReview": "development/japan-rebuild-20261215/imports/R2851v-contrast-native-review.json",
+    "rootReview": "development/japan-rebuild-20261215/qa/r2851v-main-review.json",
+    "earlierArtReviews": [
+      "development/japan-rebuild-20261215/imports/R2851l-visor-native-review.json"
+    ],
+    "artReviewResult": "Still frames only: 54 images, and no clip was played. In native-pixel crops the cloth grain can be told from the 0.2.1023 frames by day and, faintly, at night. No repeating block or seam was seen. The seats, door card, dashboard, the exterior view and the R34 roof lining looked unchanged. Readings over the same pixels put the visor mean brightness at 0.992 to 0.999 of the 0.2.1023 value. On that basis this increment was ruled installable. It is not a visual result for the whole car and not a result for real-time playback.",
+    "earlierCandidates": [
+      {
+        "round": "R2851J",
+        "gain": 1,
+        "result": "Not installed: at night the visor could not be told from the unchanged frame (R2851L; native frames on 0.2.1021 + R2851D, the same change before it was rebased)."
+      },
+      {
+        "round": "R2851Q",
+        "gain": 2.1,
+        "result": "Not installed: the night crop at the centre of the visor could not be told from the unchanged frame (R2851V)."
+      }
+    ],
+    "failedRuns": [
+      {
+        "round": "R2851H",
+        "kind": "native capture",
+        "record": "development/japan-rebuild-20261215/qa/r2851h-root-readback.json",
+        "note": "exit 1, unsupported paint argument; repeated as R2851H2"
+      },
+      {
+        "round": "R2851R",
+        "kind": "CPU check",
+        "record": "development/japan-rebuild-20261215/qa/r2851r-failure.json",
+        "note": "exit 1, the check script misread a shader key; the candidate was not changed; repeated as R2851R2"
+      }
+    ],
+    "visibleShortcomings": [
+      "By day the grain reads coarse and heavy; at full-frame size the visors look like towelling.",
+      "Enlarged three times, the grain in the transition band under the rear bright edge is stretched vertically, about two to one by eye; it does not join into lines.",
+      "At night the grain at the centre of the visor is only faintly visible."
+    ],
+    "notChecked": [
+      "playback at normal speed: flicker or crawling of the grain while driving (undetermined; two stills 83.3 ms apart show the grain in the same place)",
+      "night views other than the level cockpit view: looking right, exterior, driving",
+      "other vehicles in view; the R34 at night",
+      "the stretch ratio at the rear edge and the brightness of the driving crops were not measured",
+      "native frames on 0.2.1024"
+    ],
+    "performance": "shared run, performance unmeasured",
+    "aaaPassed": false
+  }
+}
